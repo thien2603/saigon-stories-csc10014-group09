@@ -1,0 +1,2650 @@
+{
+  "version": "1.1.0",
+  "scope": "TP.HCM — 40 địa điểm và trải nghiệm",
+  "researchedAt": "2026-11-18",
+  "coordinateNotice": "Tọa độ tham khảo, chưa xác minh cổng vào/điểm đón; ghim trải nghiệm là nơi tập trung, không phải tuyến xe/tàu chạy.",
+  "attribution": "© OpenStreetMap contributors, ODbL; ảnh ghi công theo từng tệp",
+  "places": [
+    {
+      "id": "independence",
+      "datasetId": "hcm-001",
+      "name": "Dinh Độc Lập",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "135 Nam Kỳ Khởi Nghĩa, TP.HCM",
+      "description": "Khám phá không gian lịch sử và kiến trúc của Dinh Độc Lập.",
+      "tags": [
+        "Lịch sử",
+        "Kiến trúc",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7770348,
+      "lng": 106.695488,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 39598493,
+        "displayName": "Dinh Độc Lập, 135, Nam Kỳ Khởi Nghĩa, Khu phố 1, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/39598493",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:00–18:00 hằng ngày",
+      "hoursStatus": "operator_published",
+      "price": 80000,
+      "cost": {
+        "min": 80000,
+        "max": 80000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé người lớn toàn khu",
+        "status": "operator_published",
+        "sourceUrl": "https://dinhdoclap.gov.vn/en/contact/",
+        "validFrom": null
+      },
+      "image": "/images/places/independence.jpg",
+      "images": [
+        {
+          "url": "/images/places/independence.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190923_Independence_Palace-10.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/20190923_Independence_Palace-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "\nBalon Greyjoy",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "Dinh Độc Lập",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://dinhdoclap.gov.vn/en/contact/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "20190923_Independence_Palace-10.jpg"
+    },
+    {
+      "id": "war-remnants",
+      "datasetId": "hcm-002",
+      "name": "Bảo tàng Chứng tích Chiến tranh",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "28 Võ Văn Tần, TP.HCM",
+      "description": "Tìm hiểu lịch sử qua tư liệu, hình ảnh và hiện vật về chiến tranh và hòa bình.",
+      "tags": [
+        "Lịch sử",
+        "Bảo tàng",
+        "Trong nhà"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7793647,
+      "lng": 106.6922806,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 186249226,
+        "displayName": "Bảo tàng Chứng tích Chiến tranh, 28, Võ Văn Tần, Khu phố 3, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/186249226",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:30–17:30; ngừng bán vé 17:00 (theo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": 40000,
+      "cost": {
+        "min": 40000,
+        "max": 40000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé tham khảo từ cổng du lịch; cần đối chiếu bảng giá hiện hành",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-chung-tich-chien-tranh",
+        "validFrom": null
+      },
+      "image": "/images/places/war-remnants.jpg",
+      "images": [
+        {
+          "url": "/images/places/war-remnants.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:War_Remnants_Museum,_HCMC,_front.JPG",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/War_Remnants_Museum%2C_HCMC%2C_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Prenn",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Bảo tàng Chứng tích Chiến tranh",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-chung-tich-chien-tranh",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "War_Remnants_Museum,_HCMC,_front.JPG"
+    },
+    {
+      "id": "fine-arts",
+      "datasetId": "hcm-003",
+      "name": "Bảo tàng Mỹ thuật TP.HCM",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "97A Phó Đức Chính, TP.HCM",
+      "description": "Ngắm kiến trúc tòa nhà và tìm hiểu các bộ sưu tập mỹ thuật.",
+      "tags": [
+        "Nghệ thuật",
+        "Bảo tàng",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.76944,
+      "lng": 106.7,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City_Museum_of_Fine_Arts",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "08:00–17:00 (theo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": 30000,
+      "cost": {
+        "min": 30000,
+        "max": 30000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé tham khảo từ cổng du lịch; chưa xác minh với bảo tàng",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-my-thuat-tp-hcm",
+        "validFrom": null
+      },
+      "image": "/images/places/fine-arts.jpg",
+      "images": [
+        {
+          "url": "/images/places/fine-arts.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_M%E1%BB%B9_thu%E1%BA%ADt_Tp_(ki%E1%BA%BFn_tr%C3%BAc_t%E1%BB%95ng_th%E1%BB%83)_(2).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/B%E1%BA%A3o_t%C3%A0ng_M%E1%BB%B9_thu%E1%BA%ADt_Tp_%28ki%E1%BA%BFn_tr%C3%BAc_t%E1%BB%95ng_th%E1%BB%83%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Bảo tàng Mỹ thuật TP.HCM",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-my-thuat-tp-hcm",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Bảo_tàng_Mỹ_thuật_Tp_(kiến_trúc_tổng_thể)_(2).jpg"
+    },
+    {
+      "id": "city-museum",
+      "datasetId": "hcm-004",
+      "name": "Bảo tàng TP.HCM",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "65 Lý Tự Trọng, TP.HCM",
+      "description": "Khám phá câu chuyện hình thành thành phố trong một công trình kiến trúc lịch sử.",
+      "tags": [
+        "Lịch sử",
+        "Bảo tàng",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.776111,
+      "lng": 106.699722,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Ho_Chi_Minh_City",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "08:00–17:00 hằng ngày",
+      "hoursStatus": "operator_published",
+      "price": 60000,
+      "cost": {
+        "min": 60000,
+        "max": 60000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé/người/lượt, hiệu lực từ 01/10/2026",
+        "status": "operator_published",
+        "sourceUrl": "https://hcmc-museum.edu.vn/luu-tru/5482",
+        "validFrom": "2026-10-01"
+      },
+      "image": "/images/places/city-museum.jpg",
+      "images": [
+        {
+          "url": "/images/places/city-museum.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Ho_Chi_Minh_City_(formerly_Gia_Long_Palace).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Museum_of_Ho_Chi_Minh_City_%28formerly_Gia_Long_Palace%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Gary Todd",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "Bảo tàng TP.HCM",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hcmc-museum.edu.vn/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Museum of Ho Chi Minh City (formerly Gia Long Palace).jpg"
+    },
+    {
+      "id": "post-office",
+      "datasetId": "hcm-005",
+      "name": "Bưu điện Thành phố",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "2 Công trường Công xã Paris, TP.HCM",
+      "description": "Ngắm sảnh mái vòm, kiến trúc bưu điện và gửi một tấm bưu thiếp.",
+      "tags": [
+        "Kiến trúc",
+        "Chụp ảnh",
+        "Bưu thiếp"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 30,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.78,
+      "lng": 106.7,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saigon_Central_Post_Office",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/post-office.jpg",
+      "images": [
+        {
+          "url": "/images/places/post-office.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Saigon_Central_Post_Office_%2852681461470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Kevin Rutherford",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "Bưu điện Thành phố",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/buu-dien-thanh-pho",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Nguồn chưa nêu giờ và bảng vé chính thức.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Saigon_Central_Post_Office_(52681461470).jpg"
+    },
+    {
+      "id": "book-street",
+      "datasetId": "hcm-006",
+      "name": "Đường sách Nguyễn Văn Bình",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "Đường Nguyễn Văn Bình, TP.HCM",
+      "description": "Đi dạo giữa các gian sách, tìm một cuốn sách và nghỉ chân ở khu cà phê.",
+      "tags": [
+        "Sách",
+        "Đi dạo",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7805735,
+      "lng": 106.6996948,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 11708010270,
+        "displayName": "Đường Sách, Nguyễn Văn Bình, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/11708010270",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://svhtt.hochiminhcity.gov.vn/tin-chi-tiet/-/chi-tiet/%C4%91uong-sach-tphcm-them-mot-%C4%91ia-chi-cho-cac-hoat-%C4%91ong-van-hoa-17936-2010.html",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Nguồn định danh từ năm 2016; cần cập nhật giờ hoạt động.",
+      "color": "#e2735c",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "nguyen-hue",
+      "datasetId": "hcm-007",
+      "name": "Phố đi bộ Nguyễn Huệ",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Ven sông",
+      "address": "Đường Nguyễn Huệ, TP.HCM",
+      "description": "Đi dạo giữa trung tâm và ngắm không gian phố đi bộ khi thành phố lên đèn.",
+      "tags": [
+        "Đi bộ",
+        "Buổi tối",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.774112,
+      "lng": 106.703619,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "Không gian công cộng; kiểm tra lịch sự kiện",
+      "hoursStatus": "tourism_reference",
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "entry",
+        "label": "Không mất phí vào không gian công cộng",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/pho-di-bo-nguyen-hue",
+        "validFrom": null
+      },
+      "image": "/images/places/nguyen-hue.jpg",
+      "images": [
+        {
+          "url": "/images/places/nguyen-hue.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nguyen_Hue_Street_2020.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nguyen_Hue_Street_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Timback",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Phố đi bộ Nguyễn Huệ",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/pho-di-bo-nguyen-hue",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#6f9b88",
+      "mediaResearchTitle": "Nguyen_Hue_Street_2020.jpg"
+    },
+    {
+      "id": "tan-dinh",
+      "datasetId": "hcm-008",
+      "name": "Nhà thờ Tân Định",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "289 Hai Bà Trưng, TP.HCM",
+      "description": "Ngắm mặt tiền màu hồng và kiến trúc nhà thờ; tôn trọng giờ lễ và quy định tiếp cận.",
+      "tags": [
+        "Kiến trúc",
+        "Chụp ảnh",
+        "Tôn giáo"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 30,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7883598,
+      "lng": 106.6906418,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 60118189,
+        "displayName": "Nhà thờ Tân Định, 289, Hai Bà Trưng, Khu phố 9, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/60118189",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/tan-dinh.jpg",
+      "images": [
+        {
+          "url": "/images/places/tan-dinh.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%A2n_%C4%90%E1%BB%8Bnh_Church_20190922.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/T%C3%A2n_%C4%90%E1%BB%8Bnh_Church_20190922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Suicasmo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Nhà thờ Tân Định",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/nha-tho-tan-dinh",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Chụp bên ngoài khác với tham quan bên trong; tôn trọng giờ lễ.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Tân_Định_Church_20190922.jpg"
+    },
+    {
+      "id": "city-theatre",
+      "datasetId": "hcm-009",
+      "name": "Nhà hát Thành phố",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "07 Công trường Lam Sơn, TP.HCM",
+      "description": "Ngắm kiến trúc bên ngoài hoặc tìm chương trình biểu diễn theo lịch của đơn vị tổ chức.",
+      "tags": [
+        "Kiến trúc",
+        "Chụp ảnh",
+        "Biểu diễn"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 30,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7767437,
+      "lng": 106.7032488,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 801710792,
+        "displayName": "Nhà hát Thành phố, 7, Công trường Lam Sơn, Khu phố 5, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71006, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/801710792",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/city-theatre.jpg",
+      "images": [
+        {
+          "url": "/images/places/city-theatre.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Opera_House.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ho_Chi_Minh_City_Opera_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "HĐ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Nhà hát Thành phố",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://lunecenter.vn/customer-service/contact-us",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giá và lịch xem biểu diễn theo từng chương trình; không suy ra vé miễn phí.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Ho_Chi_Minh_City_Opera_House.jpg"
+    },
+    {
+      "id": "bach-dang",
+      "datasetId": "hcm-010",
+      "name": "Bến Bạch Đằng",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Ven sông",
+      "address": "Ven sông Tôn Đức Thắng, cuối trục Nguyễn Huệ, TP.HCM",
+      "description": "Đi dạo công viên ven sông và ngắm cảnh thành phố. Vé tàu và du thuyền là hoạt động riêng.",
+      "tags": [
+        "Ven sông",
+        "Chụp ảnh",
+        "Đi bộ"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.775269,
+      "lng": 106.706903,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_Quay",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "entry",
+        "label": "Tham quan công viên; không bao gồm vé tàu",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/ben-bach-dang",
+        "validFrom": null
+      },
+      "image": "/images/places/bach-dang.jpg",
+      "images": [
+        {
+          "url": "/images/places/bach-dang.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Quay,_Saigon_(20230705_1504).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bach_Dang_Quay%2C_Saigon_%2820230705_1504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "Bến Bạch Đằng",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/ben-bach-dang",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#6f9b88",
+      "mediaResearchTitle": "Bach_Dang_Quay,_Saigon_(20230705_1504).jpg"
+    },
+    {
+      "id": "thu-thiem",
+      "datasetId": "hcm-011",
+      "name": "Công viên bờ sông Thủ Thiêm",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Ven sông",
+      "address": "Bờ Đông sông Sài Gòn, đoạn cầu Ba Son đến hầm sông Sài Gòn, TP.HCM",
+      "description": "Đi dạo bên bờ Đông sông Sài Gòn và nhìn về đường chân trời trung tâm.",
+      "tags": [
+        "Ven sông",
+        "Hoàng hôn",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://ttbc-hcm.gov.vn/tp-ho-chi-minh-dua-cong-vien-bo-song-sai-gon-vao-phuc-vu-nguoi-dan-1002375.html",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Cần kiểm tra phần tiếp cận/thi công hiện hành; chưa xác minh cổng vào.",
+      "color": "#6f9b88",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "tao-dan",
+      "datasetId": "hcm-012",
+      "name": "Công viên Tao Đàn",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Trung tâm",
+      "address": "Trương Định – Nguyễn Thị Minh Khai, TP.HCM",
+      "description": "Nghỉ chân dưới bóng cây và đi dạo trong công viên giữa trung tâm.",
+      "tags": [
+        "Cây xanh",
+        "Đi bộ",
+        "Gia đình"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7745218,
+      "lng": 106.6928045,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 500888743,
+        "displayName": "Công viên Tao Đàn, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/500888743",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:00–22:00; có thể đổi dịp lễ (theo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "entry",
+        "label": "Ngày thường; sự kiện có thể thu phí riêng",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/cong-vien-tao-dan",
+        "validFrom": null
+      },
+      "image": "/images/places/tao-dan.jpg",
+      "images": [
+        {
+          "url": "/images/places/tao-dan.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-12-10_Tao_%C4%90%C3%A0n_Park,_Saigon_01.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2023-12-10_Tao_%C4%90%C3%A0n_Park%2C_Saigon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "源義信",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "caption": "Công viên Tao Đàn",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/cong-vien-tao-dan",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#6f9b88",
+      "mediaResearchTitle": "2023-12-10_Tao_Đàn_Park,_Saigon_01.jpg"
+    },
+    {
+      "id": "ben-thanh",
+      "datasetId": "hcm-013",
+      "name": "Chợ Bến Thành",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Trung tâm",
+      "address": "Khu chợ Bến Thành, TP.HCM",
+      "description": "Khám phá chợ, tìm món ăn và xem các gian hàng đặc sản; giờ từng gian hàng có thể khác nhau.",
+      "tags": [
+        "Chợ",
+        "Mua sắm",
+        "Ẩm thực"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7725301,
+      "lng": 106.6980365,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 39514795,
+        "displayName": "Chợ Bến Thành, Công trường Quách Thị Trang, Khu phố 1, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/39514795",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/ben-thanh.jpg",
+      "images": [
+        {
+          "url": "/images/places/ben-thanh.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ben_Thanh%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Chợ Bến Thành",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#dba453",
+      "mediaResearchTitle": "Ben Thanh, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.JPG"
+    },
+    {
+      "id": "binh-tay",
+      "datasetId": "hcm-014",
+      "name": "Chợ Bình Tây",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Chợ Lớn",
+      "address": "57A Tháp Mười, TP.HCM",
+      "description": "Tìm hiểu không gian chợ sỉ và kiến trúc đặc trưng của Chợ Lớn.",
+      "tags": [
+        "Chợ",
+        "Mua sắm",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7492965,
+      "lng": 106.650728,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "relation",
+        "osmId": 2552505,
+        "displayName": "Chợ Bình Tây, 57A, Tháp Mười, Khu phố 5, Phường Bình Tây, Thành phố Hồ Chí Minh, 73121, Việt Nam",
+        "url": "https://www.openstreetmap.org/relation/2552505",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "entry",
+        "label": "Vào chợ tự do; chưa gồm ăn uống/mua sắm",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/cho-binh-tay",
+        "validFrom": null
+      },
+      "image": "/images/places/binh-tay.jpg",
+      "images": [
+        {
+          "url": "/images/places/binh-tay.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vn-hcm-cho-binh-tay-27-07-07.JPG",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Vn-hcm-cho-binh-tay-27-07-07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Bgabel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Chợ Bình Tây",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/cho-binh-tay",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giờ của chợ không đồng nhất với giờ mọi gian hàng.",
+      "color": "#dba453",
+      "mediaResearchTitle": "Vn-hcm-cho-binh-tay-27-07-07.JPG"
+    },
+    {
+      "id": "pho-hoa",
+      "datasetId": "hcm-015",
+      "name": "Phở Hòa Pasteur",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "260C Pasteur, TP.HCM",
+      "description": "Một địa chỉ phở được giới thiệu trong lịch trình của cổng du lịch thành phố.",
+      "tags": [
+        "Phở",
+        "Món Việt",
+        "Ăn uống"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7868014,
+      "lng": 106.689046,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 5015735821,
+        "displayName": "Phở Hòa Pasteur, 260C, Pasteur, Khu phố 8, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/5015735821",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/itineraries/4c5d6c20-0319-45f8-8baf-bdf86311543d",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Thông tin có thể thay đổi; đối chiếu trước khi đi.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "huynh-hoa",
+      "datasetId": "hcm-016",
+      "name": "Bánh mì Huynh Hoa",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Trung tâm",
+      "address": "26–30–32 Lê Thị Riêng, TP.HCM",
+      "description": "Tham khảo các loại bánh mì tại cụm cửa hàng Lê Thị Riêng; giá thay đổi theo sản phẩm và kích thước.",
+      "tags": [
+        "Bánh mì",
+        "Món Việt",
+        "Mang đi"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 30,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7714689,
+      "lng": 106.692371,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 10288742609,
+        "displayName": "Bánh Mì Huynh Hoa, 26, Lê Thị Riêng, Khu phố 4, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/10288742609",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://banhmihuynhhoa.vn/lien-he/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giá theo biến thể; nguồn tìm kiếm có dữ liệu nhưng trang trực tiếp trả 403 khi khảo sát.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "workshop",
+      "datasetId": "hcm-017",
+      "name": "The Workshop Coffee",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Trung tâm",
+      "address": "27 Ngô Đức Kế, TP.HCM",
+      "description": "Ghé quán cà phê ở tầng trên một tòa nhà gần phố đi bộ Nguyễn Huệ.",
+      "tags": [
+        "Cà phê",
+        "Trong nhà",
+        "Nghỉ chân"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7734061,
+      "lng": 106.7055391,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 4214872992,
+        "displayName": "The Workshop Coffee, 27, Ngô Đức Kế, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/4214872992",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.vietnamcraftcoffee.com/vi/cafes/the-workshop-coffee",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Nguồn thứ cấp khác nhau về giờ đóng cửa; chưa chốt giờ/giá.",
+      "color": "#aa8270",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "coucou",
+      "datasetId": "hcm-018",
+      "name": "CouCou Homestead I",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "121/35 Lê Thị Riêng, TP.HCM",
+      "description": "Cơ sở lưu trú kết hợp homestay và dorm trong hẻm; kiểm tra phòng và chính sách theo ngày ở.",
+      "tags": [
+        "Homestay",
+        "Dorm",
+        "Lưu trú"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": "not_applicable",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [
+        {
+          "name": "Hostelworld",
+          "url": "https://www.hostelworld.com/hostels/p/306825/coucou-homestead/",
+          "score": null,
+          "scale": 10,
+          "count": null,
+          "status": "external_link"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/306825/coucou-homestead/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Nhận phòng tham khảo 14:00–23:00, trả trước 11:00. Phòng trống/giá phụ thuộc ngày; một số chính sách nguồn mâu thuẫn.",
+      "color": "#8c83b4",
+      "mediaResearchTitle": null,
+      "stay": {
+        "type": "homestay_dorm",
+        "checkIn": "14:00–23:00",
+        "checkOut": "11:00",
+        "status": "listing_reference",
+        "bookingUrl": "https://www.hostelworld.com/hostels/p/306825/coucou-homestead/"
+      }
+    },
+    {
+      "id": "common-room",
+      "datasetId": "hcm-019",
+      "name": "The Common Room Project",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "250 Bùi Viện, TP.HCM",
+      "description": "Hostel có lựa chọn dorm hỗn hợp và dorm nữ theo giới thiệu của đơn vị vận hành.",
+      "tags": [
+        "Hostel",
+        "Dorm",
+        "Lưu trú"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": "not_applicable",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.thecommonroomproject.com/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Dùng địa chỉ 250 Bùi Viện do website công bố; chưa xác minh giá/phòng trống.",
+      "color": "#8c83b4",
+      "mediaResearchTitle": null,
+      "stay": {
+        "type": "hostel",
+        "checkIn": null,
+        "checkOut": null,
+        "status": "unknown",
+        "bookingUrl": "https://www.thecommonroomproject.com/"
+      }
+    },
+    {
+      "id": "chez-mimosa",
+      "datasetId": "hcm-020",
+      "name": "Chez Mimosa Corner",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "90 Đề Thám, TP.HCM",
+      "description": "Chi nhánh Corner của nhóm Chez Mimosa; thông tin đặt phòng cần theo đúng chi nhánh và ngày lưu trú.",
+      "tags": [
+        "Khách sạn",
+        "Boutique",
+        "Lưu trú"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": "not_applicable",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://chezmimosa.com/fr/contact/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Phân biệt chi nhánh Corner, các chi nhánh khác và quán cà phê cùng địa chỉ.",
+      "color": "#8c83b4",
+      "mediaResearchTitle": null,
+      "stay": {
+        "type": "boutique_hotel",
+        "checkIn": null,
+        "checkOut": null,
+        "status": "unknown",
+        "bookingUrl": "https://chezmimosa.com/fr/contact/"
+      }
+    },
+    {
+      "id": "double-decker-bus",
+      "datasetId": "hcm-021",
+      "name": "Xe buýt 2 tầng Sài Gòn — tour một vòng",
+      "aliases": [
+        "xe bus 2 tang",
+        "xe buyt hai tang",
+        "double decker",
+        "hop on hop off"
+      ],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "Điểm đón ban ngày: Bưu điện Thành phố, 2 Công trường Công xã Paris, TP.HCM",
+      "description": "Ngắm phố từ tầng trên xe buýt mui thoáng của Ảnh Việt. Tour chạy một vòng liên tục và trở lại điểm đón; không phải vé lên xuống nhiều lần.",
+      "tags": [
+        "Xe buýt 2 tầng",
+        "Bus hai tầng",
+        "City tour",
+        "Ngắm cảnh",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "operator_published",
+      "lat": 10.78,
+      "lng": 106.7,
+      "locationStatus": "boarding_area_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saigon_Central_Post_Office",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false,
+        "anchorPlaceId": "post-office",
+        "role": "daytime_boarding_area"
+      },
+      "hours": "Ban ngày 08:00–15:30; buổi tối từ 16:00, cần xác nhận giờ chuyến cuối",
+      "hoursStatus": "operator_published",
+      "price": 150000,
+      "cost": {
+        "min": 150000,
+        "max": 150000,
+        "currency": "VND",
+        "unit": "adult_tour_ticket",
+        "label": "Vé người lớn tour một vòng; không bao gồm vé vào các điểm tham quan",
+        "status": "operator_published",
+        "sourceUrl": "https://hopon-hopoff.vn/tour/1-round-ho-chi-minh-city-panoramic-bus-tour/"
+      },
+      "image": "/images/places/double-decker-bus.jpg",
+      "images": [
+        {
+          "url": "/images/places/double-decker-bus.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSS_Thaco_Sightseeing_120SS,_L%C3%AA_L%E1%BB%A3i_Boulevard,_Ho_Chi_Minh_City,_2023_(01).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/CSS_Thaco_Sightseeing_120SS%2C_L%C3%AA_L%E1%BB%A3i_Boulevard%2C_Ho_Chi_Minh_City%2C_2023_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Xe buýt 2 tầng trên đại lộ Lê Lợi năm 2023; ảnh tham khảo, không xác nhận xe/chuyến đang đặt",
+          "status": "source_attributed",
+          "isIllustrative": true
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hopon-hopoff.vn/tour/1-round-ho-chi-minh-city-panoramic-bus-tour/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Đến trước 15 phút. Trang nhà vận hành có hai mốc giờ cuối buổi tối khác nhau (20:30/22:30), cần hỏi lại khi đặt. Ghim chỉ khu vực đón ban ngày, chưa xác minh vị trí đỗ xe; không biểu diễn đường xe chạy. Vé một vòng không cho xuống rồi lên lại.",
+      "color": "#9570aa",
+      "mediaResearchTitle": "CSS Thaco Sightseeing 120SS, Lê Lợi Boulevard, Ho Chi Minh City, 2023 (01).jpg",
+      "experience": {
+        "type": "double_decker_bus",
+        "operator": "Ảnh Việt Hop On – Hop Off Việt Nam",
+        "durationMinutes": {
+          "min": 45,
+          "max": 60
+        },
+        "durationStatus": "operator_published",
+        "boardingPoints": [
+          {
+            "name": "Bưu điện Thành phố",
+            "address": "2 Công trường Công xã Paris, TP.HCM",
+            "service": "Ban ngày 08:00–15:30",
+            "coordinateAnchorId": "post-office"
+          },
+          {
+            "name": "92–96 Nguyễn Huệ",
+            "address": "92–96 Nguyễn Huệ, TP.HCM",
+            "service": "Buổi tối từ 16:00; xác nhận giờ cuối với nhà vận hành"
+          }
+        ],
+        "checkInMinutes": 15,
+        "scheduleUrl": "https://hopon-hopoff.vn/tour/1-round-ho-chi-minh-city-panoramic-bus-tour/",
+        "bookingUrl": "https://hopon-hopoff.vn/tour/1-round-ho-chi-minh-city-panoramic-bus-tour/",
+        "routeGeometry": null
+      },
+      "mediaCaption": "Xe buýt 2 tầng trên đại lộ Lê Lợi năm 2023; ảnh tham khảo, không xác nhận xe/chuyến đang đặt",
+      "mediaIsIllustrative": true
+    },
+    {
+      "id": "saigon-waterbus",
+      "datasetId": "hcm-022",
+      "name": "Saigon Waterbus — trải nghiệm từ bến Bạch Đằng",
+      "aliases": [
+        "water bus",
+        "buyt duong song"
+      ],
+      "category": "Trải nghiệm",
+      "area": "Ven sông",
+      "address": "Bến Bạch Đằng, 10B Tôn Đức Thắng, TP.HCM",
+      "description": "Ngắm thành phố từ buýt đường sông. Chọn bến đến, đặt riêng lượt đi và về theo lịch thực tế của Saigon Waterbus.",
+      "tags": [
+        "Waterbus",
+        "Buýt sông",
+        "Tàu",
+        "Ven sông",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7752396,
+      "lng": 106.7070023,
+      "locationStatus": "boarding_area_reference",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 9587113806,
+        "displayName": "Bến tàu Bạch Đằng, Tôn Đức Thắng, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/9587113806",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "Có chuyến hằng ngày; chọn giờ và bến theo lịch nhà vận hành",
+      "hoursStatus": "operator_published",
+      "price": 30000,
+      "cost": {
+        "min": 30000,
+        "max": 30000,
+        "currency": "VND",
+        "unit": "round_trip_ticket",
+        "label": "Tham khảo 30.000đ/người khứ hồi (15.000đ mỗi lượt); đặt và kiểm tra chỗ cho hai chiều",
+        "status": "operator_published",
+        "sourceUrl": "https://saigonwaterbus.com/water-bus"
+      },
+      "image": "/images/places/saigon-waterbus.jpg",
+      "images": [
+        {
+          "url": "/images/places/saigon-waterbus.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bus_in_the_Binh_An_station.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bus_in_the_Binh_An_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Pk.over",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "Tàu Waterbus tại bến Bình An; điểm đón trong hồ sơ là bến Bạch Đằng",
+          "status": "source_attributed",
+          "isIllustrative": true
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://saigonwaterbus.com/ben-tau-bach-dang",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        },
+        {
+          "url": "https://saigonwaterbus.com/water-bus",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "description",
+            "hours",
+            "cost",
+            "booking"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "90 phút là thời gian gợi ý cho trải nghiệm, không phải thời gian chạy tàu được xác nhận. Lịch, bến đến và lượt về phải kiểm tra riêng; ghim là bến lên tàu, chưa vẽ tuyến sông. Không nhầm với dịch vụ WaterGo.",
+      "color": "#9570aa",
+      "mediaResearchTitle": "Bus in the Binh An station.jpg",
+      "experience": {
+        "type": "waterbus",
+        "operator": "Saigon Waterbus",
+        "durationMinutes": null,
+        "durationStatus": "depends_on_selected_service",
+        "boardingPoints": [
+          {
+            "name": "Bến tàu Bạch Đằng",
+            "address": "10B Tôn Đức Thắng, TP.HCM",
+            "service": "Giờ khởi hành tùy bến đến/ngày đi"
+          }
+        ],
+        "scheduleUrl": "https://saigonwaterbus.com/water-bus",
+        "bookingUrl": "https://saigonwaterbus.com/",
+        "routeGeometry": null
+      },
+      "mediaCaption": "Tàu Waterbus tại bến Bình An; điểm đón trong hồ sơ là bến Bạch Đằng",
+      "mediaIsIllustrative": true
+    },
+    {
+      "id": "saigon-skydeck",
+      "datasetId": "hcm-023",
+      "name": "Saigon Skydeck — Bitexco",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Trung tâm",
+      "address": "Bitexco Financial Tower, 2 Hải Triều, TP.HCM",
+      "description": "Lên đài quan sát tại tòa Bitexco để ngắm thành phố và sông Sài Gòn, phù hợp chụp ảnh từ trên cao.",
+      "tags": [
+        "Đài quan sát",
+        "Trong nhà",
+        "Chụp ảnh",
+        "Hoàng hôn"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7718634,
+      "lng": 106.7044633,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 804073951,
+        "displayName": "Bitexco Financial Tower, 02, Hải Triều, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/804073951",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "09:30–21:30 (tham khảo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": 240000,
+      "cost": {
+        "min": 240000,
+        "max": 240000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Giá tham khảo theo cổng du lịch; kiểm tra gói vé hiện hành",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/saigon-skydeck-bitexco-financial-tower"
+      },
+      "image": "/images/places/saigon-skydeck.jpg",
+      "images": [
+        {
+          "url": "/images/places/saigon-skydeck.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bitexco_Financial_Tower,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_02.JPG",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bitexco_Financial_Tower%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Bên ngoài tòa Bitexco; không phải ảnh trong đài quan sát",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/saigon-skydeck-bitexco-financial-tower",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giá/giờ theo nguồn tham khảo, chưa xác nhận với quầy vé. Ảnh tòa nhà không phải ảnh bên trong đài quan sát.",
+      "color": "#5488a5",
+      "mediaResearchTitle": "Bitexco Financial Tower, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 02.JPG",
+      "mediaCaption": "Bên ngoài tòa Bitexco; không phải ảnh trong đài quan sát",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "landmark-skyview",
+      "datasetId": "hcm-024",
+      "name": "Landmark 81 SkyView",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Bình Thạnh",
+      "address": "Vincom Center Landmark 81, 720A Điện Biên Phủ, TP.HCM",
+      "description": "Trải nghiệm đài quan sát trên cao của Landmark 81, ngắm sông và không gian đô thị quanh khu Tân Cảng.",
+      "tags": [
+        "Đài quan sát",
+        "Trong nhà",
+        "Chụp ảnh",
+        "Hoàng hôn"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.795,
+      "lng": 106.7219,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Landmark_81",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/landmark-skyview.jpg",
+      "images": [
+        {
+          "url": "/images/places/landmark-skyview.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landmark_81_in_2021.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Landmark_81_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Joefrance1995",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Bên ngoài tòa Landmark 81 năm 2021; không phải ảnh trong SkyView",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vinpearl.com/en/landmark-81-vietnam-discover-a-resort-paradise-in-the-clouds-in-saigon",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Vé SkyView khác với việc vào trung tâm thương mại/công viên. Listing Vincom có giá theo ngày nhưng hiện chuyển hướng khi mở trực tiếp, nên chưa chốt giá và giờ trong dataset. Ảnh toàn tòa nhà chỉ thể hiện công trình.",
+      "color": "#5488a5",
+      "mediaResearchTitle": "Landmark 81 in 2021.jpg",
+      "mediaCaption": "Bên ngoài tòa Landmark 81 năm 2021; không phải ảnh trong SkyView",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "saigon-zoo",
+      "datasetId": "hcm-025",
+      "name": "Thảo Cầm Viên Sài Gòn",
+      "aliases": [
+        "Saigon Zoo",
+        "sở thú"
+      ],
+      "category": "Ngoài trời",
+      "area": "Trung tâm",
+      "address": "2 Nguyễn Bỉnh Khiêm, TP.HCM",
+      "description": "Dạo vườn cây và tìm hiểu các khu động vật, phù hợp dành một buổi cùng gia đình giữa trung tâm thành phố.",
+      "tags": [
+        "Gia đình",
+        "Cây xanh",
+        "Động vật",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 180,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7878424,
+      "lng": 106.7063352,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 32735038,
+        "displayName": "Thảo Cầm Viên Sài Gòn, 2, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/32735038",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:00–18:30; bán vé đến 17:30",
+      "hoursStatus": "operator_published",
+      "price": 60000,
+      "cost": {
+        "min": 60000,
+        "max": 60000,
+        "currency": "VND",
+        "unit": "height_based_ticket",
+        "label": "Vé cổng khách cao từ 1,3m; trẻ em có mức riêng, chưa gồm tour/trò chơi thêm",
+        "status": "operator_published",
+        "sourceUrl": "https://www.saigonzoo.vn/p/cau-hoi-thuong-gap-hp16.html"
+      },
+      "image": "/images/places/saigon-zoo.jpg",
+      "images": [
+        {
+          "url": "/images/places/saigon-zoo.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_n%C6%B0%E1%BB%9Bc_%E1%BB%9F_Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn.JPG",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/H%E1%BB%93_n%C6%B0%E1%BB%9Bc_%E1%BB%9F_Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Hoangvantoanajc",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Không gian hồ nước trong Thảo Cầm Viên",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.saigonzoo.vn/p/cau-hoi-thuong-gap-hp16.html",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giá vé tính theo chiều cao, không suy từ số người lớn/trẻ em trong form. Kiểm tra lịch từng khu trải nghiệm với nhà vận hành.",
+      "color": "#6f9b88",
+      "mediaResearchTitle": "Hồ nước ở Thảo Cầm Viên.JPG",
+      "mediaCaption": "Không gian hồ nước trong Thảo Cầm Viên",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "suoi-tien",
+      "datasetId": "hcm-026",
+      "name": "Khu du lịch văn hóa Suối Tiên",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Phía Đông",
+      "address": "120 Xa Lộ Hà Nội, phường Tăng Nhơn Phú, TP.HCM",
+      "description": "Dành nửa ngày cho công viên chủ đề với không gian văn hóa, cảnh quan và nhiều khu trò chơi mua vé theo lựa chọn.",
+      "tags": [
+        "Công viên chủ đề",
+        "Gia đình",
+        "Trò chơi",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 300,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.8618947,
+      "lng": 106.8025939,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 463548000,
+        "displayName": "Khu du lịch Suối Tiên, 120, Xa lộ Hà Nội, Khu phố 5, Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh, 71320, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/463548000",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "08:00–17:00; lễ/Tết có thể thay đổi",
+      "hoursStatus": "operator_published",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/suoi-tien.jpg",
+      "images": [
+        {
+          "url": "/images/places/suoi-tien.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:July_2023_Suoi_Tien_Park_40.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/July_2023_Suoi_Tien_Park_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "caption": "Không gian trong khu du lịch Suối Tiên, tháng 7/2023",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://suoitien.vn/thao-cam-vien",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Địa chỉ theo website vận hành (trục đường còn được gọi là Võ Nguyên Giáp). Vé vào cổng/gói trò chơi/khu nước có điều kiện khác nhau; chưa chốt một giá chung. Khá xa trung tâm, cần xem giới hạn km trước khi thêm vào ngày đi.",
+      "color": "#5488a5",
+      "mediaResearchTitle": "July 2023 Suoi Tien Park 40.jpg",
+      "mediaCaption": "Không gian trong khu du lịch Suối Tiên, tháng 7/2023",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "dam-sen-water",
+      "datasetId": "hcm-027",
+      "name": "Công viên nước Đầm Sen",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Đầm Sen",
+      "address": "3 Hòa Bình, TP.HCM",
+      "description": "Trải nghiệm hồ bơi, máng trượt và các trò chơi nước; phù hợp một buổi vui chơi cùng nhóm bạn hoặc gia đình.",
+      "tags": [
+        "Công viên nước",
+        "Gia đình",
+        "Trò chơi"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 240,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7681426,
+      "lng": 106.6363015,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 377308558,
+        "displayName": "Công viên Nước Đầm Sen, 3, Hòa Bình, Khu phố 40, Phường Tân Phú, Thành phố Hồ Chí Minh, 72017, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/377308558",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "09:00–18:00; thứ bảy/chủ nhật từ 08:30; nghỉ định kỳ thứ ba; ngừng bán vé 16:30",
+      "hoursStatus": "operator_published",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://damsenwaterpark.com.vn/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Công viên nước và Công viên văn hóa Đầm Sen là hai khu có đơn vị/vé riêng. Kiểm tra giá theo chiều cao, lịch nghỉ/lễ và giới hạn từng trò chơi tại nhà vận hành. Không gộp hai khu thành một vé.",
+      "color": "#5488a5",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "vietopia",
+      "datasetId": "hcm-028",
+      "name": "Vietopia — thành phố hướng nghiệp cho trẻ em",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Phía Nam",
+      "address": "98 Nguyễn Thị Thập, khu đô thị Him Lam, phường Tân Hưng, TP.HCM",
+      "description": "Không gian vui chơi trong nhà cho trẻ 3–15 tuổi trải nghiệm các nghề nghiệp qua mô hình nhập vai.",
+      "tags": [
+        "Gia đình",
+        "Trẻ em",
+        "Hướng nghiệp",
+        "Trong nhà"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 240,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7422,
+      "lng": 106.6946909,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 1155266139,
+        "displayName": "Vietopia, Đường số 9, Khu dân cư Him Lam, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/1155266139",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vietopia.com.vn/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Địa chỉ theo thông tin liên hệ hiện hành của đơn vị; tài liệu khác có lối 2–4 đường số 9 cùng khu Him Lam. Kiểm tra lối vào trên vé. Vé và lịch chia theo đối tượng/gói, không mặc định phù hợp cho nhóm chỉ có người lớn.",
+      "color": "#5488a5",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "dam-sen-cultural",
+      "datasetId": "hcm-029",
+      "name": "Công viên văn hóa Đầm Sen",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Đầm Sen",
+      "address": "Cổng 1A Lạc Long Quân hoặc 3 Hòa Bình, TP.HCM",
+      "description": "Khám phá công viên văn hóa, cảnh quan và các khu trò chơi; lựa chọn vé tham quan hoặc gói trò chơi phù hợp.",
+      "tags": [
+        "Công viên chủ đề",
+        "Gia đình",
+        "Trò chơi",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 240,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7643251,
+      "lng": 106.6387195,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 32735046,
+        "displayName": "Công viên Văn hóa Đầm Sen, Hẻm 22/9A Hòa Bình, Khu phố 12, Phường Hòa Bình, Thành phố Hồ Chí Minh, 72623, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/32735046",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "Thứ hai–thứ năm 07:30–18:00; thứ sáu–chủ nhật 07:30–20:00 (theo trang chủ)",
+      "hoursStatus": "operator_published",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/dam-sen-cultural.jpg",
+      "images": [
+        {
+          "url": "/images/places/dam-sen-cultural.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dam_Sen_Park_20140816.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Dam_Sen_Park_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Yanee134",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Công viên văn hóa Đầm Sen năm 2014; cảnh quan hiện tại có thể thay đổi",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://damsenpark.vn/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Là khu Đầm Sen khô, khác Công viên nước. Trang liên hệ cũ ghi giờ khác trang chủ; ưu tiên lịch trang chủ và xác nhận lại trước chuyến đi. Chưa chọn một gói vé chung cho mọi trò chơi.",
+      "color": "#5488a5",
+      "mediaResearchTitle": "Dam Sen Park 20140816.jpg",
+      "mediaCaption": "Công viên văn hóa Đầm Sen năm 2014; cảnh quan hiện tại có thể thay đổi",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "history-museum",
+      "datasetId": "hcm-030",
+      "name": "Bảo tàng Lịch sử TP.HCM",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Trung tâm",
+      "address": "2 Nguyễn Bỉnh Khiêm, TP.HCM",
+      "description": "Tìm hiểu các bộ sưu tập khảo cổ, lịch sử và mỹ thuật cổ trong khuôn viên bên cạnh Thảo Cầm Viên.",
+      "tags": [
+        "Lịch sử",
+        "Bảo tàng",
+        "Trong nhà",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7879719,
+      "lng": 106.7049563,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "relation",
+        "osmId": 17758150,
+        "displayName": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh, 2, Nguyễn Thị Minh Khai, Khu phố 1, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+        "url": "https://www.openstreetmap.org/relation/17758150",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "Thứ ba–chủ nhật: 08:00–11:30 và 13:00–17:00; nghỉ thứ hai",
+      "hoursStatus": "operator_published",
+      "price": 60000,
+      "cost": {
+        "min": 60000,
+        "max": 60000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé tham quan thông thường; có đối tượng miễn/giảm cần giấy tờ",
+        "status": "operator_published",
+        "validFrom": "2026-10-01",
+        "sourceUrl": "https://www.baotanglichsutphcm.com.vn/ban-tin/thong-bao-thay-doi-muc-phi-tham-quan-bao-tang"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.baotanglichsutphcm.com.vn/",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Vé riêng với Thảo Cầm Viên dù cùng số 2 Nguyễn Bỉnh Khiêm. Giá theo thông báo hiệu lực 01/10/2026; chưa tự áp dụng các trường hợp miễn/giảm trong lịch mẫu.",
+      "color": "#e2735c",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "ao-dai-museum",
+      "datasetId": "hcm-031",
+      "name": "Bảo tàng Áo Dài",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Phía Đông",
+      "address": "206/19/30 Long Thuận, phường Long Phước, TP.HCM",
+      "description": "Tìm hiểu trang phục áo dài trong không gian nhà vườn và dành thời gian chụp ảnh cùng kiến trúc truyền thống.",
+      "tags": [
+        "Áo dài",
+        "Bảo tàng",
+        "Nhà vườn",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 120,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.8097524,
+      "lng": 106.8497582,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 4131348092,
+        "displayName": "Bảo Tàng Áo Dài, Long Thuận, Khu phố 6, Phường Long Phước, Thành phố Hồ Chí Minh, 71214, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/4131348092",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "08:30–17:30 (theo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": 50000,
+      "cost": {
+        "min": 50000,
+        "max": 50000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé tham khảo theo cổng du lịch; chưa gồm thuê áo dài/chụp ảnh dịch vụ",
+        "status": "tourism_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-ao-dai"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/bao-tang-ao-dai",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Cách trung tâm khá xa; kiểm tra đường vào, giá và dịch vụ chụp ảnh/thuê áo dài với cơ sở trước khi đi.",
+      "color": "#e2735c",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "thien-hau",
+      "datasetId": "hcm-032",
+      "name": "Chùa Bà Thiên Hậu — Tuệ Thành Hội quán",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Chợ Lớn",
+      "address": "710 Nguyễn Trãi, TP.HCM",
+      "description": "Ngắm kiến trúc hội quán người Hoa, các chi tiết gốm trang trí và không gian tín ngưỡng ở Chợ Lớn.",
+      "tags": [
+        "Kiến trúc",
+        "Tôn giáo",
+        "Chợ Lớn",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7529111,
+      "lng": 106.6611722,
+      "locationStatus": "published_reference",
+      "coordinateSource": {
+        "provider": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thien_Hau_Temple_of_Cholon",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/thien-hau.jpg",
+      "images": [
+        {
+          "url": "/images/places/thien-hau.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thien_Hau_Temple,_Ho_Chi_Minh_City_PB309850.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Thien_Hau_Temple%2C_Ho_Chi_Minh_City_PB309850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "兵庫胡志明倶楽部",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "Chùa Bà Thiên Hậu tại Chợ Lớn",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vietnamtourism.vn/index.php/tourism/items/2216/4",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Đây là chùa trên đường Nguyễn Trãi ở Chợ Lớn, không phải miếu Thiên Hậu tại Thủ Dầu Một. Tôn trọng sinh hoạt tín ngưỡng, hỏi trước khi chụp trong điện thờ; chưa xác minh giờ/giá.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Thien Hau Temple, Ho Chi Minh City PB309850.jpg",
+      "mediaCaption": "Chùa Bà Thiên Hậu tại Chợ Lớn",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "jade-emperor",
+      "datasetId": "hcm-033",
+      "name": "Chùa Ngọc Hoàng — Phước Hải Tự",
+      "aliases": [
+        "Jade Emperor Pagoda"
+      ],
+      "category": "Văn hóa",
+      "area": "Đa Kao – Tân Định",
+      "address": "73 Mai Thị Lựu, TP.HCM",
+      "description": "Ghé công trình tín ngưỡng với kiến trúc và trang trí truyền thống; giữ yên lặng và ăn mặc phù hợp khi tham quan.",
+      "tags": [
+        "Kiến trúc",
+        "Tôn giáo",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7915282,
+      "lng": 106.6976869,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 1272651080,
+        "displayName": "Chùa Ngọc Hoàng, 73, Mai Thị Lựu, Khu phố 12, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/1272651080",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:00–17:30; ngày mùng một/rằm có thể mở khác (theo cổng du lịch)",
+      "hoursStatus": "tourism_reference",
+      "price": null,
+      "cost": null,
+      "image": "/images/places/jade-emperor.jpg",
+      "images": [
+        {
+          "url": "/images/places/jade-emperor.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Pagoda_Saigon.jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jade_Emperor_Pagoda_Saigon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Ymblanter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "Chùa Ngọc Hoàng tại TP.HCM",
+          "status": "source_attributed",
+          "isIllustrative": false
+        }
+      ],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/chua-ngoc-hoang",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Hỏi ban quản lý trước khi quay/chụp ảnh trong điện thờ. Giờ dịp lễ có thể thay đổi; chưa có bảng giá vào cửa được xác minh.",
+      "color": "#e2735c",
+      "mediaResearchTitle": "Jade Emperor Pagoda Saigon.jpg",
+      "mediaCaption": "Chùa Ngọc Hoàng tại TP.HCM",
+      "mediaIsIllustrative": false
+    },
+    {
+      "id": "ho-thi-ky",
+      "datasetId": "hcm-034",
+      "name": "Chợ hoa và khu ẩm thực Hồ Thị Kỷ",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Hồ Thị Kỷ – Bàn Cờ",
+      "address": "Đường Hồ Thị Kỷ và khu hẻm chợ, phường Vườn Lài, TP.HCM",
+      "description": "Dạo chợ hoa và khám phá các hàng ăn trong khu hẻm Hồ Thị Kỷ, chọn món theo từng quầy thay vì một thực đơn chung.",
+      "tags": [
+        "Chợ hoa",
+        "Ăn vặt",
+        "Ẩm thực đường phố",
+        "Chụp ảnh",
+        "Buổi tối"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/am-thuc-duong-pho-sai-gon",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Chợ hoa và hàng ăn không cùng lịch hoạt động. Giá/giờ tùy quầy; ghim chỉ vị trí khu chợ, chưa chọn nhà hàng hay một lối vào duy nhất. Kết quả geocoder chỉ trả đường hoặc ranh giới thành phố, nên chưa đặt ghim cho khu chợ.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "vinh-khanh",
+      "datasetId": "hcm-035",
+      "name": "Phố ẩm thực Vĩnh Khánh",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Vĩnh Khánh – Xóm Chiếu",
+      "address": "Đường Vĩnh Khánh, khu Quận 4 cũ, TP.HCM",
+      "description": "Khám phá khu phố với các hàng ốc, hải sản và món ăn buổi tối. Chọn quán và xem giá từng món trước khi gọi.",
+      "tags": [
+        "Ốc",
+        "Hải sản",
+        "Ẩm thực đường phố",
+        "Buổi tối"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 120,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.760856,
+      "lng": 106.7046426,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "way",
+        "osmId": 32578226,
+        "displayName": "Vĩnh Khánh, Khu phố 6, Phường Khánh Hội, Thành phố Hồ Chí Minh, 72822, Việt Nam",
+        "url": "https://www.openstreetmap.org/way/32578226",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/am-thuc-duong-pho-sai-gon",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Hồ sơ mô tả cả khu phố, không đại diện cho một quán cụ thể. Chưa xác minh một mức giá hay giờ mở cửa áp dụng cho toàn phố.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "com-tam-ba-ghien",
+      "datasetId": "hcm-036",
+      "name": "Cơm Tấm Ba Ghiền",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Phú Nhuận",
+      "address": "84 Đặng Văn Ngữ, TP.HCM",
+      "description": "Ghé ăn cơm tấm với sườn nướng và các món ăn kèm tại địa chỉ được giới thiệu trong MICHELIN Guide.",
+      "tags": [
+        "Cơm tấm",
+        "Sườn nướng",
+        "Món Việt",
+        "Ăn uống"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "coordinateSource": null,
+      "hours": "09:00–21:30 (theo listing MICHELIN)",
+      "hoursStatus": "listing_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://guide.michelin.com/sg/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Nguồn MICHELIN dùng để đối chiếu địa chỉ/món ăn/giờ, không chuyển ký hiệu giá thành số tiền hoặc điểm rating. Chưa có thực đơn giá đã xác minh.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "banh-xeo-46a",
+      "datasetId": "hcm-037",
+      "name": "Bánh Xèo 46A",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Đa Kao – Tân Định",
+      "address": "46 Đinh Công Tráng, TP.HCM",
+      "description": "Thưởng thức bánh xèo nhân tôm, thịt, giá và đậu, ăn kèm rau tại quán trên đường Đinh Công Tráng.",
+      "tags": [
+        "Bánh xèo",
+        "Món Việt",
+        "Ăn uống"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7896047,
+      "lng": 106.6912995,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 3506699501,
+        "displayName": "Bánh Xèo 46A, 46A, Đinh Công Tráng, Khu phố 10, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/3506699501",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "10:00–13:50 và 16:00–20:50 (theo listing MICHELIN)",
+      "hoursStatus": "listing_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Có khoảng nghỉ giữa hai ca theo listing; xác nhận lại giờ và thực đơn khi đến. Không sao chép hình ảnh/đánh giá có bản quyền từ MICHELIN.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "oc-dao",
+      "datasetId": "hcm-038",
+      "name": "Ốc Đào — Nguyễn Trãi",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Trung tâm",
+      "address": "212B/D48 Nguyễn Trãi, TP.HCM",
+      "description": "Ghé quán ốc và hải sản trong hẻm Nguyễn Trãi, chọn món theo thực đơn và hỏi giá các loại bán theo thời giá.",
+      "tags": [
+        "Ốc",
+        "Hải sản",
+        "Ăn uống",
+        "Trong nhà"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7652142,
+      "lng": 106.6846551,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 13541335703,
+        "displayName": "Oc Dao, Hẻm 212B Nguyễn Trãi, Khu phố 2, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh, 71011, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/13541335703",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "11:00–22:15 (theo listing MICHELIN)",
+      "hoursStatus": "listing_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-%C4%91ao",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Dùng đúng địa chỉ chi nhánh Nguyễn Trãi, không nhầm các quán cùng tên. Giá một số hải sản theo thời điểm; chưa xác minh ngân sách/người.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "bun-thit-nuong-hoang-van",
+      "datasetId": "hcm-039",
+      "name": "Bún Thịt Nướng Hoàng Văn",
+      "aliases": [],
+      "category": "Ẩm thực",
+      "area": "Tân Bình – Tân Hòa",
+      "address": "137 Chấn Hưng, TP.HCM",
+      "description": "Thử bún thịt nướng ăn cùng rau, nước mắm và các món ăn kèm tại địa chỉ Chấn Hưng được MICHELIN Guide giới thiệu.",
+      "tags": [
+        "Bún thịt nướng",
+        "Món Việt",
+        "Ăn uống"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7855677,
+      "lng": 106.6628152,
+      "locationStatus": "address_reference",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 5293846901,
+        "displayName": "137, Chấn Hưng, Phường Tân Hòa, Thành phố Hồ Chí Minh, 72125, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/5293846901",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": "07:00–20:30 (theo listing MICHELIN)",
+      "hoursStatus": "listing_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://guide.michelin.com/sg/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/bun-thit-nuong-hoang-van",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Giờ là thông tin listing, cần kiểm tra trước khi đi. Chưa có giá món hoặc rating được cấp phép để nhập vào web. Tọa độ tham khảo theo số nhà 137, chưa xác minh cửa vào quán.",
+      "color": "#dba453",
+      "mediaResearchTitle": null
+    },
+    {
+      "id": "cheo-leo",
+      "datasetId": "hcm-040",
+      "name": "Cà phê Cheo Leo",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Hồ Thị Kỷ – Bàn Cờ",
+      "address": "109/36 Nguyễn Thiện Thuật, TP.HCM",
+      "description": "Dừng chân trong hẻm Nguyễn Thiện Thuật để tìm hiểu và thưởng thức kiểu cà phê vợt truyền thống.",
+      "tags": [
+        "Cà phê vợt",
+        "Hoài niệm",
+        "Nghỉ chân"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 60,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7669052,
+      "lng": 106.6798031,
+      "locationStatus": "osm_candidate",
+      "coordinateSource": {
+        "provider": "OpenStreetMap/Nominatim",
+        "osmType": "node",
+        "osmId": 6215109985,
+        "displayName": "Quán Cà Phê Cheo Leo, Hẻm 609 Nguyễn Đình Chiểu, Khu phố 19, Phường Bàn Cờ, Thành phố Hồ Chí Minh, 72420, Việt Nam",
+        "url": "https://www.openstreetmap.org/node/6215109985",
+        "checkedAt": "2026-11-18",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": "unknown",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.vietnamairlines.com/~/media/Upload/HCMCGUIDENOV23VIE1.pdf",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        },
+        {
+          "url": "https://www.vinaspot.com/en/v/cheo-leo/visit",
+          "accessedAt": "2026-11-18",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-11-18",
+      "notes": "Ấn phẩm Heritage khảo sát năm 2023 và nguồn listing hiện có cùng địa chỉ; không dùng giá/giờ cũ làm giá hiện hành. Chưa chốt giờ, giá hoặc quyền tái sử dụng ảnh của quán.",
+      "color": "#aa8270",
+      "mediaResearchTitle": null
+    }
+  ]
+}

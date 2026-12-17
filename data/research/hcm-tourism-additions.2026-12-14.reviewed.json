@@ -1,0 +1,737 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-14",
+  "places": [
+    {
+      "id": "khu-di-tich-lich-su-dia-dao-cu-chi",
+      "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
+      "address": "Tỉnh lộ 15, Ấp Phú Hiệp, Xã Phú Mỹ Hưng, Huyện Củ Chi, TP.HCM",
+      "officialUrl": "https://diadaocuchi.com.vn/",
+      "suggestedRegion": "Tây Bắc TP.HCM (Củ Chi)",
+      "description": "Khu di tích lịch sử quốc gia đặc biệt với hệ thống đường hầm dưới lòng đất, khu tái hiện vùng giải phóng và các hoạt động trải nghiệm ngoài trời.",
+      "experienceTypes": [
+        "văn hóa",
+        "lịch sử",
+        "ngoài trời"
+      ],
+      "location": {
+        "lat": 11.1432528,
+        "lng": 106.4632107,
+        "sourceUrl": "https://www.openstreetmap.org/node/4171787601",
+        "entranceVerified": false,
+        "status": "reference_matched"
+      },
+      "openingHours": {
+        "text": "07:00-17:00",
+        "weekly": null,
+        "lastAdmission": null,
+        "sourceUrl": "https://diadaocuchi.com.vn/"
+      },
+      "admission": {
+        "adultPriceMin": null,
+        "adultPriceMax": null,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [
+          "Tham quan khu vực địa đạo theo tuyến quy định"
+        ],
+        "excludes": [
+          "Bắn súng thể thao quốc phòng",
+          "Dịch vụ ăn uống và xe điện nội khu"
+        ],
+        "sourceUrl": "https://diadaocuchi.com.vn/"
+      },
+      "duration": {
+        "minMinutes": 180,
+        "suggestedMinutes": 240,
+        "maxMinutes": 360,
+        "classification": "half_day",
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": true,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null,
+        "notes": "Có khu vực nhà hàng và quầy phục vụ ăn uống trong khuôn viên di tích; quy định mang thức ăn từ ngoài vào và ra ngoài quay lại chưa được công bố rõ.",
+        "sourceUrl": "https://diadaocuchi.com.vn/"
+      },
+      "travelFromCentralHCM": {
+        "origin": "Chợ Bến Thành",
+        "oneWayKm": null,
+        "roundTripKm": null,
+        "minutes": null,
+        "mode": null,
+        "basis": null,
+        "sourceUrl": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://diadaocuchi.com.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "openingHours",
+            "dining"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4171787601",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://ttbc-hcm.gov.vn/di-tich-lich-su-dia-dao-cu-chi-ky-quan-nghe-thuat-quan-su-doc-dao-1012640.html",
+          "supports": [
+            "identity",
+            "historical_site_context"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "openingHours.weekly",
+        "openingHours.lastAdmission",
+        "admission.adultPriceMin",
+        "admission.adultPriceMax",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed",
+        "travelFromCentralHCM.oneWayKm",
+        "travelFromCentralHCM.roundTripKm",
+        "travelFromCentralHCM.minutes",
+        "images"
+      ],
+      "conflicts": [],
+      "notes": "Bất lợi di chuyển: nằm ở huyện Củ Chi cách xa khu vực trung tâm TP.HCM, tổng quãng đường cả lượt đi và về lớn hơn nhiều so với ngưỡng 20 km/ngày.",
+      "verification": {
+        "reviewedAt": "2026-12-14",
+        "planningReady": false,
+        "importedToWeb": false,
+        "notice": "Bản gửi tự ghi chưa tra cứu mạng. Ngày checkedAt trong bản gửi không được coi là bằng chứng đã đọc nguồn; xem phần đối chiếu độc lập.",
+        "disposition": "new_candidate",
+        "coordinateStatus": "osm_venue_reference_not_verified_entrance",
+        "hoursStatus": "input_daily_claim_secondary_reference_weekly_not_finalized",
+        "admissionStatus": "unknown",
+        "sourceAccessNotes": [
+          "Trang diadaocuchi.com.vn không đọc được trong lượt đối chiếu; không tự xác nhận nội dung trang chủ.",
+          "Có nguồn hướng dẫn thứ cấp và cổng thông tin thành phố hỗ trợ định danh Bến Dược; bảng giá/giờ hiện hành chưa chốt từ đơn vị vận hành."
+        ]
+      },
+      "editorialRegionCandidate": {
+        "id": "cu-chi",
+        "name": "Củ Chi"
+      },
+      "travelLowerBound": {
+        "originId": "ben-thanh",
+        "originName": "Chợ Bến Thành",
+        "originLat": 10.7725301,
+        "originLng": 106.6980365,
+        "oneWayKm": 48.543,
+        "roundTripKm": 97.087,
+        "basis": "great_circle_lower_bound_not_road_distance",
+        "within20kmDailyRoundTrip": "ruled_out",
+        "notice": "Không thay khoảng cách đường đi hoặc thời gian di chuyển. Ghim chưa xác minh cổng vào; chưa tính phà/chờ."
+      },
+      "scopeClarification": "Địa chỉ ấp Phú Hiệp/Tỉnh lộ 15 khớp khu Bến Dược. Chọn ghim Địa Đạo Bến Dược, không dùng ghim Bến Đình cho cùng hồ sơ."
+    },
+    {
+      "id": "khu-du-lich-sinh-thai-vam-sat",
+      "name": "Khu Du lịch Sinh thái Vàm Sát",
+      "address": "Tiểu khu 15A, Xã Lý Nhơn, Huyện Cần Giờ, TP.HCM",
+      "officialUrl": "https://vamsat.vn/",
+      "suggestedRegion": "Đông Nam TP.HCM (Cần Giờ)",
+      "description": "Khu du lịch sinh thái thuộc Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ với tháp Tang Bồng, đầm Dơi, tràm Chim và câu cá sấu.",
+      "experienceTypes": [
+        "thiên nhiên",
+        "sinh thái",
+        "ngoài trời"
+      ],
+      "location": {
+        "lat": 10.489441,
+        "lng": 106.7958226,
+        "sourceUrl": "https://www.openstreetmap.org/node/4187221190",
+        "entranceVerified": false,
+        "status": "reference_matched"
+      },
+      "openingHours": {
+        "text": "Mon-Sun: 07:30-17:00",
+        "weekly": {
+          "mon": [
+            "07:30-17:00"
+          ],
+          "tue": [
+            "07:30-17:00"
+          ],
+          "wed": [
+            "07:30-17:00"
+          ],
+          "thu": [
+            "07:30-17:00"
+          ],
+          "fri": [
+            "07:30-17:00"
+          ],
+          "sat": [
+            "07:30-17:00"
+          ],
+          "sun": [
+            "07:30-17:00"
+          ]
+        },
+        "lastAdmission": null,
+        "sourceUrl": "https://vamsat.vn/",
+        "status": "operator_website_reference"
+      },
+      "admission": {
+        "adultPriceMin": 60000,
+        "adultPriceMax": 60000,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [
+          "Vé vào cổng đường bộ và xe sinh thái trung chuyển theo mục giá dịch vụ"
+        ],
+        "excludes": [
+          "Đi cano/thuyền tham quan các tuyến rừng ngập mặn",
+          "Câu cá sấu và các trò chơi dịch vụ riêng lẻ"
+        ],
+        "sourceUrl": "https://vamsat.vn/bang-gia-dich-vu/",
+        "status": "operator_undated_reference_with_conflict"
+      },
+      "duration": {
+        "minMinutes": 240,
+        "suggestedMinutes": 360,
+        "maxMinutes": 480,
+        "classification": "full_day",
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": true,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null,
+        "notes": "Có nhà hàng phục vụ đặc sản địa phương trong khu sinh thái; chưa có thông tin xác nhận về quy định mang đồ ăn ngoài và ra vào lại.",
+        "sourceUrl": "https://vamsat.vn/"
+      },
+      "travelFromCentralHCM": {
+        "origin": "Chợ Bến Thành",
+        "oneWayKm": null,
+        "roundTripKm": null,
+        "minutes": null,
+        "mode": null,
+        "basis": null,
+        "sourceUrl": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://vamsat.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "dining"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4187221190",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours_reference",
+            "dining"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/bang-gia-dich-vu/",
+          "supports": [
+            "admission_observations",
+            "price_conflict"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/duong-di-vam-sat/",
+          "supports": [
+            "road_access_reference",
+            "ferry_route_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "openingHours.lastAdmission",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed",
+        "travelFromCentralHCM.oneWayKm",
+        "travelFromCentralHCM.roundTripKm",
+        "travelFromCentralHCM.minutes",
+        "images"
+      ],
+      "conflicts": [
+        "Cùng trang giá ghi vé vào cổng đường bộ 60.000đ và Combo 1 gồm vé cổng/xe trung chuyển 55.000đ. Chưa có ngày hiệu lực rõ; không gộp thành khoảng giá hoặc coi là giá hiện hành đã xác nhận."
+      ],
+      "notes": "Bất lợi di chuyển: nằm tại huyện Cần Giờ cách xa trung tâm TP.HCM và phải qua phà Bình Khánh, tổng quãng đường khứ hồi vượt xa giới hạn 20 km/ngày.",
+      "verification": {
+        "reviewedAt": "2026-12-14",
+        "planningReady": false,
+        "importedToWeb": false,
+        "notice": "Bản gửi tự ghi chưa tra cứu mạng. Ngày checkedAt trong bản gửi không được coi là bằng chứng đã đọc nguồn; xem phần đối chiếu độc lập.",
+        "disposition": "new_candidate",
+        "coordinateStatus": "osm_venue_reference_not_verified_entrance",
+        "hoursStatus": "operator_weekly_reference",
+        "admissionStatus": "undated_page_conflicting_package_prices",
+        "admissionObservations": [
+          {
+            "type": "road_admission",
+            "amount": 60000,
+            "currency": "VND",
+            "includes": [
+              "xe sinh thái trung chuyển"
+            ]
+          },
+          {
+            "type": "combo_1",
+            "amount": 55000,
+            "currency": "VND",
+            "notice": "Gói khác, có mâu thuẫn cần hỏi đơn vị; không dùng làm mức tối thiểu vé cổng."
+          }
+        ]
+      },
+      "editorialRegionCandidate": {
+        "id": "can-gio",
+        "name": "Cần Giờ"
+      },
+      "travelLowerBound": {
+        "originId": "ben-thanh",
+        "originName": "Chợ Bến Thành",
+        "originLat": 10.7725301,
+        "originLng": 106.6980365,
+        "oneWayKm": 33.243,
+        "roundTripKm": 66.485,
+        "basis": "great_circle_lower_bound_not_road_distance",
+        "within20kmDailyRoundTrip": "ruled_out",
+        "notice": "Không thay khoảng cách đường đi hoặc thời gian di chuyển. Ghim chưa xác minh cổng vào; chưa tính phà/chờ."
+      }
+    },
+    {
+      "id": "khu-du-lich-van-thanh",
+      "name": "Khu Du lịch Văn Thánh",
+      "address": "48/10 Điện Biên Phủ, Phường 22, Quận Bình Thạnh, TP.HCM",
+      "officialUrl": "https://binhquoi.vn/overview/khu-du-lich-van-thanh/",
+      "suggestedRegion": "Đông Bắc trung tâm TP.HCM (Bình Thạnh)",
+      "description": "Khu du lịch xanh ven sông với hồ bơi, sân vườn, chòi lá và các hoạt động dã ngoại, ẩm thực ngoài trời gần trung tâm.",
+      "experienceTypes": [
+        "ngoài trời",
+        "vui chơi",
+        "ẩm thực"
+      ],
+      "location": {
+        "lat": 10.7976083,
+        "lng": 106.7156151,
+        "sourceUrl": "https://www.openstreetmap.org/way/32735045",
+        "entranceVerified": false,
+        "status": "reference_matched"
+      },
+      "openingHours": {
+        "text": null,
+        "weekly": null,
+        "lastAdmission": null,
+        "sourceUrl": null
+      },
+      "admission": {
+        "adultPriceMin": null,
+        "adultPriceMax": null,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [],
+        "excludes": [
+          "Vé hồ bơi",
+          "Dịch vụ ăn uống và thuê chòi"
+        ],
+        "sourceUrl": "https://binhquoiresort.com.vn/"
+      },
+      "duration": {
+        "minMinutes": 120,
+        "suggestedMinutes": 180,
+        "maxMinutes": 300,
+        "classification": "half_day",
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": true,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null,
+        "notes": "Có hệ thống nhà hàng và tiệc buffet/sân vườn trong khu; quy định mang đồ ăn bên ngoài chưa rõ.",
+        "sourceUrl": "https://binhquoiresort.com.vn/"
+      },
+      "travelFromCentralHCM": {
+        "origin": "Chợ Bến Thành",
+        "oneWayKm": null,
+        "roundTripKm": null,
+        "minutes": null,
+        "mode": null,
+        "basis": null,
+        "sourceUrl": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://binhquoiresort.com.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "dining"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/32735045",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://binhquoi.vn/overview/khu-du-lich-van-thanh/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "dining",
+            "recreation_services"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "openingHours.text",
+        "openingHours.weekly",
+        "openingHours.lastAdmission",
+        "admission.adultPriceMin",
+        "admission.adultPriceMax",
+        "admission.includes",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed",
+        "travelFromCentralHCM.oneWayKm",
+        "travelFromCentralHCM.roundTripKm",
+        "travelFromCentralHCM.minutes",
+        "images"
+      ],
+      "conflicts": [
+        "Không tự áp giờ chung ở footer hệ thống Bình Quới cho riêng cơ sở Văn Thánh. Chưa chốt lịch tuần hoặc giá vé; không tự suy ra vào cổng miễn phí."
+      ],
+      "notes": "Thuộc hệ thống Làng Du lịch Bình Quới (Saigontourist Group).",
+      "verification": {
+        "reviewedAt": "2026-12-14",
+        "planningReady": false,
+        "importedToWeb": false,
+        "notice": "Bản gửi tự ghi chưa tra cứu mạng. Ngày checkedAt trong bản gửi không được coi là bằng chứng đã đọc nguồn; xem phần đối chiếu độc lập.",
+        "disposition": "new_candidate",
+        "coordinateStatus": "osm_venue_reference_not_verified_entrance",
+        "hoursStatus": "shared_site_hours_not_branch_verified",
+        "admissionStatus": "unknown",
+        "observations": [
+          {
+            "sourceUrl": "https://binhquoi.vn/overview/khu-du-lich-van-thanh/",
+            "hoursText": "07:30-21:00",
+            "scope": "Khối giờ chung cạnh footer của hệ thống, không xác nhận riêng từng ngày Văn Thánh."
+          }
+        ]
+      },
+      "editorialRegionCandidate": {
+        "id": "binh-thanh",
+        "name": "Bình Thạnh"
+      },
+      "travelLowerBound": {
+        "originId": "ben-thanh",
+        "originName": "Chợ Bến Thành",
+        "originLat": 10.7725301,
+        "originLng": 106.6980365,
+        "oneWayKm": 3.386,
+        "roundTripKm": 6.771,
+        "basis": "great_circle_lower_bound_not_road_distance",
+        "within20kmDailyRoundTrip": "not_ruled_out_requires_road_check",
+        "notice": "Không thay khoảng cách đường đi hoặc thời gian di chuyển. Ghim chưa xác minh cổng vào; chưa tính phà/chờ."
+      },
+      "originalOfficialUrl": "https://binhquoiresort.com.vn/"
+    },
+    {
+      "id": "bao-tang-my-thuat-tphcm",
+      "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "address": "97A Phó Đức Chính, Phường Nguyễn Thái Bình, Quận 1, TP.HCM",
+      "officialUrl": "http://baotangmythuattphcm.com.vn/",
+      "suggestedRegion": "Trung tâm TP.HCM (Quận 1)",
+      "description": "Công trình kiến trúc nghệ thuật trưng bày các bộ sưu tập mỹ thuật cổ đại, cận đại và đương đại của Việt Nam.",
+      "experienceTypes": [
+        "văn hóa",
+        "nghệ thuật"
+      ],
+      "location": {
+        "lat": null,
+        "lng": null,
+        "sourceUrl": null,
+        "entranceVerified": false
+      },
+      "openingHours": {
+        "text": "08:00-17:00",
+        "weekly": null,
+        "lastAdmission": null,
+        "sourceUrl": "http://baotangmythuattphcm.com.vn/"
+      },
+      "admission": {
+        "adultPriceMin": null,
+        "adultPriceMax": null,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [
+          "Tham quan các khu trưng bày thường xuyên và chuyên đề"
+        ],
+        "excludes": [],
+        "sourceUrl": "http://baotangmythuattphcm.com.vn/"
+      },
+      "duration": {
+        "minMinutes": 90,
+        "suggestedMinutes": 120,
+        "maxMinutes": 180,
+        "classification": "short",
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": null,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null,
+        "notes": "Nằm ngay khu vực trung tâm gần Chợ Bến Thành với nhiều hàng quán xung quanh; thông tin dịch vụ ăn uống và quy định mang thức ăn trong khuôn viên bảo tàng chưa xác nhận.",
+        "sourceUrl": null
+      },
+      "travelFromCentralHCM": {
+        "origin": "Chợ Bến Thành",
+        "oneWayKm": null,
+        "roundTripKm": null,
+        "minutes": null,
+        "mode": null,
+        "basis": null,
+        "sourceUrl": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://baotangmythuattphcm.com.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        }
+      ],
+      "missingFields": [
+        "location.lat",
+        "location.lng",
+        "openingHours.weekly",
+        "openingHours.lastAdmission",
+        "admission.adultPriceMin",
+        "admission.adultPriceMax",
+        "dining.onsiteAvailable",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed",
+        "travelFromCentralHCM.oneWayKm",
+        "travelFromCentralHCM.roundTripKm",
+        "travelFromCentralHCM.minutes",
+        "images"
+      ],
+      "conflicts": [],
+      "notes": "Địa điểm văn hóa ngay trung tâm Quận 1, thuận tiện kết hợp với cụm Bến Thành.",
+      "verification": {
+        "reviewedAt": "2026-12-14",
+        "planningReady": false,
+        "importedToWeb": false,
+        "notice": "Trùng tên và địa chỉ 97A Phó Đức Chính với fine-arts; không tạo ID hoặc cụm mới và không ghi đè hồ sơ chuẩn.",
+        "disposition": "duplicate_existing"
+      },
+      "canonicalId": "fine-arts"
+    },
+    {
+      "id": "thao-dien-village-the-factory-contemporary-arts-centre",
+      "name": "The Factory Contemporary Arts Centre",
+      "address": "15 Nguyễn Ư Dĩ, Phường Thảo Điền, TP. Thủ Đức, TP.HCM",
+      "officialUrl": "https://factoryartscentre.com/",
+      "suggestedRegion": "Phía Đông TP.HCM (Thảo Điền, Thủ Đức)",
+      "description": "Không gian nghệ thuật đương đại độc lập với các triển lãm mỹ thuật, sắp đặt và hoạt động sáng tạo văn hóa.",
+      "experienceTypes": [
+        "văn hóa",
+        "nghệ thuật"
+      ],
+      "location": {
+        "lat": null,
+        "lng": null,
+        "sourceUrl": null,
+        "entranceVerified": false
+      },
+      "openingHours": {
+        "text": null,
+        "weekly": null,
+        "lastAdmission": null,
+        "sourceUrl": null
+      },
+      "admission": {
+        "adultPriceMin": null,
+        "adultPriceMax": null,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [],
+        "excludes": [],
+        "sourceUrl": null
+      },
+      "duration": {
+        "minMinutes": 60,
+        "suggestedMinutes": 90,
+        "maxMinutes": 150,
+        "classification": "short",
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": null,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null,
+        "notes": "Chưa xác minh tình trạng hoạt động hiện tại của quầy cà phê/nhà hàng đi kèm và quy định mang thức ăn.",
+        "sourceUrl": null
+      },
+      "travelFromCentralHCM": {
+        "origin": "Chợ Bến Thành",
+        "oneWayKm": null,
+        "roundTripKm": null,
+        "minutes": null,
+        "mode": null,
+        "basis": null,
+        "sourceUrl": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://factoryartscentre.com/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://factoryartscentre.com/lien-he/",
+          "supports": [
+            "historical_identity",
+            "address_conflict"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://thethaovanhoa.vn/the-factory-tam-dong-cua-them-mot-khoang-trong-voi-nghe-thuat-duong-dai-20220301065256300.htm",
+          "supports": [
+            "historical_temporary_closure_2022"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "location.lat",
+        "location.lng",
+        "openingHours.text",
+        "openingHours.weekly",
+        "openingHours.lastAdmission",
+        "admission.adultPriceMin",
+        "admission.adultPriceMax",
+        "admission.includes",
+        "dining.onsiteAvailable",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed",
+        "travelFromCentralHCM.oneWayKm",
+        "travelFromCentralHCM.roundTripKm",
+        "travelFromCentralHCM.minutes",
+        "images"
+      ],
+      "conflicts": [
+        "Trang liên hệ có 15 Nguyễn Ư Dĩ trong nội dung và 165 Nguyễn Văn Hưởng ở footer.",
+        "Nguồn báo chí ghi tạm đóng cửa từ 01/03/2022; chưa có bằng chứng xác nhận mở lại trong lượt này. Không kết luận đóng cửa vĩnh viễn."
+      ],
+      "notes": "Cần kiểm tra lịch triển lãm và tình trạng mở cửa thực tế theo từng giai đoạn vì không gian nghệ thuật này có thể thay đổi địa điểm hoặc lịch hoạt động.",
+      "verification": {
+        "reviewedAt": "2026-12-14",
+        "planningReady": false,
+        "importedToWeb": false,
+        "notice": "Có tin tạm đóng cửa từ 01/03/2022; chưa xác nhận mở lại. Trang liên hệ còn nội dung cũ tại 15 Nguyễn Ư Dĩ và footer 165 Nguyễn Văn Hưởng; không chọn một địa chỉ làm hiện hành khi chưa rõ.",
+        "disposition": "pending_operating_status",
+        "coordinateStatus": "pending",
+        "hoursStatus": "historical_page_not_current_confirmation"
+      }
+    }
+  ],
+  "shortfalls": [
+    "Hệ thống không được phép gọi công cụ tìm kiếm trực tuyến trong lượt này, nên các trường cần đối chiếu dữ liệu động và thông số chi tiết (tọa độ lat/lng cổng vào, giá vé niêm yết hiện hành, lịch mở cửa theo từng ngày trong tuần, khoảng cách di chuyển từ Chợ Bến Thành và URL ảnh có bản quyền) đều được giữ null hoặc mảng rỗng theo đúng quy tắc không tự tạo dữ liệu.",
+    "Cần chạy một lượt tra cứu trực tuyến chuyên biệt để xác minh tình trạng mở cửa hiện tại của The Factory Contemporary Arts Centre và cập nhật bảng giá vé 2026 của Địa đạo Củ Chi, Vàm Sát, Khu Du lịch Văn Thánh và Bảo tàng Mỹ thuật TP.HCM."
+  ],
+  "reviewSummary": {
+    "reviewedAt": "2026-12-14",
+    "inputSha256": "6ff453e359854d5fd0f4b6534e70e67fcbce391a256eeeab39bc169720a1114f",
+    "inputRecords": 5,
+    "newCandidates": 3,
+    "duplicates": 1,
+    "pendingOperatingStatus": 1,
+    "newCoordinateReferences": 3,
+    "importedToWeb": false,
+    "newCandidateIds": [
+      "khu-di-tich-lich-su-dia-dao-cu-chi",
+      "khu-du-lich-sinh-thai-vam-sat",
+      "khu-du-lich-van-thanh"
+    ],
+    "duplicateMappings": {
+      "bao-tang-my-thuat-tphcm": "fine-arts"
+    },
+    "notice": "Ba ứng viên mới chưa nhập catalog/planner; không phải năm khu mới sẵn sàng. Giữ dữ liệu nguồn riêng; không giả lập tình trạng hoạt động hoặc tự nới giới hạn km."
+  },
+  "regionImpact": {
+    "currentSourceRegionLabels": 13,
+    "currentEligibleMainRegions": 5,
+    "currentEligibleMainVisits": 13,
+    "potentialSourceRegionLabelsIfAccepted": 15,
+    "potentialEligibleMainRegionsIfAllThreePlanningReady": 8,
+    "notice": "Củ Chi và Cần Giờ là nhãn khu mới; Bình Thạnh đã có nhãn nhưng chưa có điểm tham quan đủ điều kiện. Các số tiềm năng chưa áp dụng vào web. Hai vùng ngoại thành không phù hợp đi/về trong 20km/ngày từ ghim trung tâm đang dùng."
+  },
+  "reviewShortfalls": [
+    "Ba điểm mới vẫn cần hoàn thiện và nhập projection/hoạt động trước khi lập lịch.",
+    "Bảo tàng Mỹ thuật trùng, The Factory chờ xác nhận; muốn đúng năm điểm mới cần thêm hai hồ sơ thay thế.",
+    "Giá/giờ/ảnh chưa xác nhận đầy đủ, ảnh giữ trống; không sao chép ảnh chưa rõ quyền.",
+    "Không có năm cụm độc lập: Củ Chi, Cần Giờ, Bình Thạnh là ba vùng ứng viên; chưa tăng số khu planner trên web."
+  ]
+}

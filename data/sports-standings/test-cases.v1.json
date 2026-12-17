@@ -1,0 +1,162 @@
+{
+  "version": "1.0.0",
+  "seed": "seed.v1.json",
+  "cases": [
+    {
+      "id": "TC01-morning-three-way-tie",
+      "description": "Three teams have six points at the morning cutoff.",
+      "operation": "calculate_standings",
+      "asOf": "2026-12-03T09:00:00+07:00",
+      "assertions": [
+        {
+          "path": "rows[0].teamId",
+          "equals": "TEAM-SHK"
+        },
+        {
+          "path": "rows[1].teamId",
+          "equals": "TEAM-FAL"
+        },
+        {
+          "path": "rows[2].teamId",
+          "equals": "TEAM-TIG"
+        },
+        {
+          "path": "rows[0].points",
+          "equals": 6
+        },
+        {
+          "path": "rows[1].points",
+          "equals": 6
+        },
+        {
+          "path": "rows[2].points",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "TC02-incomplete-head-to-head",
+      "description": "Head-to-head criteria are skipped when any mutual match in the tied group is not confirmed.",
+      "operation": "explain_tie_break",
+      "asOf": "2026-12-03T09:00:00+07:00",
+      "teamIds": [
+        "TEAM-SHK",
+        "TEAM-FAL",
+        "TEAM-TIG"
+      ],
+      "expected": {
+        "headToHeadApplied": false,
+        "missingMutualMatchIds": [
+          "M008",
+          "M009",
+          "M010"
+        ],
+        "appliedCriteria": [
+          "overall_goal_difference",
+          "overall_goals_for"
+        ]
+      }
+    },
+    {
+      "id": "TC03-pending-result-excluded",
+      "description": "A submitted but unconfirmed 2-2 result does not affect played or points.",
+      "operation": "calculate_standings",
+      "asOf": "2026-12-03T09:00:00+07:00",
+      "assertions": [
+        {
+          "path": "excludedResultRevisionIds",
+          "contains": "RES-M007-R1"
+        },
+        {
+          "path": "team.TEAM-DRA.played",
+          "equals": 3
+        },
+        {
+          "path": "team.TEAM-PHX.played",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "TC04-correction-changes-live-table",
+      "description": "The referee correction from 1-0 to 0-0 changes only the live table after 10:05.",
+      "operation": "calculate_standings",
+      "asOf": "2026-12-03T10:05:00+07:00",
+      "assertions": [
+        {
+          "path": "includedResultRevisionIds",
+          "contains": "RES-M004-R2"
+        },
+        {
+          "path": "includedResultRevisionIds",
+          "notContains": "RES-M004-R1"
+        },
+        {
+          "path": "team.TEAM-FAL.points",
+          "equals": 4
+        },
+        {
+          "path": "team.TEAM-DRA.points",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "TC05-publication-is-immutable",
+      "description": "Retrieving the morning publication after the correction still returns revision 1 and the original rows.",
+      "operation": "get_publication",
+      "publicationId": "PUB-20261203-AM",
+      "retrievedAt": "2026-12-03T11:00:00+07:00",
+      "assertions": [
+        {
+          "path": "includedResultRevisionIds",
+          "contains": "RES-M004-R1"
+        },
+        {
+          "path": "includedResultRevisionIds",
+          "notContains": "RES-M004-R2"
+        },
+        {
+          "path": "rows[1].teamId",
+          "equals": "TEAM-FAL"
+        },
+        {
+          "path": "rows[1].points",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "TC06-boundary-before-correction",
+      "description": "Immediately before the correction, revision 1 is still effective.",
+      "operation": "select_effective_result_revision",
+      "matchId": "M004",
+      "asOf": "2026-12-03T10:04:59+07:00",
+      "expectedResultRevisionId": "RES-M004-R1"
+    },
+    {
+      "id": "TC07-boundary-at-correction",
+      "description": "At validFrom of the correction, revision 2 is effective and revision 1 is closed.",
+      "operation": "select_effective_result_revision",
+      "matchId": "M004",
+      "asOf": "2026-12-03T10:05:00+07:00",
+      "expectedResultRevisionId": "RES-M004-R2"
+    },
+    {
+      "id": "TC08-image-renders-from-snapshot",
+      "description": "Regenerating a historical image reads publication rows, never the current standings.",
+      "operation": "render_publication_image",
+      "publicationId": "PUB-20261203-AM",
+      "assertions": [
+        {
+          "path": "renderInput.type",
+          "equals": "publication_snapshot"
+        },
+        {
+          "path": "renderInput.publicationId",
+          "equals": "PUB-20261203-AM"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "live": {
+    "model": "Qwen-27B",
+    "date": "2026-12-14",
+    "cases": [
+      {
+        "prompt": "TP.HCM 2 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 40 km/chuyến. Ngân sách 1500000 đồng cả nhóm. Chỉ tham quan.",
+        "interpretStatus": 200,
+        "interpretationSource": "template",
+        "fields": {
+          "startDate": "2026-12-14",
+          "dayCount": 2,
+          "dailyKm": 25.0,
+          "totalKm": 40.0,
+          "budget": 1500000.0,
+          "travelers": 2,
+          "clusterRadiusKm": 4,
+          "regionPolicy": "distinct",
+          "pace": "relaxed"
+        },
+        "questions": [],
+        "pass": true,
+        "routingStatus": 200,
+        "regions": [
+          "Trung tâm",
+          "Ven sông"
+        ],
+        "dailyKm": [
+          1.37,
+          4.494
+        ],
+        "totalKm": 5.864,
+        "cost": 120000.0,
+        "violations": []
+      },
+      {
+        "prompt": "TP.HCM 3 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 60 km/chuyến. Ngân sách 2000000 đồng cả nhóm. Chỉ tham quan.",
+        "interpretStatus": 200,
+        "interpretationSource": "template",
+        "fields": {
+          "startDate": "2026-12-14",
+          "dayCount": 3,
+          "dailyKm": 25.0,
+          "totalKm": 60.0,
+          "budget": 2000000.0,
+          "travelers": 2,
+          "clusterRadiusKm": 4,
+          "regionPolicy": "distinct",
+          "pace": "relaxed"
+        },
+        "questions": [],
+        "pass": true,
+        "routingStatus": 200,
+        "regions": [
+          "Trung tâm",
+          "Pasteur – Võ Văn Tần",
+          "Ven sông"
+        ],
+        "dailyKm": [
+          1.37,
+          4.43,
+          4.494
+        ],
+        "totalKm": 10.294,
+        "cost": 120000.0,
+        "violations": []
+      },
+      {
+        "prompt": "TP.HCM 4 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 85 km/chuyến. Ngân sách 2600000 đồng cả nhóm. Chỉ tham quan.",
+        "interpretStatus": 200,
+        "interpretationSource": "template",
+        "fields": {
+          "startDate": "2026-12-14",
+          "dayCount": 4,
+          "dailyKm": 25.0,
+          "totalKm": 85.0,
+          "budget": 2600000.0,
+          "travelers": 2,
+          "clusterRadiusKm": 4,
+          "regionPolicy": "distinct",
+          "pace": "relaxed"
+        },
+        "questions": [],
+        "pass": true,
+        "routingStatus": 200,
+        "regions": [
+          "Trung tâm",
+          "Pasteur – Võ Văn Tần",
+          "Ven sông",
+          "Bình Thạnh"
+        ],
+        "dailyKm": [
+          1.37,
+          4.43,
+          4.494,
+          8.236
+        ],
+        "totalKm": 18.529,
+        "cost": 1520000.0,
+        "violations": []
+      },
+      {
+        "prompt": "TP.HCM 5 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 100 km/chuyến. Ngân sách 3000000 đồng cả nhóm. Chỉ tham quan.",
+        "interpretStatus": 200,
+        "interpretationSource": "template",
+        "fields": {},
+        "questions": [
+          "Hãy chọn từ 1 đến 4 ngày và kiểm tra lại ngày đi, số người, giới hạn km cùng ngân sách."
+        ],
+        "pass": true
+      },
+      {
+        "prompt": "Đổi chặng đến một điểm chưa đi ở ngày 1 sang taxi để đi bộ ít hơn. Giữ các địa điểm và khu của từng ngày.",
+        "aiStatus": 200,
+        "proposal": true,
+        "issues": [],
+        "pass": true
+      }
+    ]
+  },
+  "cafe": {
+    "prompt": "TP.HCM 1 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 25 km/chuyến. Ngân sách 1500000 đồng cả nhóm. Chỉ tham quan. Cà phê và xe buýt hai tầng, dự trù 100000 đồng cà phê mỗi người.",
+    "source": "template",
+    "km": 2.0769,
+    "cost": 500000.0,
+    "stops": 2,
+    "areas": [
+      "Trung tâm"
+    ],
+    "days": [
+      [
+        [
+          "double-decker-bus",
+          "08:38",
+          null
+        ],
+        [
+          "sai-gon-oi-nguyen-hue",
+          "10:05",
+          null
+        ]
+      ]
+    ],
+    "afterDelay": {
+      "km": 2.0769,
+      "cost": 500000.0,
+      "stops": 2,
+      "areas": [
+        "Trung tâm"
+      ],
+      "days": [
+        [
+          [
+            "double-decker-bus",
+            "09:08",
+            null
+          ],
+          [
+            "sai-gon-oi-nguyen-hue",
+            "10:35",
+            null
+          ]
+        ]
+      ]
+    },
+    "budgetDenial": [
+      "Tổng chi phí đã tính vượt ngân sách."
+    ],
+    "pass": true
+  },
+  "natural": {
+    "prompt": "Hai người du lịch TP.HCM ngày 15/12/2026, chỉ 1 ngày. Xuất phát từ Bưu điện Thành phố. Ngân sách 2 triệu đồng cho cả nhóm, tối đa 25 km ngày đó và 25 km cả chuyến. Bắt buộc ghé workshop làm gốm LemLab. Không xếp bữa ăn.",
+    "source": "qwen",
+    "km": 9.0321,
+    "cost": 700000.0,
+    "stops": 3,
+    "areas": [
+      "Phú Nhuận"
+    ],
+    "days": [
+      [
+        [
+          "ben-thanh",
+          "08:44",
+          null
+        ],
+        [
+          "lemlab-pottery-workshop",
+          "14:00",
+          null
+        ],
+        [
+          "tan-dinh",
+          "16:27",
+          null
+        ]
+      ]
+    ],
+    "pass": true
+  },
+  "meals": {
+    "prompt": "TP.HCM 2 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 32 km/ngày, 60 km/chuyến. Ngân sách 3000000 đồng cả nhóm. Có bữa ăn. Ưu tiên đa dạng điểm vui chơi, ngoài trời và chụp ảnh.",
+    "source": "template",
+    "km": 25.7122,
+    "cost": 2110000.0,
+    "stops": 12,
+    "areas": [
+      "Đa Kao – Tân Định",
+      "Ven sông"
+    ],
+    "days": [
+      [
+        [
+          "city-theatre",
+          "08:36",
+          null
+        ],
+        [
+          "bo-kho-co-mai-nguyen-thi-minh-khai",
+          "09:22",
+          "breakfast"
+        ],
+        [
+          "tan-dinh",
+          "09:59",
+          null
+        ],
+        [
+          "jade-emperor",
+          "10:45",
+          null
+        ],
+        [
+          "the-gangs-da-kao",
+          "11:40",
+          "lunch"
+        ],
+        [
+          "bun-bo-hue-31-mac-dinh-chi",
+          "17:30",
+          "dinner"
+        ]
+      ],
+      [
+        [
+          "banh-canh-he-bun-ca-phu-yen-18a-nguyen-thi-minh-khai",
+          "08:49",
+          "breakfast"
+        ],
+        [
+          "he-thong-nha-hang-kdl-van-thanh",
+          "11:30",
+          "lunch"
+        ],
+        [
+          "cong-vien-sang-tao-creative-park",
+          "12:27",
+          null
+        ],
+        [
+          "vincom-ice-rink-landmark-81",
+          "15:39",
+          null
+        ],
+        [
+          "vinhomes-central-park",
+          "17:01",
+          null
+        ],
+        [
+          "ngoai-6-16-42-nguyen-van-thuong",
+          "18:04",
+          "dinner"
+        ]
+      ]
+    ],
+    "pass": true
+  },
+  "compare": {
+    "prompt": "TP.HCM 2 ngày từ 2026-12-14, 2 người. Mỗi ngày một khu khác nhau. Tối đa 25 km/ngày, 40 km/chuyến. Ngân sách 1500000 đồng cả nhóm. Chỉ tham quan.",
+    "source": "template",
+    "options": {
+      "Cân bằng": {
+        "km": 5.8638,
+        "cost": 120000.0,
+        "stops": 4,
+        "areas": [
+          "Trung tâm",
+          "Ven sông"
+        ],
+        "days": [
+          [
+            [
+              "city-museum",
+              "08:35",
+              null
+            ],
+            [
+              "ben-thanh",
+              "10:12",
+              null
+            ]
+          ],
+          [
+            [
+              "trung-tam-trien-lam-quy-hoach-tphcm",
+              "09:00",
+              null
+            ],
+            [
+              "city-theatre",
+              "12:23",
+              null
+            ]
+          ]
+        ]
+      },
+      "Tiết kiệm": {
+        "km": 4.592,
+        "cost": 0.0,
+        "stops": 4,
+        "areas": [
+          "Ven sông",
+          "Trung tâm"
+        ],
+        "days": [
+          [
+            [
+              "city-theatre",
+              "08:36",
+              null
+            ],
+            [
+              "nguyen-hue",
+              "09:12",
+              null
+            ]
+          ],
+          [
+            [
+              "ho-con-rua",
+              "08:46",
+              null
+            ],
+            [
+              "ben-thanh",
+              "09:23",
+              null
+            ]
+          ]
+        ]
+      },
+      "Nhiều trải nghiệm": {
+        "km": 6.3345,
+        "cost": 120000.0,
+        "stops": 4,
+        "areas": [
+          "Trung tâm",
+          "Đa Kao – Tân Định"
+        ],
+        "days": [
+          [
+            [
+              "city-museum",
+              "08:35",
+              null
+            ],
+            [
+              "ben-thanh",
+              "10:12",
+              null
+            ]
+          ],
+          [
+            [
+              "jade-emperor",
+              "09:00",
+              null
+            ],
+            [
+              "city-theatre",
+              "10:15",
+              null
+            ]
+          ]
+        ]
+      }
+    },
+    "pass": true
+  }
+}

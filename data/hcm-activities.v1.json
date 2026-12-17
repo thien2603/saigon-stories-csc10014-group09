@@ -1,0 +1,1243 @@
+{
+  "version": "1.1.0",
+  "catalogVersion": "1.1.0",
+  "editedAt": "2026-12-10",
+  "notice": "Khu khám phá và nhãn trải nghiệm do biên tập, không phải địa giới hành chính. Không xác minh mới giờ, giá, cổng vào hoặc dịch vụ tại cơ sở. Cả ngày từ 360 phút và nửa ngày từ 180 phút là quy ước lập lịch, không phải giờ mở cửa.",
+  "places": [
+    {
+      "id": "independence",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Lịch sử",
+          "Kiến trúc",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Kiến trúc và lịch sử",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "war-remnants",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Lịch sử",
+          "Bảo tàng",
+          "Trong nhà"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "primaryExperience": "Bảo tàng",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "fine-arts",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Nghệ thuật",
+          "Bảo tàng",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Bảo tàng",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "city-museum",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Lịch sử",
+          "Bảo tàng",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Bảo tàng",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "post-office",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Kiến trúc",
+          "Chụp ảnh",
+          "Bưu thiếp"
+        ],
+        "duration": {
+          "minMinutes": 15,
+          "suggestedMinutes": 30,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Kiến trúc và lịch sử",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "book-street",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Sách",
+          "Đi dạo",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Kiến trúc và lịch sử",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "nguyen-hue",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Đi bộ",
+          "Buổi tối",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "primaryExperience": "Đi dạo và ngắm cảnh",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "tan-dinh",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Kiến trúc",
+          "Chụp ảnh",
+          "Tôn giáo"
+        ],
+        "duration": {
+          "minMinutes": 15,
+          "suggestedMinutes": 30,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "primaryExperience": "Tôn giáo",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "city-theatre",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Kiến trúc",
+          "Chụp ảnh",
+          "Biểu diễn"
+        ],
+        "duration": {
+          "minMinutes": 15,
+          "suggestedMinutes": 30,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Kiến trúc và lịch sử",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "bach-dang",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Ven sông",
+          "Chụp ảnh",
+          "Đi bộ"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "primaryExperience": "Đi dạo và ngắm cảnh",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "thu-thiem",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Ven sông",
+          "Hoàng hôn",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "primaryExperience": "Đi dạo và ngắm cảnh",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "tao-dan",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Cây xanh",
+          "Đi bộ",
+          "Gia đình"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Công viên",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "ben-thanh",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Chợ",
+          "Mua sắm"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Ẩm thực",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "binh-tay",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Chợ",
+          "Mua sắm",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "cho-lon",
+          "name": "Chợ Lớn"
+        },
+        "primaryExperience": "Ẩm thực",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "pho-hoa",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Phở",
+          "Món Việt",
+          "Ăn uống"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "huynh-hoa",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Bánh mì",
+          "Món Việt",
+          "Mang đi"
+        ],
+        "duration": {
+          "minMinutes": 15,
+          "suggestedMinutes": 30,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "workshop",
+      "activity": {
+        "kind": "rest",
+        "experienceTypes": [
+          "Cà phê",
+          "Trong nhà",
+          "Nghỉ chân"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Nghỉ và cà phê",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "coucou",
+      "activity": {
+        "kind": "stay",
+        "experienceTypes": [
+          "Lưu trú",
+          "Homestay",
+          "Dorm"
+        ],
+        "duration": null,
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Lưu trú",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "common-room",
+      "activity": {
+        "kind": "stay",
+        "experienceTypes": [
+          "Lưu trú",
+          "Hostel",
+          "Dorm"
+        ],
+        "duration": null,
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Lưu trú",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "chez-mimosa",
+      "activity": {
+        "kind": "stay",
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn",
+          "Boutique"
+        ],
+        "duration": null,
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Lưu trú",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "double-decker-bus",
+      "activity": {
+        "kind": "experience",
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Xe buýt 2 tầng",
+          "Bus hai tầng",
+          "City tour",
+          "Ngắm cảnh",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Trải nghiệm",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "saigon-waterbus",
+      "activity": {
+        "kind": "experience",
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Waterbus",
+          "Buýt sông",
+          "Tàu",
+          "Ven sông",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "primaryExperience": "Trải nghiệm",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "saigon-skydeck",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Đài quan sát",
+          "Trong nhà",
+          "Chụp ảnh",
+          "Hoàng hôn"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "landmark-skyview",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Đài quan sát",
+          "Trong nhà",
+          "Chụp ảnh",
+          "Hoàng hôn"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "saigon-zoo",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Gia đình",
+          "Cây xanh",
+          "Động vật",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 180,
+          "suggestedMinutes": 240,
+          "maxMinutes": 480,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Công viên",
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 30,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "suoi-tien",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Công viên chủ đề",
+          "Gia đình",
+          "Trò chơi",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 360,
+          "suggestedMinutes": 420,
+          "maxMinutes": 540,
+          "classification": "full_day",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "east",
+          "name": "Phía Đông"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 30,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "dam-sen-water",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Công viên nước",
+          "Gia đình",
+          "Trò chơi"
+        ],
+        "duration": {
+          "minMinutes": 180,
+          "suggestedMinutes": 240,
+          "maxMinutes": 480,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "dam-sen",
+          "name": "Đầm Sen"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 30,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "vietopia",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Gia đình",
+          "Trẻ em",
+          "Hướng nghiệp",
+          "Trong nhà"
+        ],
+        "duration": {
+          "minMinutes": 180,
+          "suggestedMinutes": 240,
+          "maxMinutes": 480,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "south",
+          "name": "Phía Nam"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 30,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "dam-sen-cultural",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Vui chơi",
+          "Công viên chủ đề",
+          "Gia đình",
+          "Trò chơi",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 360,
+          "suggestedMinutes": 420,
+          "maxMinutes": 540,
+          "classification": "full_day",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "dam-sen",
+          "name": "Đầm Sen"
+        },
+        "primaryExperience": "Vui chơi",
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 30,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "history-museum",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Lịch sử",
+          "Bảo tàng",
+          "Trong nhà",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Bảo tàng",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "ao-dai-museum",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Áo dài",
+          "Bảo tàng",
+          "Nhà vườn",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 60,
+          "suggestedMinutes": 120,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "east",
+          "name": "Phía Đông"
+        },
+        "primaryExperience": "Bảo tàng",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "thien-hau",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Kiến trúc",
+          "Tôn giáo",
+          "Chợ Lớn",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "cho-lon",
+          "name": "Chợ Lớn"
+        },
+        "primaryExperience": "Tôn giáo",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "jade-emperor",
+      "activity": {
+        "kind": "visit",
+        "experienceTypes": [
+          "Văn hóa",
+          "Kiến trúc",
+          "Tôn giáo",
+          "Chụp ảnh"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "dakao",
+          "name": "Đa Kao – Tân Định"
+        },
+        "primaryExperience": "Tôn giáo",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "ho-thi-ky",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Chợ hoa",
+          "Ăn vặt",
+          "Ẩm thực đường phố",
+          "Chụp ảnh",
+          "Buổi tối"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "ho-thi-ky",
+          "name": "Hồ Thị Kỷ – Bàn Cờ"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "vinh-khanh",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Ốc",
+          "Hải sản",
+          "Ẩm thực đường phố",
+          "Buổi tối"
+        ],
+        "duration": {
+          "minMinutes": 60,
+          "suggestedMinutes": 120,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "vinh-khanh",
+          "name": "Vĩnh Khánh – Xóm Chiếu"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "com-tam-ba-ghien",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Cơm tấm",
+          "Sườn nướng",
+          "Món Việt",
+          "Ăn uống"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "phu-nhuan",
+          "name": "Phú Nhuận"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "banh-xeo-46a",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Bánh xèo",
+          "Món Việt",
+          "Ăn uống"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "dakao",
+          "name": "Đa Kao – Tân Định"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "oc-dao",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Ốc",
+          "Hải sản",
+          "Ăn uống",
+          "Trong nhà"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 180,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "bun-thit-nuong-hoang-van",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ẩm thực",
+          "Bún thịt nướng",
+          "Món Việt",
+          "Ăn uống"
+        ],
+        "duration": {
+          "minMinutes": 22,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "tan-binh",
+          "name": "Tân Bình – Tân Hòa"
+        },
+        "primaryExperience": "Ăn uống",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    },
+    {
+      "id": "cheo-leo",
+      "activity": {
+        "kind": "rest",
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê vợt",
+          "Hoài niệm",
+          "Nghỉ chân"
+        ],
+        "duration": {
+          "minMinutes": 30,
+          "suggestedMinutes": 60,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "region": {
+          "id": "ho-thi-ky",
+          "name": "Hồ Thị Kỷ – Bàn Cờ"
+        },
+        "primaryExperience": "Nghỉ và cà phê",
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng/khoảng nghỉ là gợi ý biên tập để lập lịch, không phải thời lượng bắt buộc hoặc dịch vụ đã đặt. Ăn/nghỉ nội bộ nằm trong tổng thời lượng; chưa xác minh cơ sở phục vụ, quyền ra/vào lại và giá ăn uống."
+      }
+    }
+  ]
+}

@@ -1,0 +1,3190 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-13",
+  "selectionReviewedAt": "2026-12-13",
+  "status": "research_selection_not_imported",
+  "restaurants": [
+    {
+      "id": "nha-hang-viet-pho-le-quy-don",
+      "name": "Nhà hàng Việt Phố – Lê Quý Đôn",
+      "cluster": "Dinh Độc Lập – Công viên Tao Đàn – Bảo tàng Chứng tích Chiến tranh",
+      "nearbyAttractions": [
+        "Dinh Độc Lập",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ],
+      "address": "45-47-49 Lê Quý Đôn, Phường Xuân Hòa, TP.HCM",
+      "location": {
+        "lat": 10.7835313,
+        "lng": 106.6880703,
+        "sourceUrl": "https://www.openstreetmap.org/way/683034973",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Hải sản"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:30–23:30 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 06:30-23:30",
+        "weekly": {
+          "mon": [
+            "06:30-23:30"
+          ],
+          "tue": [
+            "06:30-23:30"
+          ],
+          "wed": [
+            "06:30-23:30"
+          ],
+          "thu": [
+            "06:30-23:30"
+          ],
+          "fri": [
+            "06:30-23:30"
+          ],
+          "sat": [
+            "06:30-23:30"
+          ],
+          "sun": [
+            "06:30-23:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJbz01KTAvdTER2Wus1jcICGA"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "028 3934 9448",
+      "officialUrl": "http://vietpho.com.vn/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJbz01KTAvdTER2Wus1jcICGA",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vietpho.com.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/683034973",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về cặp tọa độ số lat/lng xác thực cho địa chỉ 45-47-49 Lê Quý Đôn nên để null.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap via Photon",
+        "matchType": "name_street",
+        "matchConfidence": "medium",
+        "note": "Tên Việt Phố và đường Lê Quý Đôn khớp OSM; website quán xác nhận 45–47–49. Tọa độ way là tâm hình học, chưa phải cổng vào.",
+        "corroboratingSources": [
+          "https://vietpho.com.vn/"
+        ],
+        "evidenceFile": "photon-restaurants.2026-12-13.json"
+      }
+    },
+    {
+      "id": "nha-hang-khoai-le-quy-don",
+      "name": "Nhà hàng Khoái – Lê Quý Đôn",
+      "cluster": "Dinh Độc Lập – Công viên Tao Đàn – Bảo tàng Chứng tích Chiến tranh",
+      "nearbyAttractions": [
+        "Dinh Độc Lập",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ],
+      "address": "16 Lê Quý Đôn, Phường Xuân Hòa, TP.HCM",
+      "location": {
+        "lat": 10.781172,
+        "lng": 106.6911148,
+        "sourceUrl": "https://www.openstreetmap.org/node/9909127619",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Đặc sản miền Trung"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 10:00–22:00 hằng ngày theo Google Maps; phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 10:00-22:00",
+        "weekly": {
+          "mon": [
+            "10:00-22:00"
+          ],
+          "tue": [
+            "10:00-22:00"
+          ],
+          "wed": [
+            "10:00-22:00"
+          ],
+          "thu": [
+            "10:00-22:00"
+          ],
+          "fri": [
+            "10:00-22:00"
+          ],
+          "sat": [
+            "10:00-22:00"
+          ],
+          "sun": [
+            "10:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJqyz9ADovdTERY3mjQJp-5fI"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "028 3930 0013",
+      "officialUrl": "http://khoairestaurant.com/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJqyz9ADovdTERY3mjQJp-5fI",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://saigoninsider.guide/en/venues/nha-hang-khoai",
+          "supports": [
+            "identity",
+            "address"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/9909127619",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho địa chỉ 16 Lê Quý Đôn.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap / direct node + Photon",
+        "matchType": "english_name_street_corroborated",
+        "matchConfidence": "medium",
+        "note": "Node OSM có name:en=Khoái, Photon gắn đường Lê Quý Đôn. Saigon Insider công bố 10.781328,106.69115 cách khoảng 18m. Loại tọa độ Olacity xa hơn và có thông tin phường không nhất quán.",
+        "corroboratingSources": [
+          "https://saigoninsider.guide/en/venues/nha-hang-khoai",
+          "https://nhahangkhoai.com/pages/lien-he"
+        ],
+        "evidenceFile": "osm-khoai-coordinate-source.2026-12-13.json",
+        "rejectedReferences": [
+          {
+            "lat": 10.77869,
+            "lng": 106.69347,
+            "sourceUrl": "https://olacity.vn/place/nha-hang-khoai-le-quy-don-quan-3-1656",
+            "reason": "Không phù hợp với hai tọa độ OSM/Saigon Insider; trang còn ghi phường An Nhơn khác khu vực."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nam-gio-chieu-ky-dong",
+      "name": "Năm Giờ Chiều - Mồi ngon & Ngồi chill",
+      "cluster": "Dinh Độc Lập – Công viên Tao Đàn – Bảo tàng Chứng tích Chiến tranh",
+      "nearbyAttractions": [
+        "Bảo tàng Chứng tích Chiến tranh",
+        "Công viên Tao Đàn"
+      ],
+      "address": "20/4 Đường Kỳ Đồng, Phường Nhiêu Lộc, TP.HCM",
+      "location": {
+        "lat": 10.7828243,
+        "lng": 106.6817773,
+        "sourceUrl": "https://foodreview.vn/restaurant/nam-gio-chieu-moi-ngon-ngoi-chill-quan-eriweduskb5i",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt"
+      ],
+      "mealTypes": [
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 16:00–23:00 hằng ngày theo Google Maps; phù hợp ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 16:00-23:00",
+        "weekly": {
+          "mon": [
+            "16:00-23:00"
+          ],
+          "tue": [
+            "16:00-23:00"
+          ],
+          "wed": [
+            "16:00-23:00"
+          ],
+          "thu": [
+            "16:00-23:00"
+          ],
+          "fri": [
+            "16:00-23:00"
+          ],
+          "sat": [
+            "16:00-23:00"
+          ],
+          "sun": [
+            "16:00-23:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJEyQON8gvdTERIwe_duskB5I"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0923 091 368",
+      "officialUrl": "https://m.facebook.com/tiemnuongnhabinh/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJEyQON8gvdTERIwe_duskB5I",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/nam-gio-chieu-moi-ngon-ngoi-chill-quan-eriweduskb5i",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho địa chỉ 20/4 Kỳ Đồng.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "Listing khớp tên và 20/4 Kỳ Đồng; tọa độ GeoCoordinates. Không nhập các đánh giá của listing.",
+        "corroboratingSources": [],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "quan-an-hue-o-xuan-nguyen-huu-cau",
+      "name": "Quán Ăn Huế O Xuân – Nguyễn Hữu Cầu",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử – Đa Kao/Tân Định",
+      "nearbyAttractions": [
+        "Thảo Cầm Viên Sài Gòn",
+        "Bảo tàng Lịch sử TP.HCM",
+        "Tân Định"
+      ],
+      "address": "22 Nguyễn Hữu Cầu, Phường Tân Định, TP.HCM",
+      "location": {
+        "lat": 10.791437,
+        "lng": 106.691196,
+        "sourceUrl": "https://www.momo.vn/page/1039857",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Món Huế"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:00–21:30 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 06:00-21:30",
+        "weekly": {
+          "mon": [
+            "06:00-21:30"
+          ],
+          "tue": [
+            "06:00-21:30"
+          ],
+          "wed": [
+            "06:00-21:30"
+          ],
+          "thu": [
+            "06:00-21:30"
+          ],
+          "fri": [
+            "06:00-21:30"
+          ],
+          "sat": [
+            "06:00-21:30"
+          ],
+          "sun": [
+            "06:00-21:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJgwOD5MwodTERA0umiLgvhoU"
+      },
+      "menuItems": [
+        {
+          "name": "Bánh thập cẩm Huế",
+          "price": 40000,
+          "currency": "VND",
+          "unit": "portion",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/quan-an-hue-o-xuan-2"
+        },
+        {
+          "name": "Bánh canh Nam Phổ",
+          "price": 30000,
+          "currency": "VND",
+          "unit": "portion",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/quan-an-hue-o-xuan-2"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "phone": "0931 203 886",
+      "officialUrl": "https://www.facebook.com/monanhueoxuan/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJgwOD5MwodTERA0umiLgvhoU",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/quan-an-hue-o-xuan-2",
+          "supports": [
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.momo.vn/page/1039857",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 22 Nguyễn Hữu Cầu.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "MoMo ghi tọa độ gắn với quán O Xuân tại Nguyễn Hữu Cầu; tên và địa chỉ 22 được đối chiếu. Không dùng tọa độ tâm đường.",
+        "corroboratingSources": [],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "a-giao-kitchen-tan-dinh",
+      "name": "A Giáo Kitchen - Tân Định",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử – Đa Kao/Tân Định",
+      "nearbyAttractions": [
+        "Thảo Cầm Viên Sài Gòn",
+        "Bảo tàng Lịch sử TP.HCM",
+        "Tân Định"
+      ],
+      "address": "54 Đặng Dung, Phường Tân Định, TP.HCM",
+      "location": {
+        "lat": 10.79245,
+        "lng": 106.688327,
+        "sourceUrl": "https://sites.google.com/view/agiaokitchen",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:30–15:00 (Thứ 2–Thứ 7) và 06:30–14:00 (Chủ nhật) theo Google Maps; phù hợp ăn sáng trước 09:00 và ăn trưa (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sat: 06:30-15:00; Sun: 06:30-14:00",
+        "weekly": {
+          "mon": [
+            "06:30-15:00"
+          ],
+          "tue": [
+            "06:30-15:00"
+          ],
+          "wed": [
+            "06:30-15:00"
+          ],
+          "thu": [
+            "06:30-15:00"
+          ],
+          "fri": [
+            "06:30-15:00"
+          ],
+          "sat": [
+            "06:30-15:00"
+          ],
+          "sun": [
+            "06:30-14:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJgfBcdyYpdTERiFQgudx9zgc"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0938 958 900",
+      "officialUrl": "https://sites.google.com/view/agiaokitchen",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJgfBcdyYpdTERiFQgudx9zgc",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://sites.google.com/view/agiaokitchen",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 54 Đặng Dung.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Official venue website / published map pin",
+        "matchType": "official_published_pin",
+        "matchConfidence": "high",
+        "note": "Website A Giáo công bố ghim q=10.79245,106.688327. Không dùng ll (tâm nhìn). Điểm địa chỉ 54 Đặng Dung trên OSM mang tên Sunny Hotel, nên không coi đó là POI A Giáo.",
+        "corroboratingSources": [],
+        "evidenceFile": "official-coordinate-evidence.2026-12-13.json",
+        "publishedMapUrl": "https://maps-api-ssl.google.com/maps?hl=en-US&ll=10.792387,106.688337&output=embed&q=10.79245,106.688327&z=17"
+      }
+    },
+    {
+      "id": "cuc-gach-quan-dang-tat",
+      "name": "Cục Gạch Quán",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử – Đa Kao/Tân Định",
+      "nearbyAttractions": [
+        "Thảo Cầm Viên Sài Gòn",
+        "Bảo tàng Lịch sử TP.HCM",
+        "Đa Kao"
+      ],
+      "address": "10 Đặng Tất, Phường Tân Định, TP.HCM",
+      "location": {
+        "lat": 10.7929997,
+        "lng": 106.6889296,
+        "sourceUrl": "https://www.openstreetmap.org/node/4707519389",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Cơm gia đình"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 09:00–23:30 hằng ngày theo Google Maps; phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 09:00-23:30",
+        "weekly": {
+          "mon": [
+            "09:00-23:30"
+          ],
+          "tue": [
+            "09:00-23:30"
+          ],
+          "wed": [
+            "09:00-23:30"
+          ],
+          "thu": [
+            "09:00-23:30"
+          ],
+          "fri": [
+            "09:00-23:30"
+          ],
+          "sat": [
+            "09:00-23:30"
+          ],
+          "sun": [
+            "09:00-23:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJpaATms0odTERiyQ7q1ewGIs"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "028 3848 0144",
+      "officialUrl": "http://cucgachquan.com/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJpaATms0odTERiyQ7q1ewGIs",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://towardlocal.com/saigon-street-by-street/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/4707519389",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 10 Đặng Tất.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap via Photon",
+        "matchType": "name_house_street",
+        "matchConfidence": "high",
+        "note": "OSM khớp tên Cục Gạch Quán, số 10 và đường Đặng Tất.",
+        "corroboratingSources": [
+          "https://cucgachquan.com/en/a-vietnamese-family-moment/directions.html"
+        ],
+        "evidenceFile": "photon-restaurants.2026-12-13.json"
+      }
+    },
+    {
+      "id": "the-gangs-da-kao",
+      "name": "The Gangs Đa Kao",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử – Đa Kao/Tân Định",
+      "nearbyAttractions": [
+        "Thảo Cầm Viên Sài Gòn",
+        "Bảo tàng Lịch sử TP.HCM",
+        "Đa Kao"
+      ],
+      "address": "32 Mạc Đĩnh Chi, Phường Tân Định, TP.HCM",
+      "location": {
+        "lat": 10.7865809,
+        "lng": 106.6976742,
+        "sourceUrl": "https://www.openstreetmap.org/node/6315672476",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Nướng"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 11:00–00:00 hằng ngày theo Google Maps; phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 11:00-24:00",
+        "weekly": {
+          "mon": [
+            "11:00-24:00"
+          ],
+          "tue": [
+            "11:00-24:00"
+          ],
+          "wed": [
+            "11:00-24:00"
+          ],
+          "thu": [
+            "11:00-24:00"
+          ],
+          "fri": [
+            "11:00-24:00"
+          ],
+          "sat": [
+            "11:00-24:00"
+          ],
+          "sun": [
+            "11:00-24:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJzeTMBYEvdTERr-4rEzDAbx8"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": null,
+      "officialUrl": "https://thegangszone.com/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJzeTMBYEvdTERr-4rEzDAbx8",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/6315672476",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "phone"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 32 Mạc Đĩnh Chi.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap via Photon",
+        "matchType": "name_cross_street",
+        "matchConfidence": "medium",
+        "note": "OSM ghi The Gangs tại Nguyễn Đình Chiểu; website quán xác nhận chi nhánh 32 Mạc Đĩnh Chi & 106A Nguyễn Đình Chiểu. Có node 9584806610 gần đó khoảng 28m, không tạo quán thứ hai.",
+        "corroboratingSources": [
+          "https://thegangszone.com/pages/lien-he"
+        ],
+        "evidenceFile": "photon-restaurants.2026-12-13.json"
+      }
+    },
+    {
+      "id": "bun-rieu-ganh-cho-ben-thanh-le-thanh-ton",
+      "name": "Bún Riêu Gánh Chợ Bến Thành – Lê Thánh Tôn",
+      "cluster": "Bến Thành – Bảo tàng Mỹ thuật – Nguyễn Huệ/Bạch Đằng",
+      "nearbyAttractions": [
+        "Chợ Bến Thành",
+        "Nguyễn Huệ"
+      ],
+      "address": "163 Lê Thánh Tôn, Phường Bến Thành, TP.HCM",
+      "location": {
+        "lat": 10.7739063,
+        "lng": 106.698934,
+        "sourceUrl": "https://www.openstreetmap.org/node/11491076669",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Bún riêu"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 07:00–19:00 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối sớm (suy luận từ giờ mở cửa và đặc trưng món bún riêu).",
+      "openingHours": {
+        "text": "Mon-Sun: 07:00-19:00",
+        "weekly": {
+          "mon": [
+            "07:00-19:00"
+          ],
+          "tue": [
+            "07:00-19:00"
+          ],
+          "wed": [
+            "07:00-19:00"
+          ],
+          "thu": [
+            "07:00-19:00"
+          ],
+          "fri": [
+            "07:00-19:00"
+          ],
+          "sat": [
+            "07:00-19:00"
+          ],
+          "sun": [
+            "07:00-19:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ07rYYawvdTERk7Sfgz3kU6o"
+      },
+      "menuItems": [
+        {
+          "name": "Bún riêu (cua, huyết, đậu hũ)",
+          "price": 55000,
+          "currency": "VND",
+          "unit": "portion",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/bun-rieu-ganh-ben-thanh-le-thanh-ton"
+        },
+        {
+          "name": "Chả cây ăn kèm",
+          "price": 10000,
+          "currency": "VND",
+          "unit": "portion",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/bun-rieu-ganh-ben-thanh-le-thanh-ton"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "phone": "0908 557 975",
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJ07rYYawvdTERk7Sfgz3kU6o",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-ganh-ben-thanh-le-thanh-ton",
+          "supports": [
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/11491076669",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 163 Lê Thánh Tôn.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap via Photon",
+        "matchType": "name_street",
+        "matchConfidence": "medium",
+        "note": "OSM khớp Bún riêu Gánh trên Lê Thánh Tôn nhưng không ghi số nhà. Nguồn VietKings xác nhận số 163; đây vẫn là tọa độ tham khảo.",
+        "corroboratingSources": [
+          "https://kyluc.vn/tin-tuc/top-best/bun-rieu-ganh-quan-1-p-33-topplus-de-cu-top-100-quan-ngon-mon-ngon-tai-tp-ho-chi-minh-2024"
+        ],
+        "evidenceFile": "photon-restaurants.2026-12-13.json"
+      }
+    },
+    {
+      "id": "tiem-an-cat-tuong-thu-khoa-huan",
+      "name": "Tiệm Ăn CÁT TƯỜNG – Thủ Khoa Huân",
+      "cluster": "Bến Thành – Bảo tàng Mỹ thuật – Nguyễn Huệ/Bạch Đằng",
+      "nearbyAttractions": [
+        "Chợ Bến Thành",
+        "Nguyễn Huệ"
+      ],
+      "address": "69 Thủ Khoa Huân, Phường Bến Thành, TP.HCM",
+      "location": {
+        "lat": 10.7746021,
+        "lng": 106.6963447,
+        "sourceUrl": "https://foodreview.vn/restaurant/tiem-an-cat-tuong-quan-rbuexvftnuui",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 07:00–22:00 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 07:00-22:00",
+        "weekly": {
+          "mon": [
+            "07:00-22:00"
+          ],
+          "tue": [
+            "07:00-22:00"
+          ],
+          "wed": [
+            "07:00-22:00"
+          ],
+          "thu": [
+            "07:00-22:00"
+          ],
+          "fri": [
+            "07:00-22:00"
+          ],
+          "sat": [
+            "07:00-22:00"
+          ],
+          "sun": [
+            "07:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ4dK2EzEvdTERbUExvFtnuuI"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0908 687 669",
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJ4dK2EzEvdTERbUExvFtnuuI",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/tiem-an-cat-tuong-quan-rbuexvftnuui",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 69 Thủ Khoa Huân.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "Listing khớp Cát Tường, 69 Thủ Khoa Huân; loại các quán Cát Tường ở đường khác.",
+        "corroboratingSources": [
+          "https://www.saigoneer.com/saigon-street-food-restaurants/25526-h%E1%BA%BBm-gems-just-a-short-walk-from-b%E1%BA%BFn-th%C3%A0nh%2C-a-hearty-b%C3%BAn-ch%E1%BA%A3-for-lunch"
+        ],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "goc-hue-nguyen-thai-binh",
+      "name": "GÓC HUẾ - Nguyễn Thái Bình",
+      "cluster": "Bến Thành – Bảo tàng Mỹ thuật – Nguyễn Huệ/Bạch Đằng",
+      "nearbyAttractions": [
+        "Bảo tàng Mỹ thuật TP.HCM",
+        "Chợ Bến Thành"
+      ],
+      "address": "155 Nguyễn Thái Bình, Phường Bến Thành, TP.HCM",
+      "location": {
+        "lat": 10.7681068,
+        "lng": 106.6986445,
+        "sourceUrl": "https://restaurants.dinerr.com/goc-hue",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Món Huế"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 08:00–21:30 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 08:00-21:30",
+        "weekly": {
+          "mon": [
+            "08:00-21:30"
+          ],
+          "tue": [
+            "08:00-21:30"
+          ],
+          "wed": [
+            "08:00-21:30"
+          ],
+          "thu": [
+            "08:00-21:30"
+          ],
+          "fri": [
+            "08:00-21:30"
+          ],
+          "sat": [
+            "08:00-21:30"
+          ],
+          "sun": [
+            "08:00-21:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJKZycAJEndTERSywP846_pWs"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0799 182 628",
+      "officialUrl": "https://gochuevn.com/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJKZycAJEndTERSywP846_pWs",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://restaurants.dinerr.com/goc-hue",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 155 Nguyễn Thái Bình.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "Listing gắn tọa độ với 155 Nguyễn Thái Bình; website thương hiệu xác nhận đúng chi nhánh này.",
+        "corroboratingSources": [
+          "https://gochuevn.com/"
+        ],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "bep-me-in-nguyen-thai-binh",
+      "name": "Bếp Mẹ Ỉn - Nguyễn Thái Bình",
+      "cluster": "Bến Thành – Bảo tàng Mỹ thuật – Nguyễn Huệ/Bạch Đằng",
+      "nearbyAttractions": [
+        "Bảo tàng Mỹ thuật TP.HCM",
+        "Chợ Bến Thành"
+      ],
+      "address": "165/50 Nguyễn Thái Bình, Phường Bến Thành, TP.HCM",
+      "location": {
+        "lat": 10.7675414,
+        "lng": 106.698786,
+        "sourceUrl": "https://www.openstreetmap.org/node/10694753745",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 10:30–22:30 hằng ngày theo Google Maps; phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 10:30-22:30",
+        "weekly": {
+          "mon": [
+            "10:30-22:30"
+          ],
+          "tue": [
+            "10:30-22:30"
+          ],
+          "wed": [
+            "10:30-22:30"
+          ],
+          "thu": [
+            "10:30-22:30"
+          ],
+          "fri": [
+            "10:30-22:30"
+          ],
+          "sat": [
+            "10:30-22:30"
+          ],
+          "sun": [
+            "10:30-22:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJNcjuSbAvdTERtwMMXsrQ6kI"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0797 711 119",
+      "officialUrl": "https://bep.mein.vn/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJNcjuSbAvdTERtwMMXsrQ6kI",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/10694753745",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 165/50 Nguyễn Thái Bình.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "OpenStreetMap via Photon",
+        "matchType": "name_alley",
+        "matchConfidence": "medium",
+        "note": "Chọn Bep Me In trong hẻm 165 Nguyễn Thái Bình. Loại chi nhánh 136/9 Lê Thánh Tôn. OSM chưa ghi nhánh hẻm /50, cần kiểm tra cổng vào.",
+        "corroboratingSources": [
+          "https://www.momo.vn/page/10046580",
+          "https://bep.mein.vn/"
+        ],
+        "evidenceFile": "photon-restaurants.2026-12-13.json"
+      }
+    },
+    {
+      "id": "quan-an-thap-cham-banh-can-hung-vuong",
+      "name": "Quán Ăn Tháp Chàm Bánh Căn – Hùng Vương",
+      "cluster": "Đầm Sen – Chợ Lớn",
+      "nearbyAttractions": [
+        "Chợ Lớn"
+      ],
+      "address": "55A Hùng Vương, Phường Chợ Quán, TP.HCM",
+      "location": {
+        "lat": 10.7629118,
+        "lng": 106.6777575,
+        "sourceUrl": "https://foodreview.vn/restaurant/quan-an-thap-cham-banh-can-quan-rtyrfk7ulnu8",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Bánh căn"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 08:00–13:30 và 16:00–21:00 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 08:00-13:30, 16:00-21:00",
+        "weekly": {
+          "mon": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "tue": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "wed": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "thu": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "fri": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "sat": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ],
+          "sun": [
+            "08:00-13:30",
+            "16:00-21:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJy0Nnax0vdTERTYrfk7ULnU8"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0339 315 577",
+      "officialUrl": "https://www.facebook.com/profile.php?id=61588211021494&locale=vi_VN",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJy0Nnax0vdTERTYrfk7ULnU8",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/quan-an-thap-cham-banh-can-quan-rtyrfk7ulnu8",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 55A Hùng Vương.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "Listing khớp 55A Hùng Vương, Chợ Quán. Không lấy tọa độ các quán gợi ý gần đó trên trang khác.",
+        "corroboratingSources": [
+          "https://www.corner.inc/place/p8TUrYno7rfx"
+        ],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "sup-cua-bong-bong-ca-co-lan-luong-nhu-hoc",
+      "name": "Súp Cua BongBóng Cá CÔ LAN – Lương Nhữ Học",
+      "cluster": "Đầm Sen – Chợ Lớn",
+      "nearbyAttractions": [
+        "Chợ Lớn"
+      ],
+      "address": "239 Đường Lương Nhữ Học, Phường Chợ Lớn, TP.HCM",
+      "location": {
+        "lat": 10.7556105,
+        "lng": 106.6601334,
+        "sourceUrl": "https://food.be.com.vn/ho-chi-minh/sup-cua-bong-bong-ca-co-lan-luong-nhu-hoc-19657",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Món Hoa"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 10:30–19:00 hằng ngày theo Google Maps; phù hợp ăn trưa và ăn tối sớm (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 10:30-19:00",
+        "weekly": {
+          "mon": [
+            "10:30-19:00"
+          ],
+          "tue": [
+            "10:30-19:00"
+          ],
+          "wed": [
+            "10:30-19:00"
+          ],
+          "thu": [
+            "10:30-19:00"
+          ],
+          "fri": [
+            "10:30-19:00"
+          ],
+          "sat": [
+            "10:30-19:00"
+          ],
+          "sun": [
+            "10:30-19:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJW4u3dPEudTER2vd64KHX6ag"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0355 532 092",
+      "officialUrl": "https://m.facebook.com/supcuabongbongcacolan?mibextid=LQQJ4d",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJW4u3dPEudTER2vd64KHX6ag",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://food.be.com.vn/ho-chi-minh/sup-cua-bong-bong-ca-co-lan-luong-nhu-hoc-19657",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [
+        "Google Maps ghi giờ mở cửa đến 19:00, trong khi bài viết Green SM ghi đến 18:30."
+      ],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 239 Lương Nhữ Học.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "beFood ghi đúng quán Cô Lan trên Lương Nhữ Học. FoodReview cùng địa chỉ có ghim cách khoảng 8m.",
+        "corroboratingSources": [
+          "https://foodreview.vn/restaurant/sup-cua-bongbong-ca-co-lan-quan-r2vd64khx6ag",
+          "https://www.grab.com/vn/food-blog/merchant-story/tp-hcm-quan-sup-cua-bong-bong-ca-co-lan-nhac-den-ai-cung-gat-gu-khen-ngon/"
+        ],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "banh-cuon-nong-an-nhien-hoang-dieu-2",
+      "name": "Bánh cuốn nóng An Nhiên – Hoàng Diệu 2",
+      "cluster": "Suối Tiên – khu vực phía Đông TP.HCM",
+      "nearbyAttractions": [
+        "Khu vực phía Đông TP.HCM (Thủ Đức)"
+      ],
+      "address": "156A Đường Hoàng Diệu 2, Phường Thủ Đức, TP.HCM",
+      "location": {
+        "lat": 10.8555498,
+        "lng": 106.7667618,
+        "sourceUrl": "https://food.be.com.vn/ho-chi-minh/banh-cuon-nong-an-nhien-hoang-dieu-2-89743",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Bánh cuốn"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:00–21:30 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 06:00-21:30",
+        "weekly": {
+          "mon": [
+            "06:00-21:30"
+          ],
+          "tue": [
+            "06:00-21:30"
+          ],
+          "wed": [
+            "06:00-21:30"
+          ],
+          "thu": [
+            "06:00-21:30"
+          ],
+          "fri": [
+            "06:00-21:30"
+          ],
+          "sat": [
+            "06:00-21:30"
+          ],
+          "sun": [
+            "06:00-21:30"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJEehsuXUndTERjkDekh2VgbA"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": null,
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJEehsuXUndTERjkDekh2VgbA",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://food.be.com.vn/ho-chi-minh/banh-cuon-nong-an-nhien-hoang-dieu-2-89743",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "phone",
+        "officialUrl"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 156A Đường Hoàng Diệu 2.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "beFood ghi đúng 156A Hoàng Diệu 2. FoodReview cùng địa chỉ có ghim cách khoảng 11m; chưa xác minh thực địa.",
+        "corroboratingSources": [
+          "https://foodreview.vn/restaurant/banh-cuon-nong-an-nhien-thu-duc-rjkdekh2vgba"
+        ],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "nha-hang-sepia-khong-tu",
+      "name": "Nhà hàng Sepia – Khổng Tử",
+      "cluster": "Suối Tiên – khu vực phía Đông TP.HCM",
+      "nearbyAttractions": [
+        "Khu vực phía Đông TP.HCM (Thủ Đức)"
+      ],
+      "address": "1 Khổng Tử, Phường Thủ Đức, TP.HCM",
+      "location": {
+        "lat": 10.8432965,
+        "lng": 106.7694749,
+        "sourceUrl": "https://sepia.vn/",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt",
+        "Hải sản"
+      ],
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 08:00–22:00 hằng ngày theo Google Maps; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sun: 08:00-22:00",
+        "weekly": {
+          "mon": [
+            "08:00-22:00"
+          ],
+          "tue": [
+            "08:00-22:00"
+          ],
+          "wed": [
+            "08:00-22:00"
+          ],
+          "thu": [
+            "08:00-22:00"
+          ],
+          "fri": [
+            "08:00-22:00"
+          ],
+          "sat": [
+            "08:00-22:00"
+          ],
+          "sun": [
+            "08:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ86hHbacndTERlHDE0Frc6cE"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0981 100 300",
+      "officialUrl": "http://sepia.vn/",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJ86hHbacndTERlHDE0Frc6cE",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://sepia.vn/",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [
+        "Google Maps ghi mở cửa 08:00-22:00, trong khi bài viết Bách Hóa Xanh ghi 10:00-23:30."
+      ],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 1 Khổng Tử.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Official venue website / published map pin",
+        "matchType": "official_published_pin",
+        "matchConfidence": "high",
+        "note": "Website Sepia công bố ghim !3d/!4d cho chi nhánh 1 Khổng Tử. Loại hai điểm số 1 Khổng Tử khác nhau do geocoder trả về; không lấy tâm camera @.",
+        "corroboratingSources": [],
+        "evidenceFile": "official-coordinate-evidence.2026-12-13.json",
+        "publishedMapUrl": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Sepia/@10.8433018,106.7672862,17z/data=!3m1!4b1!4m5!3m4!1s0x317527a76d47a8f3:0xc1e9dc5ad0c47094!8m2!3d10.8432965!4d106.7694749?hl=vi-VN"
+      }
+    },
+    {
+      "id": "co-chang-quan-linh-trung",
+      "name": "Cô Chang Quán – Linh Trung",
+      "cluster": "Suối Tiên – khu vực phía Đông TP.HCM",
+      "nearbyAttractions": [
+        "Khu vực phía Đông TP.HCM (Linh Trung – gần Suối Tiên)"
+      ],
+      "address": "2S Linh Trung, Phường Linh Xuân, TP.HCM",
+      "location": {
+        "lat": 10.8628873,
+        "lng": 106.7626229,
+        "sourceUrl": "https://foodreview.vn/restaurant/co-chang-quan-quan-ri1wd82emffs",
+        "entranceVerified": false
+      },
+      "cuisineTags": [
+        "Món Việt"
+      ],
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 10:00–22:00 (Thứ 2–Thứ 7) và 10:30–22:00 (Chủ nhật) theo Google Maps; phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "openingHours": {
+        "text": "Mon-Sat: 10:00-22:00; Sun: 10:30-22:00",
+        "weekly": {
+          "mon": [
+            "10:00-22:00"
+          ],
+          "tue": [
+            "10:00-22:00"
+          ],
+          "wed": [
+            "10:00-22:00"
+          ],
+          "thu": [
+            "10:00-22:00"
+          ],
+          "fri": [
+            "10:00-22:00"
+          ],
+          "sat": [
+            "10:00-22:00"
+          ],
+          "sun": [
+            "10:30-22:00"
+          ]
+        },
+        "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0Z2BojwndTERI1Wd82EMfFs"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "phone": "0964 464 377",
+      "officialUrl": "http://facebook.com/cochangmonngonbinhdinh",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0Z2BojwndTERI1Wd82EMfFs",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "phone",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/co-chang-quan-quan-ri1wd82emffs",
+          "supports": [
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson"
+      ],
+      "conflicts": [],
+      "notes": "Kết quả tìm kiếm hiện tại không trả về tọa độ lat/lng xác thực cho 2S Linh Trung.",
+      "geocoding": {
+        "checkedAt": "2026-12-13",
+        "entranceVerified": false,
+        "status": "reference_matched",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "note": "Listing khớp Cô Chang Quán, 2S Linh Trung, Linh Xuân; không chọn các cơ quan/địa danh có từ gần giống do geocoder trả về.",
+        "corroboratingSources": [],
+        "evidenceFile": "listing-coordinate-evidence.2026-12-13.json"
+      }
+    },
+    {
+      "id": "bo-kho-co-mai-nguyen-thi-minh-khai",
+      "name": "Bò Kho Cô Mai - Since 1984 (Chi nhánh Nguyễn Thị Minh Khai)",
+      "address": "17C Nguyễn Thị Minh Khai, Phường Bến Nghé, Quận 1, TP.HCM",
+      "location": {
+        "lat": 10.7838415,
+        "lng": 106.699306,
+        "sourceUrl": "https://bokhocomai.com/lien-he/",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.887,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:30–21:30 hằng ngày; phục vụ món nước/bánh mì bò kho phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và thực đơn chính thức).",
+      "cuisineTags": [
+        "Món Việt",
+        "Bò kho"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 06:30-21:30",
+        "weekly": {
+          "mon": [
+            "06:30-21:30"
+          ],
+          "tue": [
+            "06:30-21:30"
+          ],
+          "wed": [
+            "06:30-21:30"
+          ],
+          "thu": [
+            "06:30-21:30"
+          ],
+          "fri": [
+            "06:30-21:30"
+          ],
+          "sat": [
+            "06:30-21:30"
+          ],
+          "sun": [
+            "06:30-21:30"
+          ]
+        },
+        "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/"
+      },
+      "menuItems": [
+        {
+          "name": "Hủ tiếu mềm bò kho",
+          "price": 59000,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://bokhocomai.com/menu/"
+        },
+        {
+          "name": "Mì tươi bò kho",
+          "price": 59000,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://bokhocomai.com/menu/"
+        },
+        {
+          "name": "Thịt thêm (Nạm bò + Gân)",
+          "price": 45000,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://bokhocomai.com/menu/"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": "https://bokhocomai.com/",
+      "sources": [
+        {
+          "url": "https://bokhocomai.com/menu/",
+          "supports": [
+            "identity",
+            "menuItems",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/",
+          "supports": [
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://bokhocomai.com/lien-he/",
+          "supports": [
+            "location",
+            "branch_identity"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        },
+        {
+          "url": "https://bokhocomai.com/menu/",
+          "supports": [
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_official_menu_check"
+        }
+      ],
+      "missingFields": [
+        "priceRangePerPerson"
+      ],
+      "conflicts": [
+        "Vietinsiders (2026) ghi giờ hoạt động 06:30–21:30, trong khi bài viết cũ trên MIA.vn (2024) ghi 06:00–21:30.",
+        "Kiểm tra bổ sung 13/12/2026: Menu chính thức khớp hai món 59.000đ và thịt thêm 45.000đ. Nguồn giờ còn khác nhau, không suy ra tổng giá/người từ các giá món."
+      ],
+      "notes": "Nằm trên trục Nguyễn Thị Minh Khai đoạn sát Thảo Cầm Viên và Bảo tàng Lịch sử TP.HCM.",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử TP.HCM",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "matchType": "official_store_record",
+        "matchConfidence": "high",
+        "provider": "Official venue store locator",
+        "note": "Chỉ chọn bản ghi đúng địa chỉ chi nhánh. Không dùng tâm đường hoặc kết quả tên gần giống; cổng vào chưa xác minh."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "saigon-zoo",
+          "anchorName": "Thảo Cầm Viên Sài Gòn",
+          "km": 0.887,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        },
+        {
+          "anchorId": "history-museum",
+          "anchorName": "Bảo tàng Lịch sử TP.HCM",
+          "km": 0.769,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        }
+      ],
+      "distanceAnchorId": "saigon-zoo",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources",
+        "menuPriceStatus": "official_menu_reference",
+        "observations": [
+          {
+            "sourceUrl": "https://bokhocomai.com/lien-he/",
+            "hoursText": "7:00AM – 22:00PM",
+            "interpretation": "07:00-22:00; chuỗi nguồn ghi 22:00PM, không xác nhận lịch ngoại lệ từng ngày."
+          },
+          {
+            "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/",
+            "hoursText": "06:30-21:30"
+          }
+        ],
+        "note": "Menu chính thức khớp hai món 59.000đ và thịt thêm 45.000đ. Nguồn giờ còn khác nhau, không suy ra tổng giá/người từ các giá món."
+      }
+    },
+    {
+      "id": "banh-canh-he-bun-ca-phu-yen-18a-nguyen-thi-minh-khai",
+      "name": "Bánh Canh Hẹ - Bún Cá Phú Yên 18A",
+      "address": "18A/4 Nguyễn Thị Minh Khai, Phường Đa Kao, Quận 1, TP.HCM",
+      "location": {
+        "lat": 10.7859573,
+        "lng": 106.700757,
+        "sourceUrl": "https://foodreview.vn/restaurant/banh-canh-he-bun-ca-phu-yen-18a-quan-rvfulliwsm7u",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.644,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:00–21:00 hằng ngày; phục vụ bánh canh hẹ và bún cá phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và thực đơn).",
+      "cuisineTags": [
+        "Món Việt",
+        "Bánh canh",
+        "Đặc sản Phú Yên"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 06:00-21:00",
+        "weekly": {
+          "mon": [
+            "06:00-21:00"
+          ],
+          "tue": [
+            "06:00-21:00"
+          ],
+          "wed": [
+            "06:00-21:00"
+          ],
+          "thu": [
+            "06:00-21:00"
+          ],
+          "fri": [
+            "06:00-21:00"
+          ],
+          "sat": [
+            "06:00-21:00"
+          ],
+          "sun": [
+            "06:00-21:00"
+          ]
+        },
+        "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/"
+      },
+      "menuItems": [
+        {
+          "name": "Bánh canh hẹ chả cá chiên/hấp",
+          "price": 42000,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/"
+        },
+        {
+          "name": "Bánh canh hẹ đặc biệt",
+          "price": 60000,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/"
+        },
+        {
+          "name": "Bún cá chả cá",
+          "price": 42000,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/",
+          "supports": [
+            "address",
+            "openingHours",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/banh-canh-he-bun-ca-phu-yen-18a-quan-rvfulliwsm7u",
+          "supports": [
+            "location",
+            "branch_identity"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        },
+        {
+          "url": "https://diadiemanuong.net.vn/quan-banh-canh-he-bun-ca-phu-yen-ngon-o-quan-1-64685/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours_alternative"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_source_correction"
+        }
+      ],
+      "missingFields": [
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Kiểm tra bổ sung 13/12/2026: Ba giá món 42.000/60.000/42.000đ khớp bài Vietinsiders, là nguồn tham khảo thứ cấp. Chưa xác nhận quán có nghỉ chiều hay không.",
+        "Giờ có nguồn 06:00–14:00 và 16:30–21:00, khác khai báo mở liên tục; đã bỏ nguồn Hủ Tiếu Cá Anh Mai không liên quan."
+      ],
+      "notes": "Hẻm 18A Nguyễn Thị Minh Khai nằm ngay khu vực cầu Thị Nghè – Thảo Cầm Viên.",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử TP.HCM",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "provider": "Published venue listing",
+        "note": "Chỉ chọn bản ghi đúng địa chỉ chi nhánh. Không dùng tâm đường hoặc kết quả tên gần giống; cổng vào chưa xác minh."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "saigon-zoo",
+          "anchorName": "Thảo Cầm Viên Sài Gòn",
+          "km": 0.644,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        },
+        {
+          "anchorId": "history-museum",
+          "anchorName": "Bảo tàng Lịch sử TP.HCM",
+          "km": 0.51,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        }
+      ],
+      "distanceAnchorId": "saigon-zoo",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources",
+        "menuPriceStatus": "secondary_menu_reference",
+        "observations": [
+          {
+            "sourceUrl": "https://vietinsiders.com/goi-y/top-quan-an-sang-quan-1/",
+            "hoursText": "06:00-21:00"
+          },
+          {
+            "sourceUrl": "https://diadiemanuong.net.vn/quan-banh-canh-he-bun-ca-phu-yen-ngon-o-quan-1-64685/",
+            "hoursText": "06:00-14:00;16:30-21:00"
+          },
+          {
+            "sourceUrl": "https://www.foody.vn/ho-chi-minh/banh-canh-he-18a-nguyen-thi-minh-khai",
+            "hoursText": "07:00-22:00"
+          }
+        ],
+        "note": "Ba giá món 42.000/60.000/42.000đ khớp bài Vietinsiders, là nguồn tham khảo thứ cấp. Chưa xác nhận quán có nghỉ chiều hay không."
+      },
+      "rejectedSources": [
+        {
+          "url": "https://diadiemanuong.net.vn/hu-tieu-ca-anh-mai-quan-hu-tieu-ca-ngon-quan-1-56881/",
+          "reason": "Nguồn mô tả Hủ Tiếu Cá Anh Mai ở Lê Thị Riêng, không phải Bánh Canh Hẹ 18A/4."
+        }
+      ]
+    },
+    {
+      "id": "bun-bo-hue-31-mac-dinh-chi",
+      "name": "Bún Bò Huế 31",
+      "address": "31 Mạc Đĩnh Chi, Phường Đa Kao, Quận 1, TP.HCM",
+      "location": {
+        "lat": 10.7849122,
+        "lng": 106.6991674,
+        "sourceUrl": "https://foodreview.vn/restaurant/bun-bo-hue-31-quan-rsdirpqpoxuy",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.848,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa hai ca 06:00–14:00 và 15:30–20:00 hằng ngày; phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối sớm (suy luận từ giờ mở cửa).",
+      "cuisineTags": [
+        "Món Việt",
+        "Bún bò Huế"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 06:00-14:00, 15:30-20:00",
+        "weekly": {
+          "mon": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "tue": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "wed": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "thu": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "fri": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "sat": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ],
+          "sun": [
+            "06:00-14:00",
+            "15:30-20:00"
+          ]
+        },
+        "sourceUrl": "https://www.greensm.com/vn-vi/news/an-sang-quan-1"
+      },
+      "menuItems": [
+        {
+          "name": "Bún bò Huế (bò, gân, chả, giò heo)",
+          "price": null,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://www.greensm.com/vn-vi/news/an-sang-quan-1"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.greensm.com/vn-vi/news/an-sang-quan-1",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://saigonreview.vn/topAZ/quan-bun-bo-o-quan-1",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/bun-bo-hue-31-quan-rsdirpqpoxuy",
+          "supports": [
+            "location",
+            "branch_identity"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems[0].price",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Green SM ghi khoảng giá 53.000–68.000 VNĐ và từ 42.000 đồng/phần, trong khi bài viết cũ hơn trên Bách Hóa Xanh ghi 25.000–39.000 đồng; chưa có bảng giá niêm yết từng loại tô từ trang chính thức nên để price là null.",
+        "Kiểm tra bổ sung 13/12/2026: Giữ giá món và khoảng giá/người là null. Ca chiều/tối cần xác nhận; chưa coi là lựa chọn bữa tối đã kiểm chứng."
+      ],
+      "notes": "Quán nghỉ chiều từ 14:00 đến 15:30 và đóng cửa lúc 20:00.",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử TP.HCM",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "provider": "Published venue listing",
+        "note": "Chỉ chọn bản ghi đúng địa chỉ chi nhánh. Không dùng tâm đường hoặc kết quả tên gần giống; cổng vào chưa xác minh."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "saigon-zoo",
+          "anchorName": "Thảo Cầm Viên Sài Gòn",
+          "km": 0.848,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        },
+        {
+          "anchorId": "history-museum",
+          "anchorName": "Bảo tàng Lịch sử TP.HCM",
+          "km": 0.718,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        }
+      ],
+      "distanceAnchorId": "saigon-zoo",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources",
+        "menuPriceStatus": "missing",
+        "observations": [
+          {
+            "sourceUrl": "https://www.greensm.com/vn-vi/news/an-sang-quan-1",
+            "hoursText": "06:00-14:00;15:30-20:00"
+          },
+          {
+            "sourceUrl": "https://foodreview.vn/restaurant/bun-bo-hue-31-quan-rsdirpqpoxuy",
+            "hoursText": "06:00-14:00"
+          }
+        ],
+        "note": "Giữ giá món và khoảng giá/người là null. Ca chiều/tối cần xác nhận; chưa coi là lựa chọn bữa tối đã kiểm chứng."
+      }
+    },
+    {
+      "id": "an-nam-quan-nguyen-binh-khiem",
+      "name": "Ân Nam Quán (Chi nhánh Nguyễn Bỉnh Khiêm)",
+      "address": "59 Nguyễn Bỉnh Khiêm, Phường Đa Kao, Quận 1, TP.HCM",
+      "location": {
+        "lat": 10.7908373,
+        "lng": 106.7008972,
+        "sourceUrl": "https://www.momo.vn/page/9848640",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.681,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 11:00–22:00; phục vụ cơm và đặc sản miền Trung phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa).",
+      "cuisineTags": [
+        "Món Việt",
+        "Đặc sản miền Trung"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 11:00-22:00",
+        "weekly": {
+          "mon": [
+            "11:00-22:00"
+          ],
+          "tue": [
+            "11:00-22:00"
+          ],
+          "wed": [
+            "11:00-22:00"
+          ],
+          "thu": [
+            "11:00-22:00"
+          ],
+          "fri": [
+            "11:00-22:00"
+          ],
+          "sat": [
+            "11:00-22:00"
+          ],
+          "sun": [
+            "11:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-an-trua-quan-1-17540"
+      },
+      "menuItems": [
+        {
+          "name": "Gỏi mít",
+          "price": null,
+          "currency": "VND",
+          "unit": "đĩa",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-an-trua-quan-1-17540"
+        },
+        {
+          "name": "Bánh tráng cuốn thịt heo",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-an-trua-quan-1-17540"
+        },
+        {
+          "name": "Hến xúc bánh tráng",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/an-nam-quan"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-trua-quan-1-17540",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/an-nam-quan",
+          "supports": [
+            "identity",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.momo.vn/page/9848640",
+          "supports": [
+            "location",
+            "branch_identity"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_coordinate_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems[0].price",
+        "menuItems[1].price",
+        "menuItems[2].price",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "MIA.vn và Bách Hóa Xanh ghi giờ mở cửa 11:00–22:00, trong khi bài viết trên Rever ghi 10:00–23:45.",
+        "Kiểm tra bổ sung 13/12/2026: Xác nhận tên/địa chỉ 59 Nguyễn Bỉnh Khiêm qua nguồn du lịch và MoMo. Giờ và giá món vẫn cần chốt, không coi bảng 00:00–00:00 trên một listing là mở 24 giờ."
+      ],
+      "notes": "Nằm trên trục Nguyễn Bỉnh Khiêm ngay gần Thảo Cầm Viên và Bảo tàng Lịch sử TP.HCM.",
+      "cluster": "Thảo Cầm Viên – Bảo tàng Lịch sử TP.HCM",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "provider": "Published venue listing",
+        "note": "Chỉ chọn bản ghi đúng địa chỉ chi nhánh. Không dùng tâm đường hoặc kết quả tên gần giống; cổng vào chưa xác minh."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "saigon-zoo",
+          "anchorName": "Thảo Cầm Viên Sài Gòn",
+          "km": 0.681,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        },
+        {
+          "anchorId": "history-museum",
+          "anchorName": "Bảo tàng Lịch sử TP.HCM",
+          "km": 0.546,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates; entrance not verified"
+        }
+      ],
+      "distanceAnchorId": "saigon-zoo",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources",
+        "menuPriceStatus": "missing",
+        "observations": [
+          {
+            "sourceUrl": "https://mia.vn/cam-nang-du-lich/top-quan-an-trua-quan-1-17540",
+            "hoursText": "11:00-22:00"
+          },
+          {
+            "sourceUrl": "https://pasgo.vn/nha-hang/an-nam-quan-nguyen-binh-khiem---dac-san-mien-trung-931",
+            "hoursText": "10:00-23:00"
+          }
+        ],
+        "note": "Xác nhận tên/địa chỉ 59 Nguyễn Bỉnh Khiêm qua nguồn du lịch và MoMo. Giờ và giá món vẫn cần chốt, không coi bảng 00:00–00:00 trên một listing là mở 24 giờ."
+      }
+    },
+    {
+      "id": "com-ga-hai-nam-95-97-au-co",
+      "name": "Cơm Gà Hải Nam - Âu Cơ",
+      "address": "95 - 97 Âu Cơ, Phường 14, Quận 11, TP.HCM",
+      "location": {
+        "lat": 10.77089,
+        "lng": 106.650411,
+        "sourceUrl": "https://foodreview.vn/restaurant/com-ga-hai-nam-kieu-singapore-quan-rp5bwcaxfkcm",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 1.471,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa từ khoảng 10:00 đến 21:00–21:30; phục vụ cơm gà phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa và món cơm gà).",
+      "cuisineTags": [
+        "Món Việt",
+        "Cơm gà"
+      ],
+      "openingHours": {
+        "text": "10:00-21:30",
+        "weekly": {
+          "mon": [],
+          "tue": [],
+          "wed": [],
+          "thu": [],
+          "fri": [],
+          "sat": [],
+          "sun": []
+        },
+        "sourceUrl": "https://top10tphcm.com/top-quan-com-ga-hai-nam-o-sai-gon-ngon-nhuc-nach"
+      },
+      "menuItems": [
+        {
+          "name": "Cơm Nhị Bảo (Xá Xíu - Heo Quay)",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://dineout.grab.com/vn/vi/restaurants/com-ga-hai-nam-au-co--5-C72DLTJHTN5VA6?utm_source=grabfood"
+        },
+        {
+          "name": "Cơm đùi gà chiên mắm tỏi",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://dineout.grab.com/vn/vi/restaurants/com-ga-hai-nam-au-co--5-C72DLTJHTN5VA6?utm_source=grabfood"
+        },
+        {
+          "name": "Cơm Gà Xối Mỡ",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://dineout.grab.com/vn/vi/restaurants/com-ga-hai-nam-au-co--5-C72DLTJHTN5VA6?utm_source=grabfood"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://top10tphcm.com/top-quan-com-ga-hai-nam-o-sai-gon-ngon-nhuc-nach",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://dineout.grab.com/vn/vi/restaurants/com-ga-hai-nam-au-co--5-C72DLTJHTN5VA6?utm_source=grabfood",
+          "supports": [
+            "identity",
+            "address",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/com-ga-hai-nam-kieu-singapore-quan-rp5bwcaxfkcm",
+          "supports": [
+            "identity",
+            "address",
+            "location",
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "openingHours.weekly",
+        "menuItems[0].price",
+        "menuItems[1].price",
+        "menuItems[2].price",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Top10 ghi 10:00–21:30 cho đúng chi nhánh; FoodReview ghi 09:00–22:00. Chưa xác nhận giờ tuần từ chủ quán.",
+        "Giá từng món chưa được xác minh, không lấy khoảng giá bài tổng hợp làm giá/người đã biết."
+      ],
+      "notes": "Nằm trên trục Âu Cơ gần cụm Đầm Sen.",
+      "cluster": "Công viên văn hóa Đầm Sen",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "sourceName": "Cơm Gà Hải Nam Kiểu Singapore",
+        "sourceStreetAddress": "95 Âu Cơ, Hòa Bình, Hồ Chí Minh",
+        "note": "Đối chiếu tên và số nhà/đường; chưa xác minh cổng vào, hoạt động hiện tại hoặc địa giới mới tại cơ sở."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "dam-sen-cultural",
+          "anchorName": "Công viên văn hóa Đầm Sen",
+          "km": 1.471,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        },
+        {
+          "anchorId": "dam-sen-water",
+          "anchorName": "Công viên nước Đầm Sen",
+          "km": 1.571,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        }
+      ],
+      "distanceAnchorId": "dam-sen-cultural",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources_weekly_not_finalized",
+        "menuPriceStatus": "missing",
+        "observations": [
+          {
+            "sourceUrl": "https://top10tphcm.com/top-quan-com-ga-hai-nam-o-sai-gon-ngon-nhuc-nach",
+            "hoursText": "10:00-21:30",
+            "publishedAt": "2025-10-13"
+          },
+          {
+            "sourceUrl": "https://foodreview.vn/restaurant/com-ga-hai-nam-kieu-singapore-quan-rp5bwcaxfkcm",
+            "hoursText": "09:00-22:00",
+            "weekly": {
+              "mon": [
+                "09:00-22:00"
+              ],
+              "tue": [
+                "09:00-22:00"
+              ],
+              "wed": [
+                "09:00-22:00"
+              ],
+              "thu": [
+                "09:00-22:00"
+              ],
+              "fri": [
+                "09:00-22:00"
+              ],
+              "sat": [
+                "09:00-22:00"
+              ],
+              "sun": [
+                "09:00-22:00"
+              ]
+            }
+          }
+        ],
+        "note": "Giữ giờ/weekly đầu vào chưa chốt. Mốc 21:00 trong phần sau bài Top10 thuộc Twelve ở Quận 4, không dùng làm giờ của Hải Nam Âu Cơ. Các món Grab trong đầu vào chưa đối chiếu độc lập vì trang không đọc được; giá từng món giữ null."
+      },
+      "originalConflictClaims": [
+        "Bài viết tổng hợp ghi giờ đóng cửa 21:30 ở đoạn đầu và 21:00 ở đoạn mô tả sau, đồng thời ghi khoảng giá 45.000đ–65.000đ (Bách Hóa Xanh ghi 25.000–70.000đ), chưa có giá niêm yết từng món riêng lẻ."
+      ]
+    },
+    {
+      "id": "lang-nuong-nam-bo-49-hoa-binh",
+      "name": "Làng Nướng Nam Bộ (Chi nhánh Hòa Bình)",
+      "address": "49 Hòa Bình, Phường Tân Thới Hòa, Quận Tân Phú, TP.HCM",
+      "location": {
+        "lat": 10.7696906,
+        "lng": 106.6357735,
+        "sourceUrl": "https://foodreview.vn/restaurant/lang-nuong-nam-bo-49-hoa-binh-tan-phu-erpejjdxup3w",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.678,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa từ khoảng 09:00; phục vụ các món nướng, chiên xào, cơm, mì và lẩu phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa và đặc trưng thực đơn).",
+      "cuisineTags": [
+        "Món Việt",
+        "Nướng",
+        "Lẩu"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 09:00-22:00 (listing reference)",
+        "weekly": {
+          "mon": [
+            "09:00-22:00"
+          ],
+          "tue": [
+            "09:00-22:00"
+          ],
+          "wed": [
+            "09:00-22:00"
+          ],
+          "thu": [
+            "09:00-22:00"
+          ],
+          "fri": [
+            "09:00-22:00"
+          ],
+          "sat": [
+            "09:00-22:00"
+          ],
+          "sun": [
+            "09:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://foodreview.vn/restaurant/lang-nuong-nam-bo-49-hoa-binh-tan-phu-erpejjdxup3w"
+      },
+      "menuItems": [
+        {
+          "name": "Heo sữa quay bánh bao",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/lang-nuong-nam-bo-hoa-binh/binh-luan"
+        },
+        {
+          "name": "Gà nướng lu",
+          "price": null,
+          "currency": "VND",
+          "unit": "phần",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/lang-nuong-nam-bo-hoa-binh/binh-luan"
+        },
+        {
+          "name": "Tôm hấp dừa",
+          "price": null,
+          "currency": "VND",
+          "unit": "đĩa",
+          "sourceUrl": "https://www.foody.vn/ho-chi-minh/lang-nuong-nam-bo-hoa-binh/binh-luan"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/lang-nuong-nam-bo-hoa-binh/binh-luan",
+          "supports": [
+            "identity",
+            "address",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://digiticket.vn/blog/lang-nuong-nam-bo",
+          "supports": [
+            "identity",
+            "address"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/lang-nuong-nam-bo-49-hoa-binh-tan-phu-erpejjdxup3w",
+          "supports": [
+            "identity",
+            "address",
+            "location",
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems[0].price",
+        "menuItems[1].price",
+        "menuItems[2].price",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Địa chỉ chi nhánh được nhắc ở một số nguồn là 49 Hòa Bình thuộc Quận 11 hoặc Tân Phú (Phú Trung / Tân Thới Hòa), cần chuẩn hóa địa chỉ hành chính hiện hành; giá từng món chưa có bảng giá niêm yết chi tiết.",
+        "Nguồn giờ đầu vào dẫn sang Dê Quay Phố Quen, đã loại. Giờ 09:00–22:00 hiện chỉ là tham khảo từ listing, chưa xác nhận tại cơ sở."
+      ],
+      "notes": "Nằm trên trục đường Hòa Bình gần khu vực Đầm Sen.",
+      "cluster": "Công viên văn hóa Đầm Sen",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "sourceName": "Làng Nướng Nam Bộ 49 Hoà Bình",
+        "sourceStreetAddress": "49 Hòa Bình, Tân Phú, Hồ Chí Minh",
+        "note": "Đối chiếu tên và số nhà/đường; chưa xác minh cổng vào, hoạt động hiện tại hoặc địa giới mới tại cơ sở."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "dam-sen-cultural",
+          "anchorName": "Công viên văn hóa Đầm Sen",
+          "km": 0.678,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        },
+        {
+          "anchorId": "dam-sen-water",
+          "anchorName": "Công viên nước Đầm Sen",
+          "km": 0.182,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        }
+      ],
+      "distanceAnchorId": "dam-sen-cultural",
+      "rejectedSources": [
+        {
+          "url": "https://queolua.vn/dia-diem/de-quay-pho-quen",
+          "reason": "Trang thuộc Dê Quay Phố Quen tại 131D Kênh Tân Hóa, không phải Làng Nướng Nam Bộ 49 Hòa Bình."
+        }
+      ],
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "secondary_weekly_reference_requires_confirmation",
+        "menuPriceStatus": "missing",
+        "observations": [
+          {
+            "sourceUrl": "https://foodreview.vn/restaurant/lang-nuong-nam-bo-49-hoa-binh-tan-phu-erpejjdxup3w",
+            "hoursText": "09:00-22:00",
+            "weekly": {
+              "mon": [
+                "09:00-22:00"
+              ],
+              "tue": [
+                "09:00-22:00"
+              ],
+              "wed": [
+                "09:00-22:00"
+              ],
+              "thu": [
+                "09:00-22:00"
+              ],
+              "fri": [
+                "09:00-22:00"
+              ],
+              "sat": [
+                "09:00-22:00"
+              ],
+              "sun": [
+                "09:00-22:00"
+              ]
+            }
+          }
+        ],
+        "note": "Đã thay nguồn giờ dẫn sai quán bằng listing đúng tên và số 49. Không suy ra địa giới hành chính chuẩn hoặc hoạt động hiện nay từ tọa độ. Các tên món từ đầu vào chưa có bảng menu chính thức và giá vẫn null."
+      }
+    },
+    {
+      "id": "com-tam-khuong-cs3-67-hoa-binh",
+      "name": "Cơm Tấm Khương CS3 – 67 Hòa Bình",
+      "address": "67 Hòa Bình, Tân Phú, Hồ Chí Minh",
+      "location": {
+        "lat": 10.7699434,
+        "lng": 106.6326481,
+        "sourceUrl": "https://foodreview.vn/restaurant/com-tam-khuong-cs3-tan-phu-erwr3qjodkae",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 0.911,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Gợi ý biên tập từ loại quán cơm tấm và lịch listing bắt đầu 06:00; chưa xác nhận đầy đủ thực đơn và dịch vụ từng bữa tại cơ sở.",
+      "cuisineTags": [
+        "Món Việt",
+        "Cơm tấm"
+      ],
+      "openingHours": {
+        "text": "Mon-Fri: 06:00-22:30; Sat-Sun: 06:00-23:00 (listing reference)",
+        "weekly": {
+          "mon": [
+            "06:00-22:30"
+          ],
+          "tue": [
+            "06:00-22:30"
+          ],
+          "wed": [
+            "06:00-22:30"
+          ],
+          "thu": [
+            "06:00-22:30"
+          ],
+          "fri": [
+            "06:00-22:30"
+          ],
+          "sat": [
+            "06:00-23:00"
+          ],
+          "sun": [
+            "06:00-23:00"
+          ]
+        },
+        "sourceUrl": "https://foodreview.vn/restaurant/com-tam-khuong-cs3-tan-phu-erwr3qjodkae"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://foodreview.vn/restaurant/com-tam-khuong-cs3-tan-phu-erwr3qjodkae",
+          "supports": [
+            "identity",
+            "address",
+            "location",
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_listing_lookup"
+        },
+        {
+          "url": "https://foodreview.vn/ho-chi-minh/phuong-tan-phu/com-tam",
+          "supports": [
+            "identity",
+            "address"
+          ],
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Hồ sơ lịch sử Phương An cũng ghi số 67 Hòa Bình; không khẳng định quan hệ đổi tên hoặc thay chủ giữa hai quán."
+      ],
+      "notes": "Hồ sơ bổ sung độc lập khi đối chiếu địa chỉ. Không đổi tên hoặc dùng lại ID của Bún Cá Phương An.",
+      "researchOrigin": "independently_researched_addition",
+      "relatedRecordId": "bun-ca-phuong-an-67-hoa-binh",
+      "cluster": "Công viên văn hóa Đầm Sen",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "provider": "Published venue listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "sourceName": "CƠM TẤM KHƯƠNG CS3",
+        "sourceStreetAddress": "67 Hòa Bình, Tân Phú, Hồ Chí Minh",
+        "note": "Đối chiếu tên và số nhà/đường; chưa xác minh cổng vào, hoạt động hiện tại hoặc địa giới mới tại cơ sở."
+      },
+      "distancesToAnchors": [
+        {
+          "anchorId": "dam-sen-cultural",
+          "anchorName": "Công viên văn hóa Đầm Sen",
+          "km": 0.911,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        },
+        {
+          "anchorId": "dam-sen-water",
+          "anchorName": "Công viên nước Đầm Sen",
+          "km": 0.447,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        }
+      ],
+      "distanceAnchorId": "dam-sen-cultural",
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "secondary_weekly_reference_requires_confirmation",
+        "menuPriceStatus": "missing",
+        "note": "Chỉ lấy dữ kiện tên, địa chỉ, tọa độ và giờ tuần từ listing công khai; không nhập đánh giá hoặc lấy giá từ review. Lưu thành hồ sơ riêng."
+      }
+    },
+    {
+      "id": "hanh-dung-com-chay-man-111-113-au-co",
+      "name": "Hạnh Dung - Cơm, Các Món Ăn Chay & Mặn",
+      "address": "111 - 113 Âu Cơ, Phường 14, Quận 11, TP.HCM",
+      "location": {
+        "lat": 10.7711621,
+        "lng": 106.6501608,
+        "sourceUrl": "https://foodreview.vn/restaurant/am-thuc-chay-man-hanh-dung-quan-rtnyvtyci0n0",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 1.463,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 07:00–21:30 hằng ngày; phục vụ cơm và các món chay/mặn phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và loại hình quán cơm).",
+      "cuisineTags": [
+        "Món Việt",
+        "Cơm",
+        "Món chay"
+      ],
+      "openingHours": {
+        "text": "Mon-Sun: 07:00-21:30",
+        "weekly": {
+          "mon": [
+            "07:00-21:30"
+          ],
+          "tue": [
+            "07:00-21:30"
+          ],
+          "wed": [
+            "07:00-21:30"
+          ],
+          "thu": [
+            "07:00-21:30"
+          ],
+          "fri": [
+            "07:00-21:30"
+          ],
+          "sat": [
+            "07:00-21:30"
+          ],
+          "sun": [
+            "07:00-21:30"
+          ]
+        },
+        "sourceUrl": "https://mocongtysingapore.com/bun-gao-xao-singapore/"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/khu-vuc-dam-sen",
+          "supports": [
+            "identity",
+            "address"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://mocongtysingapore.com/bun-gao-xao-singapore/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://foodreview.vn/restaurant/am-thuc-chay-man-hanh-dung-quan-rtnyvtyci0n0",
+          "supports": [
+            "identity",
+            "address",
+            "location",
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "officialUrl"
+      ],
+      "conflicts": [
+        "Các nguồn dùng phường 4, phường 14 hoặc Hòa Bình; chưa chuẩn hóa địa giới hành chính hiện hành. Không khẳng định nguồn nào ghi nhầm chỉ từ tên phường."
+      ],
+      "notes": "Ứng viên ăn sáng dự phòng, chưa có menu và giá; không suy ra giờ phục vụ từng món từ giờ mở cửa.",
+      "cluster": "Công viên văn hóa Đầm Sen",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "provider": "Published listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "sourceName": "Ẩm Thực Chay-Mặn Hạnh Dung",
+        "sourceStreetAddress": "113 Âu Cơ, Hòa Bình, Hồ Chí Minh",
+        "note": "Khớp tên và số nhà/đường; chưa xác minh cổng vào hoặc hoạt động thực tế."
+      },
+      "distanceAnchorId": "dam-sen-cultural",
+      "distancesToAnchors": [
+        {
+          "anchorId": "dam-sen-cultural",
+          "anchorName": "Công viên văn hóa Đầm Sen",
+          "km": 1.463,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        },
+        {
+          "anchorId": "dam-sen-water",
+          "anchorName": "Công viên nước Đầm Sen",
+          "km": 1.551,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        }
+      ],
+      "proximity": {
+        "preferredRadiusKm": 1.5,
+        "withinPreferredRadius": true,
+        "basis": "great_circle; not road distance or verified entrance"
+      },
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "secondary_weekly_reference_requires_confirmation",
+        "menuPriceStatus": "missing",
+        "note": "Listing 113 Âu Cơ khớp số nhà trong địa chỉ 111-113; giờ 07:00-21:30 khớp nguồn đầu vào. Nhãn ăn sáng là suy luận biên tập, chưa xác nhận thực đơn sáng."
+      }
+    },
+    {
+      "id": "bun-bo-hue-ngoc-dung-504-506-hoang-huu-nam",
+      "name": "Bún Bò Huế Ngọc Dung (504–506 Hoàng Hữu Nam)",
+      "address": "504 - 506 Hoàng Hữu Nam, Phường Long Bình, TP. Thủ Đức, TP.HCM",
+      "location": {
+        "lat": 10.874051,
+        "lng": 106.8153258,
+        "sourceUrl": "https://queolua.vn/dia-diem/bun-bo-hue-ngoc-dung",
+        "entranceVerified": false
+      },
+      "distanceToAnchorKm": 1.939,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealSuitabilityBasis": "Mở cửa 06:00–22:00 hằng ngày; phục vụ bún bò Huế phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và đặc trưng món bún bò).",
+      "cuisineTags": [
+        "Món Việt",
+        "Bún bò Huế"
+      ],
+      "openingHours": {
+        "text": null,
+        "weekly": {
+          "mon": [],
+          "tue": [],
+          "wed": [],
+          "thu": [],
+          "fri": [],
+          "sat": [],
+          "sun": []
+        },
+        "sourceUrl": null
+      },
+      "menuItems": [
+        {
+          "name": "Bún bò Huế",
+          "price": null,
+          "currency": "VND",
+          "unit": "tô",
+          "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110"
+        }
+      ],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false
+      },
+      "officialUrl": null,
+      "sources": [
+        {
+          "url": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "menuItems"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.bachhoaxanh.com/kinh-nghiem-hay/lap-day-chiec-bung-doi-voi-quan-an-ngon-quan-9-1481357",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/bun-bo-hue-ngoc-dung",
+          "supports": [
+            "identity",
+            "address",
+            "location"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://restaurantguru.com/Bun-Bo-Ngoc-Dung-Ho-Chi-Minh-City",
+          "supports": [
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://ghiensaigon.com/bun-bo-ngoc-dung/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours_reference"
+          ],
+          "checkedAt": "2026-12-13",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems[0].price",
+        "priceRangePerPerson",
+        "officialUrl",
+        "openingHours.weekly"
+      ],
+      "conflicts": [
+        "Một bài viết Bách Hóa Xanh ghi khoảng giá 30.000–50.000đ, bài khác ghi 40.000–55.000đ; trang maptons.com ước tính khoảng cách 2–3 km tới Suối Tiên (có thể vượt ngưỡng ưu tiên 1,5 km).",
+        "Nguồn khác ghi nghỉ trưa và giờ khác với 06:00-22:00; chưa chốt giờ tuần.",
+        "Cách ghim tham khảo Suối Tiên 1.939 km đường chim bay, vượt ngưỡng ưu tiên 1,5 km; không tính vào độ phủ trong ngưỡng này."
+      ],
+      "notes": "Giữ trong bộ nghiên cứu có tọa độ nhưng ngoài ngưỡng ưu tiên 1,5 km; chưa biết khoảng cách đường đi tới cổng.",
+      "cluster": "Khu du lịch Suối Tiên",
+      "geocoding": {
+        "status": "reference_matched",
+        "checkedAt": "2026-12-13",
+        "provider": "Published listing / GeoCoordinates",
+        "matchType": "name_full_address",
+        "matchConfidence": "medium",
+        "sourceName": "Bún Bò Huế Ngọc Dung",
+        "sourceStreetAddress": "506 Hoàng Hữu Nam, Long Bình, Hồ Chí Minh 70000, Việt Nam",
+        "note": "Khớp tên và số nhà/đường; chưa xác minh cổng vào hoặc hoạt động thực tế."
+      },
+      "distanceAnchorId": "suoi-tien",
+      "distancesToAnchors": [
+        {
+          "anchorId": "suoi-tien",
+          "anchorName": "Khu du lịch văn hóa Suối Tiên",
+          "km": 1.939,
+          "basis": "great_circle",
+          "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+        }
+      ],
+      "proximity": {
+        "preferredRadiusKm": 1.5,
+        "withinPreferredRadius": false,
+        "basis": "great_circle; not road distance or verified entrance"
+      },
+      "originalOpeningHours": {
+        "text": "Mon-Sun: 06:00-22:00",
+        "weekly": {
+          "mon": [
+            "06:00-22:00"
+          ],
+          "tue": [
+            "06:00-22:00"
+          ],
+          "wed": [
+            "06:00-22:00"
+          ],
+          "thu": [
+            "06:00-22:00"
+          ],
+          "fri": [
+            "06:00-22:00"
+          ],
+          "sat": [
+            "06:00-22:00"
+          ],
+          "sun": [
+            "06:00-22:00"
+          ]
+        },
+        "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110"
+      },
+      "verification": {
+        "checkedAt": "2026-12-13",
+        "coordinateReady": true,
+        "planningReady": false,
+        "hoursStatus": "conflicting_sources_weekly_not_finalized",
+        "menuPriceStatus": "missing",
+        "observations": [
+          {
+            "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110",
+            "hoursText": "06:00-22:00",
+            "status": "user_supplied_claim_source_not_readable"
+          },
+          {
+            "sourceUrl": "https://restaurantguru.com/Bun-Bo-Ngoc-Dung-Ho-Chi-Minh-City",
+            "hoursText": "05:30-14:00, 16:00-20:30",
+            "weekly": {
+              "mon": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "tue": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "wed": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "thu": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "fri": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "sat": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ],
+              "sun": [
+                "05:30-14:00",
+                "16:00-20:30"
+              ]
+            }
+          },
+          {
+            "sourceUrl": "https://ghiensaigon.com/bun-bo-ngoc-dung/",
+            "hoursText": "05:00-14:00, 17:00-20:30"
+          }
+        ],
+        "note": "Tạm bỏ lịch 06:00-22:00 khỏi giờ tuần đang dùng do nguồn khác có nghỉ trưa. Chưa chốt lịch thật; không lấy giá trong review làm giá menu."
+      }
+    }
+  ],
+  "excludedRestaurants": [
+    {
+      "id": "bun-cha-ca-ly-son-lac-long-quan",
+      "name": "BÚN CHẢ CÁ LÝ SƠN Quán Sen Đá",
+      "reason": "Loại khỏi danh sách dùng tiếp theo yêu cầu người dùng; vị trí chưa được xác nhận."
+    },
+    {
+      "id": "tiem-an-tang-1-an-duong-vuong",
+      "name": "Tiệm ăn Tăng 1 – An Dương Vương",
+      "reason": "Loại khỏi danh sách dùng tiếp theo yêu cầu người dùng; vị trí chưa được xác nhận."
+    },
+    {
+      "id": "bun-dau-mam-tom-lang-vong-kha-van-can",
+      "name": "Bún Đậu Mắm Tôm - Làng Vòng – Kha Vạn Cân",
+      "reason": "Loại khỏi danh sách dùng tiếp theo yêu cầu người dùng; vị trí chưa được xác nhận."
+    },
+    {
+      "id": "bun-ca-phuong-an-67-hoa-binh",
+      "name": "Bún Cá Phương An (Chi nhánh Hòa Bình)",
+      "reason": "Chờ xác nhận định danh/vị trí hiện tại; nguồn năm 2023 và listing khác tại cùng số nhà. Không khẳng định quán đã đóng cửa."
+    },
+    {
+      "id": "suoi-tien-food-station-120-xa-lo-ha-noi",
+      "name": "Suối Tiên Food Station",
+      "reason": "Chờ tọa độ riêng của quán; chưa chọn vào bộ có tọa độ, vẫn giữ hồ sơ nghiên cứu."
+    },
+    {
+      "id": "nha-hang-long-phung-suoi-tien-120-xa-lo-ha-noi",
+      "name": "Nhà Hàng Long Phụng - Suối Tiên",
+      "reason": "Chờ tọa độ riêng của quán; chưa chọn vào bộ có tọa độ, vẫn giữ hồ sơ nghiên cứu."
+    }
+  ],
+  "quality": {
+    "selected": 25,
+    "excluded": 6,
+    "withCoordinates": 25,
+    "withNonemptyWeeklyHoursClaim": 23,
+    "withMenuItems": 9,
+    "withPricedMenuItems": 4,
+    "withPerPersonPriceRange": 0,
+    "notice": "Số liệu là độ đầy đủ lời khai trong file, không phải số hồ sơ đã xác minh hoặc sẵn sàng lập lịch."
+  },
+  "notice": "Bộ chọn nghiên cứu 25 hồ sơ có tọa độ tham khảo; chưa nhập web/planner. Ngọc Dung ngoài ngưỡng ưu tiên 1,5 km tới ghim Suối Tiên. Food Station và Long Phụng chờ tọa độ riêng; không lấy ghim công viên thay quán. Giờ, giá và khả năng tiếp cận cần xử lý tiếp.",
+  "attribution": "Dữ liệu OSM: © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright",
+  "version": "0.4.0",
+  "sourceFiles": [
+    "hcm-restaurants.2026-12-13.selected.v3.json",
+    "hcm-restaurants-dam-sen-suoi-tien.2026-12-13.reviewed.json"
+  ]
+}

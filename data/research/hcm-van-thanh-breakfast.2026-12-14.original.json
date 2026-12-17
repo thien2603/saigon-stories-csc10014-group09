@@ -1,0 +1,159 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-14",
+  "groups": [
+    {
+      "area": "Quanh địa đạo Bến Dược, Củ Chi",
+      "restaurants": [],
+      "shortfalls": [
+        "Thiếu 3 quán ăn có đủ địa chỉ chi nhánh cụ thể, giờ mở cửa và món/giá kiểm chứng được quanh địa đạo Bến Dược (xã Phú Mỹ Hưng, Củ Chi); các kết quả tìm kiếm hiện tại chỉ đề cập chung tới nhà hàng Bến Dược (đã loại), chợ quê Củ Chi hoặc các quán trên trục đường lớn/Tỉnh lộ 8 không có tọa độ lat/lng xác thực và thiếu dữ liệu rõ ràng cho bữa sáng, trưa, tối."
+      ]
+    },
+    {
+      "area": "Quanh khu du lịch Vàm Sát, Cần Giờ",
+      "restaurants": [],
+      "shortfalls": [
+        "Thiếu 3 quán ăn quanh khu du lịch Vàm Sát (xã Lý Nhơn, Cần Giờ) có đủ thông tin xác minh được về chi nhánh, tọa độ lat/lng, giờ mở cửa và món/giá kèm đơn vị (nhà hàng Vàm Sát Ecopark đã loại, và các quán hải sản nổi tiếng tại Cần Giờ chủ yếu nằm ở thị trấn Cần Thạnh, Thạnh An hoặc Tam Thôn Hiệp, cách xa Lý Nhơn)."
+      ]
+    },
+    {
+      "area": "Quanh khu du lịch Văn Thánh, 48/10 Điện Biên Phủ",
+      "restaurants": [
+        {
+          "name": "Cơm Tấm Sườn Que (371 Điện Biên Phủ)",
+          "address": "371 Điện Biên Phủ, Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null
+          },
+          "openingHours": {
+            "text": "07:30-21:30 (một số nguồn ghi 07:00-22:00 hoặc 16:00-22:00)",
+            "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+          },
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealBasis": "Suy luận từ các khung giờ hoạt động ghi nhận ở các nguồn (có giờ mở buổi sáng, trưa và tối) và món cơm tấm; chưa có nguồn xác nhận riêng biệt cho từng bữa.",
+          "menuItems": [
+            {
+              "name": "Cơm tấm sườn que",
+              "price": 35000,
+              "currency": "VND",
+              "unit": "đĩa",
+              "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+            }
+          ],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+          },
+          "sources": [
+            {
+              "url": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html",
+              "checkedAt": "2026-12-14"
+            },
+            {
+              "url": "https://www.traveloka.com/vi-vn/explore/culinary/30-mon-an-ngon-sai-gon/58039",
+              "checkedAt": "2026-12-14"
+            },
+            {
+              "url": "https://diachiamthuc.vn/an-toi-binh-thanh/",
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "conflicts": [
+            "Saco Travel ghi 07:30-21:30 với giá khoảng 35.000 VND/đĩa; Traveloka ghi 07:00-22:00 và giá từ 30.000 VND; Địa Chỉ Ẩm Thực ghi 16:00-22:00."
+          ]
+        },
+        {
+          "name": "Phở Nhà (152 Nguyễn Văn Thương)",
+          "address": "152 Nguyễn Văn Thương (Đường D1 cũ), Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null
+          },
+          "openingHours": {
+            "text": "06:00-14:00, 15:00-21:00 (một số nguồn ghi từ 08:00-21:00)",
+            "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+          },
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealBasis": "Suy luận từ khung giờ mở cửa sáng/trưa/tối trên Foody và đặc trưng món phở; chưa có nguồn xác nhận khung phục vụ riêng từng bữa.",
+          "menuItems": [],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+          },
+          "sources": [
+            {
+              "url": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong",
+              "checkedAt": "2026-12-14"
+            },
+            {
+              "url": "https://mytour.vn/vi/blog/bai-viet/top-14-quan-pho-ngon-quan-binh-thanh-tp-hcm.html",
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "conflicts": [
+            "Foody ghi hai khung giờ 06:00-14:00 và 15:00-21:00; Mytour ghi 08:00-21:00; Foody ghi khoảng giá 35.000đ-50.000đ nhưng chưa gắn rõ cho từng món/đơn vị cụ thể."
+          ]
+        },
+        {
+          "name": "Ngoại 6 - Bún Thịt Khìa Nước Dừa (16/42 Nguyễn Văn Thương)",
+          "address": "16/42 Nguyễn Văn Thương, Phường Thạnh Mỹ Tây, TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null
+          },
+          "openingHours": {
+            "text": null,
+            "sourceUrl": null
+          },
+          "mealTypes": [],
+          "mealBasis": "Chưa có nguồn xác nhận giờ mở cửa hoặc khung bữa phục vụ cụ thể.",
+          "menuItems": [
+            {
+              "name": "Bún thịt khìa nước dừa",
+              "price": null,
+              "currency": "VND",
+              "unit": "tô",
+              "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+            }
+          ],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+          },
+          "sources": [
+            {
+              "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "conflicts": []
+        }
+      ],
+      "shortfalls": [
+        "Thiếu tọa độ lat/lng có nguồn xác thực cho cả 3 quán quanh KDL Văn Thánh (chưa kiểm chứng được khoảng cách chim bay chính xác dưới 1,5 km hoặc 3 km từ ghim 10.7976083, 106.7156151).",
+        "Thiếu giờ mở cửa xác thực và giá món chi tiết cho Ngoại 6 - Bún Thịt Khìa Nước Dừa."
+      ]
+    }
+  ],
+  "totalFound": 3,
+  "requestedTotal": 9,
+  "shortfalls": [
+    "Chỉ tìm được 3/9 quán (thuộc nhóm quanh Khu du lịch Văn Thánh), thiếu 3/3 quán quanh địa đạo Bến Dược và thiếu 3/3 quán quanh khu du lịch Vàm Sát do các nguồn tìm kiếm trực tuyến hiện tại không cung cấp đủ địa chỉ chi nhánh cụ thể, tọa độ lat/lng xác thực, giờ mở cửa và món/giá rõ ràng trong bán kính gần.",
+    "Toàn bộ tọa độ lat/lng đều để null vì không có nguồn trả về tọa độ chính xác cho từng quán."
+  ]
+}

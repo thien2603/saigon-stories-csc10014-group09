@@ -1,0 +1,496 @@
+{
+  "datasetVersion": "1.0.0",
+  "datasetType": "fictional-sports-standings",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "tournament": {
+    "id": "T2026-DEMO",
+    "name": "Saigon Community Cup 2026",
+    "format": "single_round_robin",
+    "activeRulesetId": "RULE-3-1-0-V1"
+  },
+  "rankingRules": {
+    "id": "RULE-3-1-0-V1",
+    "version": 1,
+    "effectiveFrom": "2026-11-30T00:00:00+07:00",
+    "points": {
+      "win": 3,
+      "draw": 1,
+      "loss": 0
+    },
+    "resultStatusesIncluded": [
+      "confirmed"
+    ],
+    "tieBreakers": [
+      {
+        "type": "head_to_head_points",
+        "direction": "desc",
+        "applyOnlyWhenAllMutualMatchesConfirmed": true
+      },
+      {
+        "type": "head_to_head_goal_difference",
+        "direction": "desc",
+        "applyOnlyWhenAllMutualMatchesConfirmed": true
+      },
+      {
+        "type": "head_to_head_goals_for",
+        "direction": "desc",
+        "applyOnlyWhenAllMutualMatchesConfirmed": true
+      },
+      {
+        "type": "overall_goal_difference",
+        "direction": "desc"
+      },
+      {
+        "type": "overall_goals_for",
+        "direction": "desc"
+      },
+      {
+        "type": "fair_play_penalty",
+        "direction": "asc"
+      }
+    ],
+    "unresolvedTiePolicy": "mark_ranking_pending_then_display_by_team_code"
+  },
+  "teams": [
+    {
+      "id": "TEAM-FAL",
+      "code": "FAL",
+      "name": "Mekong Falcons",
+      "fairPlayPenalty": 2
+    },
+    {
+      "id": "TEAM-TIG",
+      "code": "TIG",
+      "name": "Ben Thanh Tigers",
+      "fairPlayPenalty": 3
+    },
+    {
+      "id": "TEAM-SHK",
+      "code": "SHK",
+      "name": "Saigon Sharks",
+      "fairPlayPenalty": 1
+    },
+    {
+      "id": "TEAM-DRA",
+      "code": "DRA",
+      "name": "Thu Duc Dragons",
+      "fairPlayPenalty": 4
+    },
+    {
+      "id": "TEAM-PHX",
+      "code": "PHX",
+      "name": "Cho Lon Phoenix",
+      "fairPlayPenalty": 5
+    }
+  ],
+  "matches": [
+    {
+      "id": "M001",
+      "round": 1,
+      "kickoffAt": "2026-11-30T08:00:00+07:00",
+      "homeTeamId": "TEAM-FAL",
+      "awayTeamId": "TEAM-PHX",
+      "state": "completed",
+      "currentResultRevisionId": "RES-M001-R1"
+    },
+    {
+      "id": "M002",
+      "round": 1,
+      "kickoffAt": "2026-11-30T10:00:00+07:00",
+      "homeTeamId": "TEAM-TIG",
+      "awayTeamId": "TEAM-DRA",
+      "state": "completed",
+      "currentResultRevisionId": "RES-M002-R1"
+    },
+    {
+      "id": "M003",
+      "round": 2,
+      "kickoffAt": "2026-12-01T08:00:00+07:00",
+      "homeTeamId": "TEAM-SHK",
+      "awayTeamId": "TEAM-PHX",
+      "state": "completed",
+      "currentResultRevisionId": "RES-M003-R1"
+    },
+    {
+      "id": "M004",
+      "round": 2,
+      "kickoffAt": "2026-12-01T10:00:00+07:00",
+      "homeTeamId": "TEAM-FAL",
+      "awayTeamId": "TEAM-DRA",
+      "state": "corrected",
+      "currentResultRevisionId": "RES-M004-R2"
+    },
+    {
+      "id": "M005",
+      "round": 3,
+      "kickoffAt": "2026-12-02T08:00:00+07:00",
+      "homeTeamId": "TEAM-TIG",
+      "awayTeamId": "TEAM-PHX",
+      "state": "completed",
+      "currentResultRevisionId": "RES-M005-R1"
+    },
+    {
+      "id": "M006",
+      "round": 3,
+      "kickoffAt": "2026-12-02T10:00:00+07:00",
+      "homeTeamId": "TEAM-SHK",
+      "awayTeamId": "TEAM-DRA",
+      "state": "completed",
+      "currentResultRevisionId": "RES-M006-R1"
+    },
+    {
+      "id": "M007",
+      "round": 4,
+      "kickoffAt": "2026-12-03T07:30:00+07:00",
+      "homeTeamId": "TEAM-PHX",
+      "awayTeamId": "TEAM-DRA",
+      "state": "awaiting_confirmation",
+      "currentResultRevisionId": "RES-M007-R1"
+    },
+    {
+      "id": "M008",
+      "round": 5,
+      "kickoffAt": "2026-12-04T08:00:00+07:00",
+      "homeTeamId": "TEAM-FAL",
+      "awayTeamId": "TEAM-TIG",
+      "state": "scheduled",
+      "currentResultRevisionId": null
+    },
+    {
+      "id": "M009",
+      "round": 6,
+      "kickoffAt": "2026-12-05T08:00:00+07:00",
+      "homeTeamId": "TEAM-TIG",
+      "awayTeamId": "TEAM-SHK",
+      "state": "scheduled",
+      "currentResultRevisionId": null
+    },
+    {
+      "id": "M010",
+      "round": 7,
+      "kickoffAt": "2026-12-06T08:00:00+07:00",
+      "homeTeamId": "TEAM-SHK",
+      "awayTeamId": "TEAM-FAL",
+      "state": "scheduled",
+      "currentResultRevisionId": null
+    }
+  ],
+  "resultRevisions": [
+    {
+      "id": "RES-M001-R1",
+      "matchId": "M001",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 2,
+      "awayScore": 0,
+      "validFrom": "2026-11-30T10:15:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-01",
+      "confirmedBy": "referee-01",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M002-R1",
+      "matchId": "M002",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 2,
+      "awayScore": 1,
+      "validFrom": "2026-11-30T12:10:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-01",
+      "confirmedBy": "referee-02",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M003-R1",
+      "matchId": "M003",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 3,
+      "awayScore": 1,
+      "validFrom": "2026-12-01T10:10:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-02",
+      "confirmedBy": "referee-01",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M004-R1",
+      "matchId": "M004",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 1,
+      "awayScore": 0,
+      "validFrom": "2026-12-01T12:20:00+07:00",
+      "validTo": "2026-12-03T10:05:00+07:00",
+      "createdBy": "organiser-02",
+      "confirmedBy": "referee-02",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M004-R2",
+      "matchId": "M004",
+      "revision": 2,
+      "status": "confirmed",
+      "homeScore": 0,
+      "awayScore": 0,
+      "validFrom": "2026-12-03T10:05:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-01",
+      "confirmedBy": "referee-02",
+      "reason": "referee correction: disallowed goal; official score is 0-0",
+      "supersedesRevisionId": "RES-M004-R1"
+    },
+    {
+      "id": "RES-M005-R1",
+      "matchId": "M005",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 1,
+      "awayScore": 0,
+      "validFrom": "2026-12-02T10:05:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-01",
+      "confirmedBy": "referee-01",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M006-R1",
+      "matchId": "M006",
+      "revision": 1,
+      "status": "confirmed",
+      "homeScore": 1,
+      "awayScore": 0,
+      "validFrom": "2026-12-02T12:05:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-02",
+      "confirmedBy": "referee-02",
+      "reason": "initial confirmed result"
+    },
+    {
+      "id": "RES-M007-R1",
+      "matchId": "M007",
+      "revision": 1,
+      "status": "awaiting_confirmation",
+      "homeScore": 2,
+      "awayScore": 2,
+      "validFrom": "2026-12-03T08:50:00+07:00",
+      "validTo": null,
+      "createdBy": "organiser-01",
+      "confirmedBy": null,
+      "reason": "score submitted; referee report not yet confirmed"
+    }
+  ],
+  "publications": [
+    {
+      "id": "PUB-20261203-AM",
+      "publishedAt": "2026-12-03T09:00:00+07:00",
+      "asOf": "2026-12-03T09:00:00+07:00",
+      "rulesetId": "RULE-3-1-0-V1",
+      "publishedBy": "organiser-01",
+      "includedResultRevisionIds": [
+        "RES-M001-R1",
+        "RES-M002-R1",
+        "RES-M003-R1",
+        "RES-M004-R1",
+        "RES-M005-R1",
+        "RES-M006-R1"
+      ],
+      "excludedResults": [
+        {
+          "resultRevisionId": "RES-M007-R1",
+          "reason": "awaiting_confirmation"
+        }
+      ],
+      "tieBreakDecisions": [
+        {
+          "teamIds": [
+            "TEAM-SHK",
+            "TEAM-FAL",
+            "TEAM-TIG"
+          ],
+          "points": 6,
+          "headToHeadApplied": false,
+          "missingMutualMatchIds": [
+            "M008",
+            "M009",
+            "M010"
+          ],
+          "appliedCriteria": [
+            "overall_goal_difference",
+            "overall_goals_for"
+          ]
+        },
+        {
+          "teamIds": [
+            "TEAM-DRA",
+            "TEAM-PHX"
+          ],
+          "points": 0,
+          "headToHeadApplied": false,
+          "missingMutualMatchIds": [
+            "M007"
+          ],
+          "appliedCriteria": [
+            "overall_goal_difference"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "teamId": "TEAM-SHK",
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 4,
+          "goalsAgainst": 1,
+          "goalDifference": 3,
+          "points": 6,
+          "rankingPending": false
+        },
+        {
+          "position": 2,
+          "teamId": "TEAM-FAL",
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "goalDifference": 3,
+          "points": 6,
+          "rankingPending": false
+        },
+        {
+          "position": 3,
+          "teamId": "TEAM-TIG",
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "goalDifference": 2,
+          "points": 6,
+          "rankingPending": false
+        },
+        {
+          "position": 4,
+          "teamId": "TEAM-DRA",
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "goalDifference": -3,
+          "points": 0,
+          "rankingPending": false
+        },
+        {
+          "position": 5,
+          "teamId": "TEAM-PHX",
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 1,
+          "goalsAgainst": 6,
+          "goalDifference": -5,
+          "points": 0,
+          "rankingPending": false
+        }
+      ],
+      "image": {
+        "status": "not_rendered_in_seed",
+        "contentSource": "publication_snapshot_only",
+        "checksumAlgorithm": "sha256"
+      }
+    }
+  ],
+  "expectedCurrentStandings": {
+    "asOf": "2026-12-03T10:05:00+07:00",
+    "includedResultRevisionIds": [
+      "RES-M001-R1",
+      "RES-M002-R1",
+      "RES-M003-R1",
+      "RES-M004-R2",
+      "RES-M005-R1",
+      "RES-M006-R1"
+    ],
+    "excludedResultRevisionIds": [
+      "RES-M007-R1"
+    ],
+    "rows": [
+      {
+        "position": 1,
+        "teamId": "TEAM-SHK",
+        "played": 2,
+        "won": 2,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "goalDifference": 3,
+        "points": 6,
+        "rankingPending": false
+      },
+      {
+        "position": 2,
+        "teamId": "TEAM-TIG",
+        "played": 2,
+        "won": 2,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "goalDifference": 2,
+        "points": 6,
+        "rankingPending": false
+      },
+      {
+        "position": 3,
+        "teamId": "TEAM-FAL",
+        "played": 2,
+        "won": 1,
+        "drawn": 1,
+        "lost": 0,
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "goalDifference": 2,
+        "points": 4,
+        "rankingPending": false
+      },
+      {
+        "position": 4,
+        "teamId": "TEAM-DRA",
+        "played": 3,
+        "won": 0,
+        "drawn": 1,
+        "lost": 2,
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "goalDifference": -2,
+        "points": 1,
+        "rankingPending": false
+      },
+      {
+        "position": 5,
+        "teamId": "TEAM-PHX",
+        "played": 3,
+        "won": 0,
+        "drawn": 0,
+        "lost": 3,
+        "goalsFor": 1,
+        "goalsAgainst": 6,
+        "goalDifference": -5,
+        "points": 0,
+        "rankingPending": false
+      }
+    ]
+  }
+}
+

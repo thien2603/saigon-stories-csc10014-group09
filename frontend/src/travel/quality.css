@@ -1,0 +1,28 @@
+.trip-score,.score-pending{margin:14px 0;border:1px solid #cde4dc;border-radius:14px;background:#f3faf7;color:#225c4c;font-size:12px;overflow-wrap:anywhere}
+.score-pending{padding:10px 14px}
+.trip-score>summary{display:flex;align-items:center;gap:10px;padding:12px 14px;list-style:none;cursor:pointer}
+.trip-score>summary::-webkit-details-marker{display:none}
+.trip-score>summary .icon{width:16px;height:16px}
+.trip-score[open]>summary .icon{transform:rotate(90deg)}
+.score-title{flex:1;min-width:0}
+.score-title strong,.score-title small{display:block}
+.score-title strong{font-size:14px;line-height:1.4}
+.score-title small{font-size:11px;margin-top:3px;color:#446b61}
+.score-open{font-weight:600}
+.score-ring{width:58px;height:58px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(closest-side,white 83%,transparent 85%),conic-gradient(#28795d var(--score),#d6e8e0 0)}
+.score-ring b{font-size:19px;line-height:1.2}
+.score-ring small{font-size:10px}
+.score-breakdown{background:white;border-radius:0 0 14px 14px;padding:14px 16px}
+.score-part{margin:14px 0;color:var(--ink)}
+.score-part>div{display:flex;justify-content:space-between;gap:8px}
+.score-part progress{display:block;width:100%;margin:6px 0;height:6px;accent-color:var(--green);border:0;background:#e7f0ed}
+.score-part progress::-webkit-progress-bar{background:#e7f0ed;border-radius:4px}
+.score-part progress::-webkit-progress-value{background:#387e68;border-radius:4px}
+.score-part p,.score-info p{line-height:1.65;color:#58636d}
+.score-part .score-tip{color:#24634e;font-weight:600;margin-top:3px}
+.score-info{border-top:1px solid var(--line);padding-top:12px}
+.score-info summary{font-weight:600;cursor:pointer}
+.score-info p{margin-top:6px}
+.score-line{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;margin:6px 0;font-size:12px;color:#225c4c}
+.score-line span{background:#edf5f0;border-radius:6px;padding:1px 6px}
+@media(max-width:520px){.score-open{display:none}.trip-score>summary{padding:10px}}

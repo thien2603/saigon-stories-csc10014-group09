@@ -1,0 +1,1725 @@
+{
+  "version": "explore-1.0.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "notice": "Các địa điểm và chương trình bổ sung cho trang Khám phá. Xem giờ, giá và cách đặt tại nguồn.",
+  "places": [
+    {
+      "id": "every-half-tu-xuong",
+      "datasetId": "every-half-tu-xuong",
+      "name": "Every Half Coffee Roasters – Tú Xương",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "6E Tú Xương, phường Xuân Hòa, TP.HCM",
+      "description": "Quán cà phê kiêm xưởng rang, nơi có thể tìm hiểu cách hạt cà phê được rang.",
+      "tags": [
+        "Cà phê đặc sản",
+        "Xưởng rang"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "07:00–21:30 theo danh sách cửa hàng",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.everyhalf.vn/location",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        },
+        {
+          "url": "https://www.everyhalf.vn/roast",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê đặc sản",
+          "Xưởng rang"
+        ],
+        "primaryExperience": "Cà phê đặc sản",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "every-half-ho-con-rua",
+      "datasetId": "every-half-ho-con-rua",
+      "name": "Every Half Coffee Roasters – Hồ Con Rùa",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "10 Công trường Quốc Tế, phường Xuân Hòa, TP.HCM",
+      "description": "Quán cà phê đặc sản cạnh Hồ Con Rùa, thuận tiện dừng chân sau khi đi bộ quanh Công trường Quốc Tế.",
+      "tags": [
+        "Cà phê đặc sản",
+        "Nghỉ chân"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "07:00–21:30 theo danh sách cửa hàng",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.everyhalf.vn/location",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê đặc sản",
+          "Nghỉ chân"
+        ],
+        "primaryExperience": "Cà phê đặc sản",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "sai-gon-oi-nguyen-hue",
+      "datasetId": "sai-gon-oi-nguyen-hue",
+      "name": "Sài Gòn Ơi Café – Nguyễn Huệ",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Ven sông",
+      "address": "Tầng 5, chung cư 42 Nguyễn Huệ, phường Sài Gòn, TP.HCM",
+      "description": "Quán cà phê Việt ở tầng 5 chung cư 42 Nguyễn Huệ, có góc nhìn xuống phố đi bộ.",
+      "tags": [
+        "Cà phê Việt",
+        "Chụp ảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7744,
+      "lng": 106.7038,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Open Travel Guide · tòa nhà 42 Nguyễn Huệ",
+        "url": "https://opentravelguide.com/vietnam/hồ-chí-minh/ho-chi-minh-city/photography/cafe-apartments-42-nguyen-hue/",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://saigonoicafe.com/en/about-us/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê Việt",
+          "Chụp ảnh"
+        ],
+        "primaryExperience": "Cà phê Việt",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "bosgaurus-opera-house",
+      "datasetId": "bosgaurus-opera-house",
+      "name": "Bosgaurus Coffee – The Opera House",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Ven sông",
+      "address": "12 Nguyễn Siêu, phường Sài Gòn, TP.HCM",
+      "description": "Quán cà phê chuyên về cà phê đặc sản, có các lựa chọn pha máy và pha thủ công.",
+      "tags": [
+        "Cà phê đặc sản",
+        "Pha thủ công"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7794815,
+      "lng": 106.7059074,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Bản đồ dẫn từ trang Bosgaurus",
+        "url": "https://bosgauruscoffee.com/blogs/BOS-stores",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://bosgauruscoffee.com/blogs/BOS-stores",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê đặc sản",
+          "Pha thủ công"
+        ],
+        "primaryExperience": "Cà phê đặc sản",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "xliii-coffee-pasteur",
+      "datasetId": "xliii-coffee-pasteur",
+      "name": "XLIII Coffee – Pasteur",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Trung tâm",
+      "address": "178A Pasteur, phường Sài Gòn, TP.HCM",
+      "description": "Quán cà phê đặc sản có không gian trưng bày về nguồn gốc cà phê.",
+      "tags": [
+        "Cà phê đặc sản",
+        "Nghệ thuật"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "06:30–22:30 hằng ngày",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://xliiicoffee.com/location/xliii-coffee-hcmc/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê đặc sản",
+          "Nghệ thuật"
+        ],
+        "primaryExperience": "Cà phê đặc sản",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "okkio-le-loi",
+      "datasetId": "okkio-le-loi",
+      "name": "OKKIO Caffe – Lê Lợi",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Trung tâm",
+      "address": "120–122 Lê Lợi, TP.HCM",
+      "description": "Quán cà phê đặc sản với espresso, cà phê pha chậm và cold brew.",
+      "tags": [
+        "Cà phê đặc sản",
+        "Cold brew"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "07:30–20:00 hằng ngày theo nguồn tham khảo",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.vinaspot.com/en/coffee/okkio-le-loi-d1",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê đặc sản",
+          "Cold brew"
+        ],
+        "primaryExperience": "Cà phê đặc sản",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "lusine-saigon-centre",
+      "datasetId": "lusine-saigon-centre",
+      "name": "L’Usine – Saigon Centre",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Trung tâm",
+      "address": "Tầng 5, Saigon Centre, 65 Lê Lợi, TP.HCM",
+      "description": "Cà phê kết hợp cửa hàng bán lẻ trong Saigon Centre.",
+      "tags": [
+        "Cà phê",
+        "Mua sắm"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7731,
+      "lng": 106.7008,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Vietmap · tòa nhà Saigon Centre",
+        "url": "https://tools.vietmap.vn/live/ban-do-3d/ho-chi-minh/saigon-centre-takashimaya",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "10:00–21:30 hằng ngày, nhận gọi món đến 21:00",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://lusinespace.com/locations/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê",
+          "Mua sắm"
+        ],
+        "primaryExperience": "Cà phê",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "cong-ca-phe-vincom-dong-khoi",
+      "datasetId": "cong-ca-phe-vincom-dong-khoi",
+      "name": "Cộng Cà Phê – Vincom Đồng Khởi",
+      "aliases": [],
+      "category": "Cà phê",
+      "area": "Trung tâm",
+      "address": "Vincom Center Đồng Khởi, phường Sài Gòn, TP.HCM",
+      "description": "Chi nhánh Cộng Cà Phê trong trung tâm thương mại Vincom Đồng Khởi.",
+      "tags": [
+        "Cà phê Việt",
+        "Nghỉ chân"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.77816,
+      "lng": 106.70189,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap · tòa nhà Vincom Đồng Khởi",
+        "url": "https://mapcarta.com/W1217481835",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://congcaphe.com/stores",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ và chi phí tại nguồn địa điểm trước khi thêm vào lịch.",
+      "activity": {
+        "kind": "rest",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Cà phê",
+          "Cà phê Việt",
+          "Nghỉ chân"
+        ],
+        "primaryExperience": "Cà phê Việt",
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "hotel-majestic-saigon",
+      "datasetId": "hotel-majestic-saigon",
+      "name": "Hotel Majestic Saigon",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Ven sông",
+      "address": "1 Đồng Khởi, phường Sài Gòn, TP.HCM",
+      "description": "Khách sạn lịch sử bên sông Sài Gòn, ở góc Đồng Khởi và Tôn Đức Thắng.",
+      "tags": [
+        "Khách sạn lịch sử",
+        "Ven sông"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.77306,
+      "lng": 106.70611,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Wikipedia · Hotel Majestic",
+        "url": "https://en.wikipedia.org/wiki/Hotel_Majestic_(Saigon)",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.majesticsaigon.com/our-hotel/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/khach-san-lich-su-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn lịch sử",
+          "Ven sông"
+        ],
+        "primaryExperience": "Khách sạn lịch sử",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "continental-saigon",
+      "datasetId": "continental-saigon",
+      "name": "Hotel Continental Saigon",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "132–134 Đồng Khởi, phường Sài Gòn, TP.HCM",
+      "description": "Khách sạn lâu đời ở khu vực Công trường Lam Sơn, cạnh Nhà hát Thành phố.",
+      "tags": [
+        "Khách sạn lịch sử",
+        "Trung tâm"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.7769,
+      "lng": 106.7025,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Wikipedia · Hotel Continental Saigon",
+        "url": "https://en.wikipedia.org/wiki/Hotel_Continental_Saigon",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.continentalsaigon.com/discover-hotel",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/khach-san-lich-su-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn lịch sử",
+          "Trung tâm"
+        ],
+        "primaryExperience": "Khách sạn lịch sử",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "rex-hotel-saigon",
+      "datasetId": "rex-hotel-saigon",
+      "name": "Rex Hotel Saigon",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "141 Nguyễn Huệ, phường Sài Gòn, TP.HCM",
+      "description": "Khách sạn lịch sử có lối vào từ phố đi bộ Nguyễn Huệ.",
+      "tags": [
+        "Khách sạn lịch sử",
+        "Phố đi bộ"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.77583,
+      "lng": 106.7015,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Wikipedia · Rex Hotel",
+        "url": "https://en.wikipedia.org/wiki/Rex_Hotel",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.rexhotelsaigon.com/where-are-we/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/khach-san-lich-su-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn lịch sử",
+          "Phố đi bộ"
+        ],
+        "primaryExperience": "Khách sạn lịch sử",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "grand-hotel-saigon",
+      "datasetId": "grand-hotel-saigon",
+      "name": "Hotel Grand Saigon",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Ven sông",
+      "address": "8 Đồng Khởi, phường Sài Gòn, TP.HCM",
+      "description": "Khách sạn lâu đời ở đầu đường Đồng Khởi, gần công viên Bến Bạch Đằng.",
+      "tags": [
+        "Khách sạn lịch sử",
+        "Ven sông"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.77363,
+      "lng": 106.70591,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Mapcarta · Grand Hotel Saigon",
+        "url": "https://mapcarta.com/32118180",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.hotelgrandsaigon.com/contact-us/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/khach-san-lich-su-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn lịch sử",
+          "Ven sông"
+        ],
+        "primaryExperience": "Khách sạn lịch sử",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "ibis-saigon-airport",
+      "datasetId": "ibis-saigon-airport",
+      "name": "ibis Saigon Airport",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Tân Bình – Tân Hòa",
+      "address": "2 Hồng Hà, khu vực Tân Bình, TP.HCM",
+      "description": "Khách sạn gần sân bay Tân Sơn Nhất, có phòng tiêu chuẩn và căn hộ dịch vụ.",
+      "tags": [
+        "Khách sạn sân bay",
+        "Căn hộ dịch vụ"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.813508,
+      "lng": 106.665704,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Accor · tọa độ do khách sạn công bố",
+        "url": "https://all.accor.com/hotel/9468/index.en.shtml",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://all.accor.com/hotel/9468/index.en.shtml",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "tan-binh",
+          "name": "Tân Bình – Tân Hòa"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Khách sạn sân bay",
+          "Căn hộ dịch vụ"
+        ],
+        "primaryExperience": "Khách sạn sân bay",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "hammock-fine-arts",
+      "datasetId": "hammock-fine-arts",
+      "name": "The Hammock Hotel Fine Arts Museum",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "59–61 Nguyễn Thái Bình, phường Bến Thành, TP.HCM",
+      "description": "Khách sạn boutique gần Bảo tàng Mỹ thuật TP.HCM và chợ Bến Thành.",
+      "tags": [
+        "Boutique",
+        "Trung tâm"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://thehammockhotel.com/branch/the-hammock-hotel-fine-arts-museum/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Boutique",
+          "Trung tâm"
+        ],
+        "primaryExperience": "Boutique",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "the-like-hostel",
+      "datasetId": "the-like-hostel",
+      "name": "The Like Hostel & Cafe",
+      "aliases": [],
+      "category": "Lưu trú",
+      "area": "Trung tâm",
+      "address": "150/37 Nguyễn Trãi, khu vực Quận 1 cũ, TP.HCM",
+      "description": "Hostel gần phố Bùi Viện, có không gian chung cho khách lưu trú.",
+      "tags": [
+        "Hostel",
+        "Phòng chung"
+      ],
+      "photoSpot": false,
+      "isStay": true,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/279366/the-like-hostel-and-cafe/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.booking.com/hotel/vn/like-hostel-amp-cafe.html",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "stay",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Lưu trú",
+          "Hostel",
+          "Phòng chung"
+        ],
+        "primaryExperience": "Hostel",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "beryland-binh-tan",
+      "datasetId": "beryland-binh-tan",
+      "name": "Công viên nước Beryland",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Bình Tân",
+      "address": "1758 Tỉnh Lộ 10, phường Bình Tân, TP.HCM",
+      "description": "Công viên nước gia đình có khu hồ, khu chơi cát và khu vui chơi khô.",
+      "tags": [
+        "Công viên nước",
+        "Gia đình"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 180,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "08:00–19:00 theo trang chính, nghỉ thứ Tư",
+      "hoursStatus": "source_reference",
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://bery.vn/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Chưa đặt ghim và chưa bật xếp lịch tự động. Đối chiếu giờ và loại vé tại trang nhà vận hành.",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "binh-tan",
+          "name": "Bình Tân"
+        },
+        "experienceTypes": [
+          "Vui chơi",
+          "Công viên nước",
+          "Gia đình"
+        ],
+        "primaryExperience": "Công viên nước",
+        "duration": {
+          "minMinutes": 90,
+          "suggestedMinutes": 180,
+          "maxMinutes": 360,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "sclimb-song-hanh",
+      "datasetId": "sclimb-song-hanh",
+      "name": "SCLIMB Song Hành",
+      "aliases": [],
+      "category": "Vui chơi",
+      "area": "Phía Đông",
+      "address": "86C Song Hành, khu vực An Phú, TP.HCM",
+      "description": "Phòng leo núi nhân tạo có khu bouldering và leo dây.",
+      "tags": [
+        "Leo núi trong nhà",
+        "Vận động"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": null,
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://sclimb.com.vn/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Xem giờ hoạt động, giá vé và thuê dụng cụ tại trang phòng leo.",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "east",
+          "name": "Phía Đông"
+        },
+        "experienceTypes": [
+          "Vui chơi",
+          "Leo núi trong nhà",
+          "Vận động"
+        ],
+        "primaryExperience": "Leo núi trong nhà",
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 90,
+          "maxMinutes": 150,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "ao-show-saigon",
+      "datasetId": "ao-show-saigon",
+      "name": "À Ố Show – Nhà hát Thành phố",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "7 Công trường Lam Sơn, phường Sài Gòn, TP.HCM",
+      "description": "Buổi diễn kết hợp xiếc, đạo cụ tre và âm nhạc, tổ chức tại Nhà hát Thành phố.",
+      "tags": [
+        "Biểu diễn sân khấu",
+        "Xiếc tre"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.7767437,
+      "lng": 106.7032488,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Nguồn bản đồ Nhà hát Thành phố",
+        "url": "https://www.openstreetmap.org/way/801710792",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "Theo lịch suất diễn của Lune Production",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.luneproduction.com/ao-show",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Biểu diễn sân khấu",
+          "Xiếc tre"
+        ],
+        "primaryExperience": "Biểu diễn sân khấu",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "mua-roi-nuoc-rong-vang",
+      "datasetId": "mua-roi-nuoc-rong-vang",
+      "name": "Múa rối nước Rồng Vàng",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "55B Nguyễn Thị Minh Khai, phường Bến Thành, TP.HCM",
+      "description": "Xem các tích trò dân gian được trình diễn trên mặt nước, có nhạc đệm trực tiếp.",
+      "tags": [
+        "Múa rối nước",
+        "Nghệ thuật dân gian"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Theo suất diễn chiều hoặc tối",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/nha-hat-mua-roi-nuoc-rong-vang",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.goldendragonwaterpuppet.vn/golden-dragon-water-puppet-theater",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Múa rối nước",
+          "Nghệ thuật dân gian"
+        ],
+        "primaryExperience": "Múa rối nước",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "mom-cooking-studio",
+      "datasetId": "mom-cooking-studio",
+      "name": "Lớp nấu món Việt – M.O.M Cooking Studio",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "39A Cô Bắc, khu vực Cầu Ông Lãnh, TP.HCM",
+      "description": "Lớp thực hành chế biến món Việt và thưởng thức các món đã nấu.",
+      "tags": [
+        "Lớp nấu ăn",
+        "Ẩm thực Việt"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Theo buổi đăng ký",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/trai-nghiem-am-thuc-doc-dao",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://hcmc.com/directory/b/m-o-m-cooking-class/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Lớp nấu ăn",
+          "Ẩm thực Việt"
+        ],
+        "primaryExperience": "Lớp nấu ăn",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "lemlab-pottery-workshop",
+      "datasetId": "lemlab-pottery-workshop",
+      "name": "Workshop làm gốm – LemLab",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Phú Nhuận",
+      "address": "83F Trần Kế Xương, phường Cầu Kiệu, TP.HCM",
+      "description": "Thực hành làm gốm hoặc trang trí đồ gốm theo loại buổi do studio tổ chức.",
+      "tags": [
+        "Làm gốm",
+        "Workshop"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Theo lịch buổi workshop",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.discoversaigon.vn/workshop/workshop-trai-nghiem-lam-gom-lemlab",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://lemlabvn.wixsite.com/lemlab/projects-8",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "phu-nhuan",
+          "name": "Phú Nhuận"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Làm gốm",
+          "Workshop"
+        ],
+        "primaryExperience": "Làm gốm",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "every-half-coffee-roasting",
+      "datasetId": "every-half-coffee-roasting",
+      "name": "Tự rang cà phê – Every Half Ngô Văn Năm",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Đa Kao – Tân Định",
+      "address": "19A Ngô Văn Năm, phường Sài Gòn, TP.HCM",
+      "description": "Tìm hiểu hạt cà phê xanh và thử rang cà phê tại cơ sở Ngô Văn Năm.",
+      "tags": [
+        "Rang cà phê",
+        "Thực hành"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Liên hệ cơ sở về suất trải nghiệm",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.everyhalf.vn/roast",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.everyhalf.vn/location",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "address"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "dakao",
+          "name": "Đa Kao – Tân Định"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Rang cà phê",
+          "Thực hành"
+        ],
+        "primaryExperience": "Rang cà phê",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "saigon-princess-dinner-cruise",
+      "datasetId": "saigon-princess-dinner-cruise",
+      "name": "Du thuyền ăn tối Saigon Princess",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Ven sông",
+      "address": "Cảng Sài Gòn, 5 Nguyễn Tất Thành, phường Xóm Chiếu, TP.HCM",
+      "description": "Dùng bữa trên du thuyền và ngắm thành phố từ sông Sài Gòn.",
+      "tags": [
+        "Du thuyền",
+        "Ăn tối"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": 10.7677,
+      "lng": 106.7077,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Olacity · khu vực điểm đón",
+        "url": "https://www.olacity.vn/place/tau-nha-hang-saigon-princess-quan-1-24421",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "Theo lịch khởi hành của du thuyền",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.saigonprincess.com.vn/",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Du thuyền",
+          "Ăn tối"
+        ],
+        "primaryExperience": "Du thuyền",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "vespa-adventures-saigon-after-dark",
+      "datasetId": "vespa-adventures-saigon-after-dark",
+      "name": "Saigon After Dark – Vespa Adventures",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "TP.HCM – điểm đón trong thành phố theo xác nhận đặt tour",
+      "description": "Tour buổi tối có người lái Vespa, kết hợp các điểm dừng ẩm thực và giải trí.",
+      "tags": [
+        "Tour Vespa",
+        "Buổi tối"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Theo giờ đón trên xác nhận đặt tour",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vespaadventures.com/tour/saigon-after-dark",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Tour Vespa",
+          "Buổi tối"
+        ],
+        "primaryExperience": "Tour Vespa",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    },
+    {
+      "id": "street-food-man-walking-tour",
+      "datasetId": "street-food-man-walking-tour",
+      "name": "Tour đi bộ ẩm thực tối – Street Food Man",
+      "aliases": [],
+      "category": "Trải nghiệm",
+      "area": "Trung tâm",
+      "address": "TP.HCM – gặp hướng dẫn viên tại điểm đón đã thỏa thuận",
+      "description": "Đi bộ cùng hướng dẫn viên để thử các món đường phố tại các điểm dừng trong tour.",
+      "tags": [
+        "Đi bộ ẩm thực",
+        "Tour có hướng dẫn"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": null,
+      "durationStatus": null,
+      "lat": null,
+      "lng": null,
+      "locationStatus": "pending",
+      "isSimulatedLocation": false,
+      "coordinateSource": null,
+      "hours": "Theo giờ đón trên xác nhận đặt tour",
+      "hoursStatus": null,
+      "price": null,
+      "cost": null,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://streetfoodman.com/our-tour/private-street-food-evening-walking-tour-in-ho-chi-minh-city",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "color": "#7b9d8a",
+      "planningPending": "Kiểm tra suất, vé và chỗ trống với đơn vị tổ chức trước khi xếp lịch.",
+      "activity": {
+        "kind": "experience",
+        "region": {
+          "id": "central",
+          "name": "Trung tâm"
+        },
+        "experienceTypes": [
+          "Trải nghiệm",
+          "Đi bộ ẩm thực",
+          "Tour có hướng dẫn"
+        ],
+        "primaryExperience": "Đi bộ ẩm thực",
+        "duration": null,
+        "note": "Xem nguồn địa điểm để kiểm tra thông tin trước khi đi."
+      }
+    }
+  ]
+}

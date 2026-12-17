@@ -1,0 +1,354 @@
+{
+  "workshop": {
+    "weekly": {
+      "0": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "1": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "2": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "3": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "4": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "5": [
+        [
+          480,
+          1230
+        ]
+      ],
+      "6": [
+        [
+          480,
+          1230
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "hours": "08:00–20:30 hằng ngày",
+    "hoursStatus": "listing_reference",
+    "hoursSource": "https://www.vinaspot.com/vi/v/workshop/visit"
+  },
+  "cheo-leo": {
+    "weekly": {
+      "0": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "1": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "2": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "3": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "4": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "5": [
+        [
+          360,
+          1080
+        ]
+      ],
+      "6": [
+        [
+          360,
+          1080
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "hours": "06:00–18:00 hằng ngày",
+    "hoursStatus": "listing_reference",
+    "hoursSource": "https://www.vinaspot.com/vi/v/cheo-leo"
+  },
+  "sai-gon-oi-nguyen-hue": {
+    "weekly": {
+      "0": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "1": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "2": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "3": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "4": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "5": [
+        [
+          450,
+          1350
+        ]
+      ],
+      "6": [
+        [
+          450,
+          1350
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "hours": "07:30–22:30 hằng ngày",
+    "hoursStatus": "listing_reference",
+    "hoursSource": "https://saigonoicafe.com/vi/lien-he.html"
+  },
+  "bosgaurus-opera-house": {
+    "weekly": {
+      "0": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "1": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "2": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "3": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "4": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "5": [
+        [
+          420,
+          1260
+        ]
+      ],
+      "6": [
+        [
+          420,
+          1260
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "hours": "07:00–21:00 hằng ngày",
+    "hoursStatus": "listing_reference",
+    "hoursSource": "https://www.vinaspot.com/vi/v/bosgaurus"
+  },
+  "cong-ca-phe-vincom-dong-khoi": {
+    "weekly": {
+      "0": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "1": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "2": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "3": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "4": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "5": [
+        [
+          600,
+          1320
+        ]
+      ],
+      "6": [
+        [
+          600,
+          1320
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "hours": "10:00–22:00 hằng ngày (theo giờ trung tâm thương mại)",
+    "hoursStatus": "listing_reference",
+    "hoursSource": "https://vincom.com.vn/vincom-center-dong-khoi/gioi-thieu"
+  },
+  "lusine-saigon-centre": {
+    "weekly": {
+      "0": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "1": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "2": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "3": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "4": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "5": [
+        [
+          600,
+          1260
+        ]
+      ],
+      "6": [
+        [
+          600,
+          1260
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true
+  },
+  "double-decker-bus": {
+    "weekly": {
+      "0": [
+        [
+          480,
+          930
+        ]
+      ],
+      "1": [
+        [
+          480,
+          930
+        ]
+      ],
+      "2": [
+        [
+          480,
+          930
+        ]
+      ],
+      "3": [
+        [
+          480,
+          930
+        ]
+      ],
+      "4": [
+        [
+          480,
+          930
+        ]
+      ],
+      "5": [
+        [
+          480,
+          930
+        ]
+      ],
+      "6": [
+        [
+          480,
+          930
+        ]
+      ]
+    },
+    "planningPending": null,
+    "scheduleProfile": true,
+    "minutes": 75
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-14",
+  "places": [
+    {
+      "id": "trung-tam-trien-lam-quy-hoach-tphcm",
+      "name": "Trung tâm Triển lãm Quy hoạch Thành phố Hồ Chí Minh",
+      "address": "Lô đất 1-19, Khu chức năng số 1, Khu đô thị mới Thủ Thiêm, Phường An Khánh, TP.HCM",
+      "officialUrl": "https://qhkt.hochiminhcity.gov.vn/",
+      "description": "Công trình triển lãm quy hoạch và không gian trưng bày đô thị tại khu đô thị mới Thủ Thiêm.",
+      "experienceTypes": [
+        "văn hóa",
+        "triển lãm",
+        "quy hoạch đô thị"
+      ],
+      "location": {
+        "lat": null,
+        "lng": null,
+        "sourceUrl": null,
+        "entranceVerified": false
+      },
+      "openingHours": {
+        "text": "08:00-12:00, 15:00-20:00 (Thứ Hai - Thứ Bảy); 08:00-12:00 (Chủ Nhật) theo thông báo triển lãm từ 23/11/2026 đến 22/12/2026",
+        "weekly": {
+          "mon": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "tue": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "wed": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "thu": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "fri": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "sat": [
+            "08:00-12:00",
+            "15:00-20:00"
+          ],
+          "sun": [
+            "08:00-12:00"
+          ]
+        },
+        "lastAdmission": null,
+        "sourceUrl": "https://qhkt.hochiminhcity.gov.vn/thong-cao-bao-chi/thong-bao-ve-thoi-gian-tham-quan-trien-lam-quy-hoach-tong-the-thanh-pho-ho-chi-minh-thoi-ky-2025-2050-tam-nhin-100-nam-3785.html"
+      },
+      "admission": {
+        "adultPriceMin": 0,
+        "adultPriceMax": 0,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [
+          "Tham quan khu triển lãm quy hoạch"
+        ],
+        "excludes": [],
+        "validFrom": "2026-11-23",
+        "sourceUrl": "https://qhkt.hochiminhcity.gov.vn/thong-cao-bao-chi/thong-bao-ve-thoi-gian-tham-quan-trien-lam-quy-hoach-tong-the-thanh-pho-ho-chi-minh-thoi-ky-2025-2050-tam-nhin-100-nam-3785.html"
+      },
+      "duration": {
+        "minMinutes": 120,
+        "suggestedMinutes": 180,
+        "maxMinutes": 240,
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": null,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null
+      },
+      "sources": [
+        {
+          "url": "https://qhkt.hochiminhcity.gov.vn/thong-cao-bao-chi/thong-bao-ve-thoi-gian-tham-quan-trien-lam-quy-hoach-tong-the-thanh-pho-ho-chi-minh-thoi-ky-2025-2050-tam-nhin-100-nam-3785.html",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "admission"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "missingFields": [
+        "location.lat",
+        "location.lng",
+        "location.sourceUrl",
+        "openingHours.lastAdmission",
+        "dining.onsiteAvailable",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "cong-vien-sang-tao-creative-park",
+      "name": "Công viên Sáng tạo (Creative Park)",
+      "address": "Đường Nguyễn Thiện Thành, Khu đô thị mới Thủ Thiêm, Phường An Khánh, TP.HCM",
+      "officialUrl": "https://creativepark.vn/",
+      "description": "Không gian công viên và trải nghiệm sáng tạo ngoài trời dọc khu vực Thủ Thiêm gần sông Sài Gòn.",
+      "experienceTypes": [
+        "công viên",
+        "ngoài trời",
+        "vui chơi"
+      ],
+      "location": {
+        "lat": null,
+        "lng": null,
+        "sourceUrl": null,
+        "entranceVerified": false
+      },
+      "openingHours": {
+        "text": null,
+        "weekly": null,
+        "lastAdmission": null,
+        "sourceUrl": null
+      },
+      "admission": {
+        "adultPriceMin": null,
+        "adultPriceMax": null,
+        "currency": "VND",
+        "unit": "person",
+        "includes": [],
+        "excludes": [],
+        "validFrom": null,
+        "sourceUrl": null
+      },
+      "duration": {
+        "minMinutes": 120,
+        "suggestedMinutes": 180,
+        "maxMinutes": 240,
+        "basis": "editorial_suggestion"
+      },
+      "dining": {
+        "onsiteAvailable": null,
+        "outsideFoodAllowed": null,
+        "reentryAllowed": null
+      },
+      "sources": [
+        {
+          "url": "https://creativepark.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "missingFields": [
+        "location.lat",
+        "location.lng",
+        "location.sourceUrl",
+        "openingHours.text",
+        "openingHours.weekly",
+        "openingHours.lastAdmission",
+        "admission.adultPriceMin",
+        "admission.adultPriceMax",
+        "admission.validFrom",
+        "dining.onsiteAvailable",
+        "dining.outsideFoodAllowed",
+        "dining.reentryAllowed"
+      ],
+      "conflicts": [
+        "Một số bài viết bên thứ ba ghi miễn phí vé vào từ 11/01/2025, nhưng chưa có xác nhận trực tiếp từ website chính thức trong kết quả tra cứu này."
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+      "restaurants": [
+        {
+          "id": "nha-hang-ben-duoc-dia-dao-cu-chi",
+          "name": "Nhà hàng Bến Dược",
+          "address": "Khu Di tích Lịch sử Địa đạo Củ Chi, Xã Phú Mỹ Hưng, Huyện Củ Chi, TP.HCM",
+          "officialUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch"
+          ],
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "sourceUrl": null
+          },
+          "mealService": null,
+          "menuItems": [
+            {
+              "name": "Canh chua lá giang",
+              "price": null,
+              "currency": "VND",
+              "unit": "phần",
+              "sourceUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": null,
+            "requiresAdmission": null,
+            "reentryAllowed": null,
+            "sourceUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html"
+          },
+          "sources": [
+            {
+              "url": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html",
+              "supports": [
+                "identity",
+                "officialUrl",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "missingFields": [
+            "address",
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.text",
+            "openingHours.weekly",
+            "menuItems[0].price",
+            "priceRangePerPerson",
+            "access.insideAttraction",
+            "access.requiresAdmission",
+            "access.reentryAllowed"
+          ],
+          "conflicts": []
+        }
+      ]
+    },
+    {
+      "anchor": "Khu du lịch sinh thái Vàm Sát, Cần Giờ (10.489441, 106.7958226)",
+      "restaurants": [
+        {
+          "id": "nha-hang-vam-sat-ecopark",
+          "name": "Nhà hàng Vàm Sát Ecopark",
+          "address": "Tiểu khu 15A, Xã Lý Nhơn, Huyện Cần Giờ, TP.HCM",
+          "officialUrl": "https://vamsat.vn/category/dac-san/",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch"
+          ],
+          "openingHours": {
+            "text": "07:30-17:00 (ghi nhận Thứ Hai trên trang đặc sản)",
+            "weekly": null,
+            "sourceUrl": "https://vamsat.vn/category/dac-san/"
+          },
+          "mealService": null,
+          "menuItems": [
+            {
+              "name": "Nia hải sản tự nhiên",
+              "price": null,
+              "currency": "VND",
+              "unit": "nia",
+              "sourceUrl": "https://vamsat.vn/category/dac-san/"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": true,
+            "requiresAdmission": null,
+            "reentryAllowed": null,
+            "sourceUrl": "https://vamsat.vn/category/dac-san/"
+          },
+          "sources": [
+            {
+              "url": "https://vamsat.vn/category/dac-san/",
+              "supports": [
+                "identity",
+                "officialUrl",
+                "openingHours",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.weekly",
+            "menuItems[0].price",
+            "priceRangePerPerson",
+            "access.requiresAdmission",
+            "access.reentryAllowed"
+          ],
+          "conflicts": []
+        }
+      ]
+    },
+    {
+      "anchor": "Khu du lịch Văn Thánh (10.7976083, 106.7156151)",
+      "restaurants": [
+        {
+          "id": "he-thong-nha-hang-kdl-van-thanh",
+          "name": "Hệ thống nhà hàng KDL Văn Thánh",
+          "address": "48/10 Điện Biên Phủ, Phường Thạnh Mỹ Tây, TP.HCM",
+          "officialUrl": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch",
+            "dinner"
+          ],
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "sourceUrl": null
+          },
+          "mealService": null,
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": true,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/"
+          },
+          "sources": [
+            {
+              "url": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+              "supports": [
+                "identity",
+                "address",
+                "officialUrl"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.text",
+            "openingHours.weekly",
+            "menuItems",
+            "priceRangePerPerson",
+            "access.reentryAllowed"
+          ],
+          "conflicts": []
+        }
+      ]
+    }
+  ],
+  "shortfalls": [
+    "Phần B chỉ tìm được 1 hồ sơ quán/nhà hàng đáng tin cậy cho mỗi cụm (tổng 3/12 quán yêu cầu), thiếu 3 quán ở cụm Địa đạo Bến Dược, thiếu 3 quán ở cụm Vàm Sát và thiếu 3 quán ở cụm Văn Thánh có đủ thông tin xác minh được từ kết quả tìm kiếm hiện tại.",
+    "Chưa đủ số lượng lựa chọn ăn sáng, ăn trưa và ăn tối (mỗi cụm tối thiểu 2 lựa chọn/bữa) do thiếu nguồn công bố giờ phục vụ từng bữa, menu có giá và đơn vị rõ ràng trong bán kính 1,5–3 km quanh từng ghim.",
+    "Tọa độ lat/lng riêng cho các địa điểm và quán ăn chưa xuất hiện kèm URL nguồn xác thực trong kết quả tra cứu nên để null, do đó khoảng cách đường chim bay (great_circle) chưa thể tính toán."
+  ]
+}

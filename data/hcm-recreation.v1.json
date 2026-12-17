@@ -1,0 +1,726 @@
+{
+  "version": "recreation-1.0.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "notice": "Các hồ sơ vui chơi và đi dạo bổ sung có nguồn giờ, giá và vị trí tại trang chi tiết.",
+  "places": [
+    {
+      "id": "jump-arena-him-lam",
+      "datasetId": "jump-arena-him-lam",
+      "name": "Jump Arena Him Lam",
+      "aliases": [
+        "Jump Arena Quận 7",
+        "Bạt nhún Him Lam"
+      ],
+      "category": "Vui chơi",
+      "area": "Phía Nam",
+      "address": "Khuôn viên Vietopia, 02–04 Đường số 9, khu đô thị Him Lam, phường Tân Hưng, TP.HCM",
+      "description": "Khu vận động trong nhà với bạt nhún và trò chơi thể chất, phù hợp cho nhóm bạn hoặc gia đình.",
+      "tags": [
+        "Bạt nhún",
+        "Vận động",
+        "Trong nhà"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 90,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7422,
+      "lng": 106.6946909,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap · khuôn viên Vietopia",
+        "url": "https://www.openstreetmap.org/way/1155266139",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "09:00–19:00 từ thứ Hai đến thứ Sáu, 09:00–21:00 cuối tuần",
+      "hoursStatus": "source_reference",
+      "weekly": {
+        "0": [
+          [
+            540,
+            1140
+          ]
+        ],
+        "1": [
+          [
+            540,
+            1140
+          ]
+        ],
+        "2": [
+          [
+            540,
+            1140
+          ]
+        ],
+        "3": [
+          [
+            540,
+            1140
+          ]
+        ],
+        "4": [
+          [
+            540,
+            1140
+          ]
+        ],
+        "5": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            540,
+            1260
+          ]
+        ]
+      },
+      "price": 210000,
+      "cost": {
+        "min": 170000,
+        "max": 210000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé chơi tham khảo theo ngày, có thể phát sinh tiền vớ chống trượt",
+        "status": "source_reference",
+        "sourceUrl": "https://jumparena.vn/blogs/news/jump-arena-sai-gon"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://jumparena.vn/blogs/news/jump-arena-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "price",
+            "description"
+          ]
+        },
+        {
+          "url": "https://jumparena.vn/pages/all-center",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address"
+          ]
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1155266139",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Ghim là khuôn viên Vietopia, nơi chi nhánh hoạt động. Cuối tuần và ngày lễ áp dụng vé 120 phút theo bảng tham khảo.",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "south",
+          "name": "Phía Nam"
+        },
+        "primaryExperience": "Vận động trong nhà",
+        "experienceTypes": [
+          "Vui chơi",
+          "Bạt nhún",
+          "Vận động",
+          "Trong nhà"
+        ],
+        "duration": {
+          "minMinutes": 60,
+          "suggestedMinutes": 90,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Thời lượng là gợi ý để xếp lịch. Giờ và chi phí dựa trên nguồn tham khảo tại từng điểm."
+      }
+    },
+    {
+      "id": "vincom-ice-rink-landmark-81",
+      "datasetId": "vincom-ice-rink-landmark-81",
+      "name": "Vincom Ice Rink Landmark 81",
+      "aliases": [
+        "Sân trượt băng Landmark 81",
+        "Ice Rink Landmark 81"
+      ],
+      "category": "Vui chơi",
+      "area": "Bình Thạnh",
+      "address": "Tầng B1, Vincom Center Landmark 81, 772 Điện Biên Phủ, phường Thạnh Mỹ Tây, TP.HCM",
+      "description": "Sân trượt băng trong nhà tại tầng B1, có dịch vụ cho thuê giày trượt và dụng cụ hỗ trợ người mới.",
+      "tags": [
+        "Trượt băng",
+        "Trong nhà",
+        "Gia đình"
+      ],
+      "photoSpot": false,
+      "isStay": false,
+      "minutes": 75,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.795,
+      "lng": 106.7219,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Wikipedia · tòa nhà Landmark 81",
+        "url": "https://en.wikipedia.org/wiki/Landmark_81",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "10:00–22:00 hằng ngày (tham khảo)",
+      "hoursStatus": "source_reference",
+      "weekly": {
+        "0": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "1": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "2": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "3": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "4": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "5": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "6": [
+          [
+            600,
+            1320
+          ]
+        ]
+      },
+      "price": 250000,
+      "cost": {
+        "min": 195000,
+        "max": 250000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Vé tham khảo cho khách từ 140 cm, chưa gồm thuê giày hoặc phụ kiện",
+        "status": "source_reference",
+        "sourceUrl": "https://kiddogovn.com/vi/activity/vincom-ice-rink-landmark-81"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description"
+          ]
+        },
+        {
+          "url": "https://kiddogovn.com/vi/activity/vincom-ice-rink-landmark-81",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "openingHours",
+            "price"
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Landmark_81",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Ghim ở tòa nhà Landmark 81. Giá vé thay đổi theo ngày và chiều cao người chơi.",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "primaryExperience": "Trượt băng",
+        "experienceTypes": [
+          "Vui chơi",
+          "Trượt băng",
+          "Trong nhà",
+          "Gia đình"
+        ],
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 75,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Thời lượng là gợi ý để xếp lịch. Giờ và chi phí dựa trên nguồn tham khảo tại từng điểm."
+      }
+    },
+    {
+      "id": "cau-anh-sao",
+      "datasetId": "cau-anh-sao",
+      "name": "Cầu Ánh Sao – Hồ Bán Nguyệt",
+      "aliases": [
+        "Cầu Ánh Sao",
+        "Hồ Bán Nguyệt",
+        "Starlight Bridge"
+      ],
+      "category": "Ngoài trời",
+      "area": "Phía Nam",
+      "address": "Hồ Bán Nguyệt, đường Tôn Dật Tiên, phường Tân Mỹ, TP.HCM",
+      "description": "Cầu đi bộ nối hai bờ kênh trong khu Phú Mỹ Hưng, thích hợp ngắm cảnh và chụp ảnh, nhất là lúc thành phố lên đèn.",
+      "tags": [
+        "Chụp ảnh",
+        "Đi bộ",
+        "Ngắm cảnh"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 45,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7247,
+      "lng": 106.7185,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Kho dữ liệu Văn hóa số Quốc gia",
+        "url": "https://dt.gov.vn/data/cau-anh-sao",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "Không gian công cộng mở cả ngày",
+      "hoursStatus": "source_reference",
+      "weekly": {
+        "0": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "1": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "2": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "3": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "4": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "5": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "6": [
+          [
+            0,
+            1440
+          ]
+        ]
+      },
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Miễn phí tham quan",
+        "status": "source_reference",
+        "sourceUrl": "https://hello.hochiminhcity.gov.vn/vi/discover/cau-anh-sao"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/cau-anh-sao",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "address",
+            "description",
+            "openingHours",
+            "price"
+          ]
+        },
+        {
+          "url": "https://dt.gov.vn/data/cau-anh-sao",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "coordinates"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Lịch bật đèn và phun nước có thể thay đổi. Thời lượng tính cho dạo bộ khu vực cầu và hồ.",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "south",
+          "name": "Phía Nam"
+        },
+        "primaryExperience": "Ngắm cảnh ven hồ",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Chụp ảnh",
+          "Đi bộ",
+          "Ngắm cảnh"
+        ],
+        "duration": {
+          "minMinutes": 20,
+          "suggestedMinutes": 45,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Thời lượng là gợi ý để xếp lịch. Giờ và chi phí dựa trên nguồn tham khảo tại từng điểm."
+      }
+    },
+    {
+      "id": "ho-con-rua",
+      "datasetId": "ho-con-rua",
+      "name": "Hồ Con Rùa",
+      "aliases": [
+        "Công trường Quốc tế",
+        "Turtle Lake"
+      ],
+      "category": "Ngoài trời",
+      "area": "Pasteur – Võ Văn Tần",
+      "address": "Công trường Quốc tế, giao Võ Văn Tần – Phạm Ngọc Thạch – Trần Cao Vân, phường Xuân Hòa, TP.HCM",
+      "description": "Điểm dừng chụp ảnh quanh hồ và quảng trường trung tâm, có hàng ăn vặt lân cận.",
+      "tags": [
+        "Chụp ảnh",
+        "Kiến trúc đô thị",
+        "Ăn vặt"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 30,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.78259,
+      "lng": 106.69589,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/1770193841",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "Không gian công cộng mở cả ngày (tham khảo)",
+      "hoursStatus": "source_reference",
+      "weekly": {
+        "0": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "1": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "2": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "3": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "4": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "5": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "6": [
+          [
+            0,
+            1440
+          ]
+        ]
+      },
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Miễn phí tham quan",
+        "status": "source_reference",
+        "sourceUrl": "https://www.nomadotravel.app/vi/attractions/turtle-lake-roundabout"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://hello.hochiminhcity.gov.vn/vi/discover/am-thuc-duong-pho-sai-gon",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.nomadotravel.app/vi/attractions/turtle-lake-roundabout",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "address",
+            "openingHours",
+            "price"
+          ]
+        },
+        {
+          "url": "https://mapcarta.com/vi/N1770193841",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Chi phí ăn vặt hoặc gửi xe tính riêng. Ghim chỉ vị trí hồ.",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "west-central",
+          "name": "Pasteur – Võ Văn Tần"
+        },
+        "primaryExperience": "Quảng trường và kiến trúc đô thị",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Chụp ảnh",
+          "Kiến trúc đô thị",
+          "Ăn vặt"
+        ],
+        "duration": {
+          "minMinutes": 15,
+          "suggestedMinutes": 30,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Thời lượng là gợi ý để xếp lịch. Giờ và chi phí dựa trên nguồn tham khảo tại từng điểm."
+      }
+    },
+    {
+      "id": "vinhomes-central-park",
+      "datasetId": "vinhomes-central-park",
+      "name": "Công viên Vinhomes Central Park",
+      "aliases": [
+        "Công viên Landmark 81",
+        "Công viên Vinhomes Tân Cảng"
+      ],
+      "category": "Ngoài trời",
+      "area": "Bình Thạnh",
+      "address": "Khu đô thị Vinhomes Central Park, phường Thạnh Mỹ Tây, TP.HCM",
+      "description": "Công viên ven sông Sài Gòn có đường dạo, thảm cỏ và các điểm ngắm cảnh quanh hồ và cầu.",
+      "tags": [
+        "Cây xanh",
+        "Chụp ảnh",
+        "Ven sông"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 55,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.79349,
+      "lng": 106.72423,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/504571792",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "05:00–21:30 theo thông tin Vinhomes",
+      "hoursStatus": "source_reference",
+      "weekly": {
+        "0": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "1": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "2": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "3": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "4": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "5": [
+          [
+            300,
+            1290
+          ]
+        ],
+        "6": [
+          [
+            300,
+            1290
+          ]
+        ]
+      },
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "label": "Miễn phí vào công viên",
+        "status": "source_reference",
+        "sourceUrl": "https://market.vinhomes.vn/blog/cong-vien-vinhomes-central-park"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://market.vinhomes.vn/blog/cong-vien-vinhomes-central-park",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "identity",
+            "description",
+            "openingHours",
+            "price"
+          ]
+        },
+        {
+          "url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "address"
+          ]
+        },
+        {
+          "url": "https://mapcarta.com/W504571792",
+          "accessedAt": "2026-12-14",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Ban quản lý có thể giới hạn khách ngoài khi đông. Tọa độ là vị trí công viên, chưa xác minh cổng vào.",
+      "color": "#7b9d8a",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "primaryExperience": "Công viên ven sông",
+        "experienceTypes": [
+          "Ngoài trời",
+          "Cây xanh",
+          "Chụp ảnh",
+          "Ven sông"
+        ],
+        "duration": {
+          "minMinutes": 25,
+          "suggestedMinutes": 55,
+          "maxMinutes": 120,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "note": "Thời lượng là gợi ý để xếp lịch. Giờ và chi phí dựa trên nguồn tham khảo tại từng điểm."
+      }
+    }
+  ]
+}

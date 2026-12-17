@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "catalogVersion": "1.1.0",
+  "normalizedAt": "2026-11-29",
+  "sourceSnapshotAt": "2026-11-18",
+  "notice": "Chuẩn hóa từ giờ đã ghi trong dataset, không phải xác minh mới tại cơ sở. Lịch tuần chưa bao gồm ngoại lệ lễ/Tết. Tọa độ chưa xác minh cổng vào; thời lượng là gợi ý biên tập.",
+  "places": [
+    {"id":"independence","daily":[[420,1080]]},
+    {"id":"war-remnants","daily":[[450,1050]],"lastEntry":1020},
+    {"id":"fine-arts","daily":[[480,1020]]},
+    {"id":"city-museum","daily":[[480,1020]]},
+    {"id":"tao-dan","daily":[[420,1320]]},
+    {"id":"saigon-skydeck","daily":[[570,1290]]},
+    {"id":"saigon-zoo","daily":[[420,1110]],"lastEntry":1050},
+    {"id":"suoi-tien","daily":[[480,1020]]},
+    {"id":"dam-sen-water","weekly":{"0":[[540,1080]],"1":[],"2":[[540,1080]],"3":[[540,1080]],"4":[[540,1080]],"5":[[510,1080]],"6":[[510,1080]]},"lastEntry":990},
+    {"id":"dam-sen-cultural","weekly":{"0":[[450,1080]],"1":[[450,1080]],"2":[[450,1080]],"3":[[450,1080]],"4":[[450,1200]],"5":[[450,1200]],"6":[[450,1200]]}},
+    {"id":"history-museum","weekly":{"0":[],"1":[[480,690],[780,1020]],"2":[[480,690],[780,1020]],"3":[[480,690],[780,1020]],"4":[[480,690],[780,1020]],"5":[[480,690],[780,1020]],"6":[[480,690],[780,1020]]}},
+    {"id":"ao-dai-museum","daily":[[510,1050]]},
+    {"id":"jade-emperor","daily":[[420,1050]]},
+    {"id":"banh-xeo-46a","daily":[[600,830],[960,1250]]},
+    {"id":"oc-dao","daily":[[660,1335]]},
+    {"id":"bun-thit-nuong-hoang-van","daily":[[420,1230]]},
+    {"id":"nguyen-hue","pending":"Không có khung giờ có thể kiểm tra tự động; cần xác minh lịch sự kiện."},
+    {"id":"post-office","pending":"Dataset chưa có giờ mở cửa."},
+    {"id":"book-street","pending":"Dataset chưa có giờ mở cửa."},
+    {"id":"ben-thanh","pending":"Chưa có giờ chung đủ chính xác cho hoạt động tham quan."}
+  ]
+}

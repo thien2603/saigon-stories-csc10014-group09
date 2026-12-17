@@ -1,0 +1,567 @@
+{
+  "original": {
+    "km": 2.0769,
+    "cost": 500000.0,
+    "stops": 2,
+    "areas": [
+      "Trung tâm"
+    ],
+    "days": [
+      [
+        [
+          "double-decker-bus",
+          "08:38",
+          null
+        ],
+        [
+          "sai-gon-oi-nguyen-hue",
+          "10:05",
+          null
+        ]
+      ]
+    ]
+  },
+  "499999": [
+    "Tổng chi phí đã tính vượt ngân sách."
+  ],
+  "500000": {
+    "km": 2.0769,
+    "cost": 500000.0,
+    "stops": 2,
+    "areas": [
+      "Trung tâm"
+    ],
+    "days": [
+      [
+        [
+          "double-decker-bus",
+          "08:38",
+          null
+        ],
+        [
+          "sai-gon-oi-nguyen-hue",
+          "10:05",
+          null
+        ]
+      ]
+    ]
+  },
+  "delay1": {
+    "km": 2.0769,
+    "cost": 500000.0,
+    "stops": 2,
+    "areas": [
+      "Trung tâm"
+    ],
+    "days": [
+      [
+        [
+          "double-decker-bus",
+          "08:39",
+          null
+        ],
+        [
+          "sai-gon-oi-nguyen-hue",
+          "10:06",
+          null
+        ]
+      ]
+    ]
+  },
+  "delay30": {
+    "km": 2.0769,
+    "cost": 500000.0,
+    "stops": 2,
+    "areas": [
+      "Trung tâm"
+    ],
+    "days": [
+      [
+        [
+          "double-decker-bus",
+          "09:08",
+          null
+        ],
+        [
+          "sai-gon-oi-nguyen-hue",
+          "10:35",
+          null
+        ]
+      ]
+    ]
+  },
+  "delay361": 422,
+  "compare2": {
+    "Cân bằng": {
+      "km": 5.8638,
+      "cost": 120000.0,
+      "stops": 4,
+      "areas": [
+        "Trung tâm",
+        "Ven sông"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ]
+      ]
+    },
+    "Tiết kiệm": {
+      "km": 4.592,
+      "cost": 0.0,
+      "stops": 4,
+      "areas": [
+        "Ven sông",
+        "Trung tâm"
+      ],
+      "days": [
+        [
+          [
+            "city-theatre",
+            "08:36",
+            null
+          ],
+          [
+            "nguyen-hue",
+            "09:12",
+            null
+          ]
+        ],
+        [
+          [
+            "ho-con-rua",
+            "08:46",
+            null
+          ],
+          [
+            "ben-thanh",
+            "09:23",
+            null
+          ]
+        ]
+      ]
+    },
+    "Nhiều trải nghiệm": {
+      "km": 6.3345,
+      "cost": 120000.0,
+      "stops": 4,
+      "areas": [
+        "Trung tâm",
+        "Đa Kao – Tân Định"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "jade-emperor",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "10:15",
+            null
+          ]
+        ]
+      ]
+    }
+  },
+  "oneNight": {
+    "km": 5.8638,
+    "cost": 350000.0,
+    "stops": 4,
+    "areas": [
+      "Trung tâm",
+      "Ven sông"
+    ],
+    "days": [
+      [
+        [
+          "city-museum",
+          "08:35",
+          null
+        ],
+        [
+          "ben-thanh",
+          "10:12",
+          null
+        ]
+      ],
+      [
+        [
+          "trung-tam-trien-lam-quy-hoach-tphcm",
+          "09:00",
+          null
+        ],
+        [
+          "city-theatre",
+          "12:23",
+          null
+        ]
+      ]
+    ]
+  },
+  "compare3": {
+    "Cân bằng": {
+      "km": 10.2937,
+      "cost": 120000.0,
+      "stops": 6,
+      "areas": [
+        "Trung tâm",
+        "Pasteur – Võ Văn Tần",
+        "Ven sông"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "tan-dinh",
+            "08:37",
+            null
+          ],
+          [
+            "ho-con-rua",
+            "09:22",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ]
+      ]
+    },
+    "Tiết kiệm": {
+      "km": 10.6263,
+      "cost": 0.0,
+      "stops": 6,
+      "areas": [
+        "Trung tâm",
+        "Pasteur – Võ Văn Tần",
+        "Ven sông"
+      ],
+      "days": [
+        [
+          [
+            "ben-thanh",
+            "08:36",
+            null
+          ],
+          [
+            "nguyen-hue",
+            "09:42",
+            null
+          ]
+        ],
+        [
+          [
+            "tan-dinh",
+            "08:37",
+            null
+          ],
+          [
+            "ho-con-rua",
+            "09:22",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ]
+      ]
+    },
+    "Nhiều trải nghiệm": {
+      "km": 10.7675,
+      "cost": 120000.0,
+      "stops": 6,
+      "areas": [
+        "Trung tâm",
+        "Ven sông",
+        "Đa Kao – Tân Định"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ],
+        [
+          [
+            "jade-emperor",
+            "09:00",
+            null
+          ],
+          [
+            "ho-con-rua",
+            "10:04",
+            null
+          ]
+        ]
+      ]
+    }
+  },
+  "compare4": {
+    "Cân bằng": {
+      "km": 18.5293,
+      "cost": 1520000.0,
+      "stops": 8,
+      "areas": [
+        "Trung tâm",
+        "Pasteur – Võ Văn Tần",
+        "Ven sông",
+        "Bình Thạnh"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "tan-dinh",
+            "08:37",
+            null
+          ],
+          [
+            "ho-con-rua",
+            "09:22",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ],
+        [
+          [
+            "landmark-skyview",
+            "09:30",
+            null
+          ],
+          [
+            "vincom-ice-rink-landmark-81",
+            "11:00",
+            null
+          ]
+        ]
+      ]
+    },
+    "Tiết kiệm": {
+      "km": 19.653,
+      "cost": 80000.0,
+      "stops": 8,
+      "areas": [
+        "Trung tâm",
+        "Pasteur – Võ Văn Tần",
+        "Ven sông",
+        "Bình Thạnh"
+      ],
+      "days": [
+        [
+          [
+            "ben-thanh",
+            "08:36",
+            null
+          ],
+          [
+            "nguyen-hue",
+            "09:42",
+            null
+          ]
+        ],
+        [
+          [
+            "ho-con-rua",
+            "08:46",
+            null
+          ],
+          [
+            "war-remnants",
+            "09:21",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ],
+        [
+          [
+            "jade-emperor",
+            "09:00",
+            null
+          ],
+          [
+            "vinhomes-central-park",
+            "09:56",
+            null
+          ]
+        ]
+      ]
+    },
+    "Nhiều trải nghiệm": {
+      "km": 19.0031,
+      "cost": 1520000.0,
+      "stops": 8,
+      "areas": [
+        "Trung tâm",
+        "Ven sông",
+        "Đa Kao – Tân Định",
+        "Bình Thạnh"
+      ],
+      "days": [
+        [
+          [
+            "city-museum",
+            "08:35",
+            null
+          ],
+          [
+            "ben-thanh",
+            "10:12",
+            null
+          ]
+        ],
+        [
+          [
+            "trung-tam-trien-lam-quy-hoach-tphcm",
+            "09:00",
+            null
+          ],
+          [
+            "city-theatre",
+            "12:23",
+            null
+          ]
+        ],
+        [
+          [
+            "jade-emperor",
+            "09:00",
+            null
+          ],
+          [
+            "ho-con-rua",
+            "10:04",
+            null
+          ]
+        ],
+        [
+          [
+            "landmark-skyview",
+            "09:30",
+            null
+          ],
+          [
+            "vincom-ice-rink-landmark-81",
+            "11:00",
+            null
+          ]
+        ]
+      ]
+    }
+  }
+}

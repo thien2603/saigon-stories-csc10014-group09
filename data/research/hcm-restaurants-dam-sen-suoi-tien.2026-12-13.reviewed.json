@@ -1,0 +1,646 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-13",
+  "batches": [
+    {
+      "anchor": "Công viên văn hóa Đầm Sen",
+      "restaurants": [
+        {
+          "id": "hanh-dung-com-chay-man-111-113-au-co",
+          "name": "Hạnh Dung - Cơm, Các Món Ăn Chay & Mặn",
+          "address": "111 - 113 Âu Cơ, Phường 14, Quận 11, TP.HCM",
+          "location": {
+            "lat": 10.7711621,
+            "lng": 106.6501608,
+            "sourceUrl": "https://foodreview.vn/restaurant/am-thuc-chay-man-hanh-dung-quan-rtnyvtyci0n0",
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": 1.463,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealSuitabilityBasis": "Mở cửa 07:00–21:30 hằng ngày; phục vụ cơm và các món chay/mặn phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và loại hình quán cơm).",
+          "cuisineTags": [
+            "Món Việt",
+            "Cơm",
+            "Món chay"
+          ],
+          "openingHours": {
+            "text": "Mon-Sun: 07:00-21:30",
+            "weekly": {
+              "mon": [
+                "07:00-21:30"
+              ],
+              "tue": [
+                "07:00-21:30"
+              ],
+              "wed": [
+                "07:00-21:30"
+              ],
+              "thu": [
+                "07:00-21:30"
+              ],
+              "fri": [
+                "07:00-21:30"
+              ],
+              "sat": [
+                "07:00-21:30"
+              ],
+              "sun": [
+                "07:00-21:30"
+              ]
+            },
+            "sourceUrl": "https://mocongtysingapore.com/bun-gao-xao-singapore/"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false
+          },
+          "officialUrl": null,
+          "sources": [
+            {
+              "url": "https://www.foody.vn/ho-chi-minh/khu-vuc-dam-sen",
+              "supports": [
+                "identity",
+                "address"
+              ],
+              "checkedAt": "2026-12-13"
+            },
+            {
+              "url": "https://mocongtysingapore.com/bun-gao-xao-singapore/",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-13"
+            },
+            {
+              "url": "https://foodreview.vn/restaurant/am-thuc-chay-man-hanh-dung-quan-rtnyvtyci0n0",
+              "supports": [
+                "identity",
+                "address",
+                "location",
+                "openingHours_reference"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "officialUrl"
+          ],
+          "conflicts": [
+            "Các nguồn dùng phường 4, phường 14 hoặc Hòa Bình; chưa chuẩn hóa địa giới hành chính hiện hành. Không khẳng định nguồn nào ghi nhầm chỉ từ tên phường."
+          ],
+          "notes": "Ứng viên ăn sáng dự phòng, chưa có menu và giá; không suy ra giờ phục vụ từng món từ giờ mở cửa.",
+          "cluster": "Công viên văn hóa Đầm Sen",
+          "geocoding": {
+            "status": "reference_matched",
+            "checkedAt": "2026-12-13",
+            "provider": "Published listing / GeoCoordinates",
+            "matchType": "name_full_address",
+            "matchConfidence": "medium",
+            "sourceName": "Ẩm Thực Chay-Mặn Hạnh Dung",
+            "sourceStreetAddress": "113 Âu Cơ, Hòa Bình, Hồ Chí Minh",
+            "note": "Khớp tên và số nhà/đường; chưa xác minh cổng vào hoặc hoạt động thực tế."
+          },
+          "distanceAnchorId": "dam-sen-cultural",
+          "distancesToAnchors": [
+            {
+              "anchorId": "dam-sen-cultural",
+              "anchorName": "Công viên văn hóa Đầm Sen",
+              "km": 1.463,
+              "basis": "great_circle",
+              "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+            },
+            {
+              "anchorId": "dam-sen-water",
+              "anchorName": "Công viên nước Đầm Sen",
+              "km": 1.551,
+              "basis": "great_circle",
+              "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+            }
+          ],
+          "proximity": {
+            "preferredRadiusKm": 1.5,
+            "withinPreferredRadius": true,
+            "basis": "great_circle; not road distance or verified entrance"
+          },
+          "verification": {
+            "checkedAt": "2026-12-13",
+            "coordinateReady": true,
+            "planningReady": false,
+            "hoursStatus": "secondary_weekly_reference_requires_confirmation",
+            "menuPriceStatus": "missing",
+            "note": "Listing 113 Âu Cơ khớp số nhà trong địa chỉ 111-113; giờ 07:00-21:30 khớp nguồn đầu vào. Nhãn ăn sáng là suy luận biên tập, chưa xác nhận thực đơn sáng."
+          }
+        }
+      ],
+      "shortfalls": [
+        "Tọa độ lat/lng và khoảng cách đường chim bay chưa có trong nguồn tra cứu nên để null.",
+        "Chưa có bảng giá chi tiết từng món cho Hạnh Dung (111 - 113 Âu Cơ) nên menuItems để mảng rỗng."
+      ],
+      "reviewShortfalls": [
+        "Chưa nhập planner. Tọa độ tham khảo không xác minh cổng vào; cần chốt giờ, menu và giá."
+      ]
+    },
+    {
+      "anchor": "Khu du lịch Suối Tiên",
+      "restaurants": [
+        {
+          "id": "bun-bo-hue-ngoc-dung-504-506-hoang-huu-nam",
+          "name": "Bún Bò Huế Ngọc Dung (504–506 Hoàng Hữu Nam)",
+          "address": "504 - 506 Hoàng Hữu Nam, Phường Long Bình, TP. Thủ Đức, TP.HCM",
+          "location": {
+            "lat": 10.874051,
+            "lng": 106.8153258,
+            "sourceUrl": "https://queolua.vn/dia-diem/bun-bo-hue-ngoc-dung",
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": 1.939,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealSuitabilityBasis": "Mở cửa 06:00–22:00 hằng ngày; phục vụ bún bò Huế phù hợp ăn sáng trước 09:00, ăn trưa và ăn tối (suy luận từ giờ mở cửa và đặc trưng món bún bò).",
+          "cuisineTags": [
+            "Món Việt",
+            "Bún bò Huế"
+          ],
+          "openingHours": {
+            "text": null,
+            "weekly": {
+              "mon": [],
+              "tue": [],
+              "wed": [],
+              "thu": [],
+              "fri": [],
+              "sat": [],
+              "sun": []
+            },
+            "sourceUrl": null
+          },
+          "menuItems": [
+            {
+              "name": "Bún bò Huế",
+              "price": null,
+              "currency": "VND",
+              "unit": "tô",
+              "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false
+          },
+          "officialUrl": null,
+          "sources": [
+            {
+              "url": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-13"
+            },
+            {
+              "url": "https://www.bachhoaxanh.com/kinh-nghiem-hay/lap-day-chiec-bung-doi-voi-quan-an-ngon-quan-9-1481357",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-13"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/bun-bo-hue-ngoc-dung",
+              "supports": [
+                "identity",
+                "address",
+                "location"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://restaurantguru.com/Bun-Bo-Ngoc-Dung-Ho-Chi-Minh-City",
+              "supports": [
+                "openingHours_reference"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://ghiensaigon.com/bun-bo-ngoc-dung/",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours_reference"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems[0].price",
+            "priceRangePerPerson",
+            "officialUrl",
+            "openingHours.weekly"
+          ],
+          "conflicts": [
+            "Một bài viết Bách Hóa Xanh ghi khoảng giá 30.000–50.000đ, bài khác ghi 40.000–55.000đ; trang maptons.com ước tính khoảng cách 2–3 km tới Suối Tiên (có thể vượt ngưỡng ưu tiên 1,5 km).",
+            "Nguồn khác ghi nghỉ trưa và giờ khác với 06:00-22:00; chưa chốt giờ tuần.",
+            "Cách ghim tham khảo Suối Tiên 1.939 km đường chim bay, vượt ngưỡng ưu tiên 1,5 km; không tính vào độ phủ trong ngưỡng này."
+          ],
+          "notes": "Giữ trong bộ nghiên cứu có tọa độ nhưng ngoài ngưỡng ưu tiên 1,5 km; chưa biết khoảng cách đường đi tới cổng.",
+          "cluster": "Khu du lịch Suối Tiên",
+          "geocoding": {
+            "status": "reference_matched",
+            "checkedAt": "2026-12-13",
+            "provider": "Published listing / GeoCoordinates",
+            "matchType": "name_full_address",
+            "matchConfidence": "medium",
+            "sourceName": "Bún Bò Huế Ngọc Dung",
+            "sourceStreetAddress": "506 Hoàng Hữu Nam, Long Bình, Hồ Chí Minh 70000, Việt Nam",
+            "note": "Khớp tên và số nhà/đường; chưa xác minh cổng vào hoặc hoạt động thực tế."
+          },
+          "distanceAnchorId": "suoi-tien",
+          "distancesToAnchors": [
+            {
+              "anchorId": "suoi-tien",
+              "anchorName": "Khu du lịch văn hóa Suối Tiên",
+              "km": 1.939,
+              "basis": "great_circle",
+              "anchorSource": "data/hcm-places.v1.json; reference coordinates, not verified entrance"
+            }
+          ],
+          "proximity": {
+            "preferredRadiusKm": 1.5,
+            "withinPreferredRadius": false,
+            "basis": "great_circle; not road distance or verified entrance"
+          },
+          "originalOpeningHours": {
+            "text": "Mon-Sun: 06:00-22:00",
+            "weekly": {
+              "mon": [
+                "06:00-22:00"
+              ],
+              "tue": [
+                "06:00-22:00"
+              ],
+              "wed": [
+                "06:00-22:00"
+              ],
+              "thu": [
+                "06:00-22:00"
+              ],
+              "fri": [
+                "06:00-22:00"
+              ],
+              "sat": [
+                "06:00-22:00"
+              ],
+              "sun": [
+                "06:00-22:00"
+              ]
+            },
+            "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110"
+          },
+          "verification": {
+            "checkedAt": "2026-12-13",
+            "coordinateReady": true,
+            "planningReady": false,
+            "hoursStatus": "conflicting_sources_weekly_not_finalized",
+            "menuPriceStatus": "missing",
+            "observations": [
+              {
+                "sourceUrl": "https://www.bachhoaxanh.com/kinh-nghiem-hay/5-quan-an-toi-quan-9-ngon-gia-re-duoc-yeu-thich-1458110",
+                "hoursText": "06:00-22:00",
+                "status": "user_supplied_claim_source_not_readable"
+              },
+              {
+                "sourceUrl": "https://restaurantguru.com/Bun-Bo-Ngoc-Dung-Ho-Chi-Minh-City",
+                "hoursText": "05:30-14:00, 16:00-20:30",
+                "weekly": {
+                  "mon": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "tue": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "wed": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "thu": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "fri": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "sat": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ],
+                  "sun": [
+                    "05:30-14:00",
+                    "16:00-20:30"
+                  ]
+                }
+              },
+              {
+                "sourceUrl": "https://ghiensaigon.com/bun-bo-ngoc-dung/",
+                "hoursText": "05:00-14:00, 17:00-20:30"
+              }
+            ],
+            "note": "Tạm bỏ lịch 06:00-22:00 khỏi giờ tuần đang dùng do nguồn khác có nghỉ trưa. Chưa chốt lịch thật; không lấy giá trong review làm giá menu."
+          }
+        },
+        {
+          "id": "suoi-tien-food-station-120-xa-lo-ha-noi",
+          "name": "Suối Tiên Food Station",
+          "address": "120 Xa Lộ Hà Nội, Phường Tăng Nhơn Phú, TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealSuitabilityBasis": "Gợi ý biên tập theo giờ riêng 08:00-22:00; không dùng giờ công viên làm giờ nhà hàng. Chưa xác nhận menu và giờ phục vụ từng bữa.",
+          "cuisineTags": [
+            "Món Việt"
+          ],
+          "openingHours": {
+            "text": "08:00-22:00 (giờ riêng Food Station theo trang vận hành; chưa rõ lịch từng ngày)",
+            "weekly": {
+              "mon": [],
+              "tue": [],
+              "wed": [],
+              "thu": [],
+              "fri": [],
+              "sat": [],
+              "sun": []
+            },
+            "sourceUrl": "https://suoitien.vn/nha-hang-thu-duc"
+          },
+          "menuItems": [
+            {
+              "name": "Lẩu phụng ô trái dừa trường thọ",
+              "price": null,
+              "currency": "VND",
+              "unit": null,
+              "sourceUrl": "https://suoitien.vn/lau-phung-o-trai-dua-truong-tho-tinh-hoa-am-thuc-duong-sinh-tai-du-lich-van-hoa-suoi-tien"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "status": "official_location_reference",
+            "sourceUrl": "https://suoitien.vn/lau-phung-o-trai-dua-truong-tho-tinh-hoa-am-thuc-duong-sinh-tai-du-lich-van-hoa-suoi-tien",
+            "note": "Nguồn vận hành mô tả ngoài khu du lịch và có thể ghé khi chưa vào công viên; chưa xác minh lối vào tại chỗ."
+          },
+          "officialUrl": "https://suoitien.vn/nha-hang-thu-duc",
+          "sources": [
+            {
+              "url": "https://suoitien.vn/nha-hang-thu-duc",
+              "supports": [
+                "identity",
+                "address",
+                "officialUrl",
+                "openingHours_reference"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://suoitien.vn/lau-phung-o-trai-dua-truong-tho-tinh-hoa-am-thuc-duong-sinh-tai-du-lich-van-hoa-suoi-tien",
+              "supports": [
+                "access",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-13",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.weekly",
+            "priceRangePerPerson",
+            "menuItems[0].price"
+          ],
+          "conflicts": [
+            "Bản gửi mô tả nằm trong cổng, cần vé và dùng giờ công viên; nguồn vận hành mô tả ngoài khu du lịch và giờ riêng 08:00-22:00, đã sửa."
+          ],
+          "notes": "Hồ sơ hợp lý để nghiên cứu ăn ngoài cổng; vẫn thiếu tọa độ riêng, lịch tuần và giá món. Không dùng vé combo công viên làm chi phí ăn uống.",
+          "cluster": "Khu du lịch Suối Tiên",
+          "geocoding": {
+            "status": "pending_exact_venue_location",
+            "checkedAt": "2026-12-13",
+            "matchConfidence": null,
+            "note": "Chưa có cặp tọa độ có nguồn riêng của quán. Không dùng ghim công viên tại cùng địa chỉ 120 Xa Lộ Hà Nội."
+          },
+          "verification": {
+            "checkedAt": "2026-12-13",
+            "coordinateReady": false,
+            "planningReady": false,
+            "hoursStatus": "operator_hours_text_weekly_unknown",
+            "menuPriceStatus": "missing",
+            "note": "Đã sửa nhận định trong cổng và giờ công viên. Khoảng giá trên bài tổng hợp không xác định đơn vị/người nên không chuyển thành giá bữa."
+          },
+          "originalClaims": {
+            "openingHours": {
+              "text": "07:30-17:00 (theo giờ mở cửa KDL Suối Tiên ngày thường)",
+              "weekly": {
+                "mon": [],
+                "tue": [],
+                "wed": [],
+                "thu": [],
+                "fri": [],
+                "sat": [],
+                "sun": []
+              },
+              "sourceUrl": "https://suoitien.vn/kinh-nghiem-di-choi-suoi-tien"
+            },
+            "access": {
+              "insideAttraction": true,
+              "requiresAdmission": true
+            },
+            "mealTypes": [
+              "breakfast",
+              "lunch"
+            ],
+            "mealSuitabilityBasis": "Nằm trong khuôn viên Khu du lịch Suối Tiên (mở cửa 07:30–17:00 ngày thường theo trang chủ suoitien.vn); phục vụ bữa sáng và bữa trưa trong thời gian tham quan (suy luận từ giờ mở cửa khu du lịch).",
+            "notes": "Nằm bên trong Khu du lịch Văn hóa Suối Tiên; khách phải mua vé vào cổng Suối Tiên (combo từ 220.000 VNĐ/người lớn theo bảng giá trên suoitien.vn) và công viên không cho mang đồ ăn ngoài vào."
+          },
+          "rejectedSources": [
+            {
+              "url": "https://suoitien.vn/kinh-nghiem-di-choi-suoi-tien",
+              "reason": "Giờ và vé công viên không xác nhận giờ hoặc yêu cầu vé của Food Station; trang không đọc được trong lượt đối chiếu."
+            }
+          ]
+        },
+        {
+          "id": "nha-hang-long-phung-suoi-tien-120-xa-lo-ha-noi",
+          "name": "Nhà Hàng Long Phụng - Suối Tiên",
+          "address": "120 Xa Lộ Hà Nội, Phường Tăng Nhơn Phú, TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch",
+            "dinner"
+          ],
+          "mealSuitabilityBasis": "Mở cửa khoảng 10:00–22:00 theo các danh bạ địa điểm; phục vụ cơm phần và set menu phù hợp ăn trưa và ăn tối (suy luận từ giờ mở cửa và hình thức phục vụ).",
+          "cuisineTags": [
+            "Món Việt"
+          ],
+          "openingHours": {
+            "text": "09:00-23:00 (bài Melamine; chưa rõ lịch từng ngày)",
+            "weekly": {
+              "mon": [],
+              "tue": [],
+              "wed": [],
+              "thu": [],
+              "fri": [],
+              "sat": [],
+              "sun": []
+            },
+            "sourceUrl": "https://melamine.vn/nha-hang-quan-9/"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": null,
+            "requiresAdmission": null,
+            "status": "pending_access_confirmation",
+            "note": "Địa chỉ chung 120 Xa Lộ Hà Nội không chứng minh nằm trong khu soát vé hoặc có lối vào riêng."
+          },
+          "officialUrl": null,
+          "sources": [
+            {
+              "url": "https://www.foody.vn/ho-chi-minh/khu-vuc-suoi-tien",
+              "supports": [
+                "identity",
+                "address"
+              ],
+              "checkedAt": "2026-12-13"
+            },
+            {
+              "url": "https://melamine.vn/nha-hang-quan-9/",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-13"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.weekly",
+            "menuItems",
+            "priceRangePerPerson",
+            "officialUrl",
+            "access.insideAttraction",
+            "access.requiresAdmission"
+          ],
+          "conflicts": [
+            "Bản gửi gán Melamine giờ 10:00-22:00; đoạn đúng tên quán đọc được ghi 09:00-23:00. Lịch từng ngày chưa rõ.",
+            "Chưa xác minh quán đang hoạt động, cổng vào riêng hoặc vé cổng; không áp giờ công viên lên nhà hàng."
+          ],
+          "notes": "Chờ tọa độ riêng, tình trạng hoạt động, giờ tuần, menu/giá và cách tiếp cận. Không gán vị trí hoặc vé theo địa chỉ công viên.",
+          "cluster": "Khu du lịch Suối Tiên",
+          "geocoding": {
+            "status": "pending_exact_venue_location",
+            "checkedAt": "2026-12-13",
+            "matchConfidence": null,
+            "note": "Chưa có cặp tọa độ có nguồn riêng của quán. Không dùng ghim công viên tại cùng địa chỉ 120 Xa Lộ Hà Nội."
+          },
+          "verification": {
+            "checkedAt": "2026-12-13",
+            "coordinateReady": false,
+            "planningReady": false,
+            "hoursStatus": "secondary_hours_text_weekly_unknown",
+            "menuPriceStatus": "missing",
+            "accessStatus": "pending",
+            "note": "Giờ 09:00-23:00 được đối chiếu đúng đoạn Long Phụng trong bài; không lấy GeoCoordinates của đơn vị xuất bản làm tọa độ nhà hàng."
+          },
+          "originalClaims": {
+            "openingHours": {
+              "text": "10:00-22:00",
+              "weekly": {
+                "mon": [],
+                "tue": [],
+                "wed": [],
+                "thu": [],
+                "fri": [],
+                "sat": [],
+                "sun": []
+              },
+              "sourceUrl": "https://melamine.vn/nha-hang-quan-9/"
+            },
+            "access": {
+              "insideAttraction": true,
+              "requiresAdmission": true
+            },
+            "conflicts": [
+              "Một số nguồn ghi giờ đóng cửa 22:00 (melamine.vn), nguồn khác ghi 22:30 (diadiemanuong.wordpress.com), và không khớp với giờ đóng cửa công viên 17:00 ngày thường nếu nằm hoàn toàn bên trong khu soát vé."
+            ]
+          }
+        }
+      ],
+      "shortfalls": [
+        "Chỉ xác minh được 3 quán quanh Khu du lịch Suối Tiên (thiếu 1 quán so với mức tối đa 4 quán), trong đó 2 địa điểm nằm trong khuôn viên/địa chỉ 120 Xa Lộ Hà Nội của Suối Tiên do khu vực ngoài cổng dọc Xa Lộ Hà Nội và Hoàng Hữu Nam thiếu dữ liệu quán ăn có đủ địa chỉ số nhà, giờ mở cửa và menu/giá kiểm chứng được.",
+        "Thiếu lựa chọn ăn sáng ngoài cổng ngay sát Suối Tiên ngoài Bún Bò Huế Ngọc Dung (504-506 Hoàng Hữu Nam, có thể cách cổng khoảng 2 km).",
+        "Toàn bộ tọa độ lat/lng, khoảng cách đường chim bay (distanceToAnchorKm) và giá chi tiết từng món chưa có trong các nguồn trực tuyến tra được nên để null hoặc mảng rỗng."
+      ],
+      "reviewShortfalls": [
+        "Chưa nhập planner. Tọa độ tham khảo không xác minh cổng vào; cần chốt giờ, menu và giá."
+      ]
+    }
+  ],
+  "coordinateResearch": {
+    "checkedAt": "2026-12-13",
+    "inputSha256": "d6ac57c2bd5c442f8632239856215102d652fd9447f7a2ff9867031a20788a1b",
+    "inputRecords": 4,
+    "matchedReferences": 2,
+    "pendingExactLocations": 2,
+    "catalogImported": false,
+    "coordinateSystem": "WGS84 / EPSG:4326",
+    "notice": "Đây là hàng đợi nghiên cứu. Nguồn và lời khai đầu vào được phân biệt trong verification/originalClaims; chưa xác nhận hoạt động thực tế."
+  }
+}

@@ -1,0 +1,1792 @@
+{
+  "version": "van-thanh-meals-demo-1.0.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "notice": "3 quán bổ sung quanh Văn Thánh, có Phở Nhà làm lựa chọn ăn sáng tham khảo. Lịch tuần/ngân sách là dự kiến; Sườn Que có ghim dự kiến, chưa xác nhận ăn sáng.",
+  "places": [
+    {
+      "id": "com-tam-suon-que-371-dien-bien-phu",
+      "datasetId": "demo-van-thanh-restaurant-001",
+      "name": "Cơm Tấm Sườn Que (371 Điện Biên Phủ)",
+      "category": "Ẩm thực",
+      "area": "Bình Thạnh",
+      "address": "371 Điện Biên Phủ, Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+      "description": "Quán tham khảo quanh Văn Thánh; lịch tuần và ngân sách do ứng dụng đặt để thử xếp lịch. Kiểm tra giờ/giá với quán trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.7986083,
+      "lng": 106.7144151,
+      "locationStatus": "simulated",
+      "isSimulatedLocation": true,
+      "coordinateSource": {
+        "provider": "Demo fixture",
+        "url": null,
+        "entranceVerified": false
+      },
+      "hours": "10:00-21:00 · T2–CN (lịch thử)",
+      "hoursStatus": "simulated",
+      "price": 80000,
+      "cost": {
+        "min": 40000,
+        "max": 80000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html",
+          "supports": [
+            "identity_address",
+            "historical_dish_price_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://www.traveloka.com/vi-vn/explore/culinary/30-mon-an-ngon-sai-gon/58039",
+          "supports": [
+            "identity_address",
+            "historical_dish_price_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions",
+          "mealTypes",
+          "location"
+        ],
+        "originalFields": {
+          "name": "Cơm Tấm Sườn Que (371 Điện Biên Phủ)",
+          "address": "371 Điện Biên Phủ, Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "sourceUrl": null
+          },
+          "mealTypes": [],
+          "mealBasis": "Không lấy giờ/món chung làm bằng chứng bữa phục vụ của đúng quán.",
+          "menuItems": [
+            {
+              "name": "Cơm tấm sườn que",
+              "price": 35000,
+              "currency": "VND",
+              "unit": "đĩa",
+              "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+            }
+          ],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+          },
+          "sources": [
+            {
+              "url": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://www.traveloka.com/vi-vn/explore/culinary/30-mon-an-ngon-sai-gon/58039",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://diachiamthuc.vn/an-toi-binh-thanh/",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html",
+              "supports": [
+                "identity_address",
+                "historical_dish_price_reference"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://www.traveloka.com/vi-vn/explore/culinary/30-mon-an-ngon-sai-gon/58039",
+              "supports": [
+                "identity_address",
+                "historical_dish_price_reference"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "conflicts": [
+            "07:30-21:30 trên Saco/Traveloka thuộc Ba Ghiền, không phải Sườn Que.",
+            "16:00-22:00 trên bài ăn tối Bình Thạnh thuộc mục phá lấu; khối 06:00-21:00 đi sau danh sách nhiều quán cơm tấm không đủ xác nhận riêng Sườn Que.",
+            "Chưa xác nhận bữa sáng hoặc hoạt động hiện tại từ đơn vị vận hành."
+          ],
+          "id": "com-tam-suon-que-371-dien-bien-phu",
+          "inputClaims": {
+            "name": "Cơm Tấm Sườn Que (371 Điện Biên Phủ)",
+            "address": "371 Điện Biên Phủ, Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+            "location": {
+              "lat": null,
+              "lng": null,
+              "sourceUrl": null
+            },
+            "openingHours": {
+              "text": "07:30-21:30 (một số nguồn ghi 07:00-22:00 hoặc 16:00-22:00)",
+              "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+            },
+            "mealTypes": [
+              "breakfast",
+              "lunch",
+              "dinner"
+            ],
+            "mealBasis": "Suy luận từ các khung giờ hoạt động ghi nhận ở các nguồn (có giờ mở buổi sáng, trưa và tối) và món cơm tấm; chưa có nguồn xác nhận riêng biệt cho từng bữa.",
+            "menuItems": [
+              {
+                "name": "Cơm tấm sườn que",
+                "price": 35000,
+                "currency": "VND",
+                "unit": "đĩa",
+                "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+              }
+            ],
+            "access": {
+              "insideAttraction": false,
+              "requiresAdmission": false,
+              "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+            },
+            "sources": [
+              {
+                "url": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html",
+                "checkedAt": "2026-12-14"
+              },
+              {
+                "url": "https://www.traveloka.com/vi-vn/explore/culinary/30-mon-an-ngon-sai-gon/58039",
+                "checkedAt": "2026-12-14"
+              },
+              {
+                "url": "https://diachiamthuc.vn/an-toi-binh-thanh/",
+                "checkedAt": "2026-12-14"
+              }
+            ],
+            "conflicts": [
+              "Saco Travel ghi 07:30-21:30 với giá khoảng 35.000 VND/đĩa; Traveloka ghi 07:00-22:00 và giá từ 30.000 VND; Địa Chỉ Ẩm Thực ghi 16:00-22:00."
+            ]
+          },
+          "verification": {
+            "planningReady": false,
+            "reviewedAt": "2026-12-14",
+            "coordinateStatus": "pending",
+            "mealStatus": "not_confirmed"
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "missingFields": [
+            "openingHours.weekly",
+            "mealService",
+            "budgetByMeal",
+            "visitDuration",
+            "current_operator_confirmation",
+            "location.lat",
+            "location.lng"
+          ]
+        }
+      },
+      "mapLabel": "Cơm Tấm Sườn Que (371 Điện Biên Phủ) · tọa độ dự kiến cho bản trải nghiệm",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 60000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 40000,
+            "max": 80000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 40000,
+            "max": 80000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": false,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi quán."
+        },
+        "menuObservations": [
+          {
+            "name": "Cơm tấm sườn que",
+            "price": 35000,
+            "currency": "VND",
+            "unit": "đĩa",
+            "sourceUrl": "https://sacotravel.com/cam-nang-du-lich/du-lich-sai-gon-saco-travel.html"
+          }
+        ],
+        "mealEvidence": "Không lấy giờ/món chung làm bằng chứng bữa phục vụ của đúng quán."
+      },
+      "weekly": {
+        "0": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            600,
+            1260
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 40000,
+          "max": 80000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 40000,
+          "max": 80000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "neighborhood_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true,
+        "mealStatus": "not_confirmed"
+      }
+    },
+    {
+      "id": "pho-nha-152-nguyen-van-thuong",
+      "datasetId": "demo-van-thanh-restaurant-002",
+      "name": "Phở Nhà (152 Nguyễn Văn Thương)",
+      "category": "Ẩm thực",
+      "area": "Bình Thạnh",
+      "address": "152 Nguyễn Văn Thương (Đường D1 cũ), Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+      "description": "Quán tham khảo quanh Văn Thánh; lịch tuần và ngân sách do ứng dụng đặt để thử xếp lịch. Kiểm tra giờ/giá với quán trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.8031369,
+      "lng": 106.7203143,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://queolua.vn/dia-diem/pho-nha?lang=vi",
+        "entranceVerified": false
+      },
+      "hours": "06:00-14:00, 15:00-21:00 · T2–CN (lịch thử)",
+      "hoursStatus": "simulated",
+      "price": 100000,
+      "cost": {
+        "min": 60000,
+        "max": 100000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://queolua.vn/dia-diem/pho-nha?lang=vi",
+          "supports": [
+            "identity_address",
+            "location_published_direction_link",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong",
+          "supports": [
+            "identity_address",
+            "daily_hours_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://tuoitre.vn/an-pho-kho-pho-duoi-bo-pho-nha-trang-o-pho-nha-20251208142002693.htm",
+          "supports": [
+            "identity_address",
+            "dish_price_ranges_historical"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions"
+        ],
+        "originalFields": {
+          "name": "Phở Nhà (152 Nguyễn Văn Thương)",
+          "address": "152 Nguyễn Văn Thương (Đường D1 cũ), Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+          "location": {
+            "lat": 10.8031369,
+            "lng": 106.7203143,
+            "sourceUrl": "https://queolua.vn/dia-diem/pho-nha?lang=vi",
+            "entranceVerified": false,
+            "status": "published_direction_link_reference"
+          },
+          "openingHours": {
+            "text": "06:00-14:00, 15:00-21:00",
+            "weekly": null,
+            "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+          },
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "mealBasis": "Quẹo Lựa ghi rõ bữa sáng/brunch/trưa/tối; listing tham khảo, chưa xác nhận từ quán. Foody chưa có lịch tuần.",
+          "menuItems": [
+            {
+              "name": "Phở (khoảng giá trong bài báo 09/12/2025)",
+              "price": null,
+              "priceMin": 50000,
+              "priceMax": 70000,
+              "currency": "VND",
+              "unit": "tô",
+              "sourceUrl": "https://tuoitre.vn/an-pho-kho-pho-duoi-bo-pho-nha-trang-o-pho-nha-20251208142002693.htm",
+              "status": "historical_reference_not_current_menu"
+            }
+          ],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+          },
+          "sources": [
+            {
+              "url": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://mytour.vn/vi/blog/bai-viet/top-14-quan-pho-ngon-quan-binh-thanh-tp-hcm.html",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/pho-nha?lang=vi",
+              "supports": [
+                "identity_address",
+                "location_published_direction_link",
+                "meal_types_listing"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong",
+              "supports": [
+                "identity_address",
+                "daily_hours_reference"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            },
+            {
+              "url": "https://tuoitre.vn/an-pho-kho-pho-duoi-bo-pho-nha-trang-o-pho-nha-20251208142002693.htm",
+              "supports": [
+                "identity_address",
+                "dish_price_ranges_historical"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "conflicts": [
+            "Foody ghi hai khung giờ 06:00-14:00 và 15:00-21:00; Mytour ghi 08:00-21:00; Foody ghi khoảng giá 35.000đ-50.000đ nhưng chưa gắn rõ cho từng món/đơn vị cụ thể."
+          ],
+          "id": "pho-nha-152-nguyen-van-thuong",
+          "inputClaims": {
+            "name": "Phở Nhà (152 Nguyễn Văn Thương)",
+            "address": "152 Nguyễn Văn Thương (Đường D1 cũ), Phường Thạnh Mỹ Tây (Phường 25 cũ), TP.HCM",
+            "location": {
+              "lat": null,
+              "lng": null,
+              "sourceUrl": null
+            },
+            "openingHours": {
+              "text": "06:00-14:00, 15:00-21:00 (một số nguồn ghi từ 08:00-21:00)",
+              "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+            },
+            "mealTypes": [
+              "breakfast",
+              "lunch",
+              "dinner"
+            ],
+            "mealBasis": "Suy luận từ khung giờ mở cửa sáng/trưa/tối trên Foody và đặc trưng món phở; chưa có nguồn xác nhận khung phục vụ riêng từng bữa.",
+            "menuItems": [],
+            "access": {
+              "insideAttraction": false,
+              "requiresAdmission": false,
+              "sourceUrl": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong"
+            },
+            "sources": [
+              {
+                "url": "https://www.foody.vn/ho-chi-minh/pho-nha-nguyen-van-thuong",
+                "checkedAt": "2026-12-14"
+              },
+              {
+                "url": "https://mytour.vn/vi/blog/bai-viet/top-14-quan-pho-ngon-quan-binh-thanh-tp-hcm.html",
+                "checkedAt": "2026-12-14"
+              }
+            ],
+            "conflicts": [
+              "Foody ghi hai khung giờ 06:00-14:00 và 15:00-21:00; Mytour ghi 08:00-21:00; Foody ghi khoảng giá 35.000đ-50.000đ nhưng chưa gắn rõ cho từng món/đơn vị cụ thể."
+            ]
+          },
+          "verification": {
+            "planningReady": false,
+            "reviewedAt": "2026-12-14",
+            "coordinateStatus": "published_reference",
+            "mealStatus": "third_party_listing_explicit_meals"
+          },
+          "distanceToAnchorKm": 0.801,
+          "distanceBasis": "great_circle",
+          "missingFields": [
+            "openingHours.weekly",
+            "mealService",
+            "budgetByMeal",
+            "visitDuration",
+            "current_operator_confirmation"
+          ]
+        }
+      },
+      "mapLabel": "Phở Nhà (152 Nguyễn Văn Thương) · vị trí tham khảo",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "duration": {
+          "minMinutes": 25,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 80000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "breakfast",
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "breakfast": {
+            "min": 60000,
+            "max": 100000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "lunch": {
+            "min": 60000,
+            "max": 100000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 60000,
+            "max": 100000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "breakfast": {
+              "min": 25,
+              "recommended": 40,
+              "max": 90
+            },
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": false,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi quán."
+        },
+        "menuObservations": [
+          {
+            "name": "Phở (khoảng giá trong bài báo 09/12/2025)",
+            "price": null,
+            "priceMin": 50000,
+            "priceMax": 70000,
+            "currency": "VND",
+            "unit": "tô",
+            "sourceUrl": "https://tuoitre.vn/an-pho-kho-pho-duoi-bo-pho-nha-trang-o-pho-nha-20251208142002693.htm",
+            "status": "historical_reference_not_current_menu"
+          }
+        ],
+        "mealEvidence": "Quẹo Lựa ghi rõ bữa sáng/brunch/trưa/tối; listing tham khảo, chưa xác nhận từ quán. Foody chưa có lịch tuần."
+      },
+      "weekly": {
+        "0": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            360,
+            840
+          ],
+          [
+            900,
+            1260
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "breakfast": {
+          "0": [
+            [
+              360,
+              600
+            ]
+          ],
+          "1": [
+            [
+              360,
+              600
+            ]
+          ],
+          "2": [
+            [
+              360,
+              600
+            ]
+          ],
+          "3": [
+            [
+              360,
+              600
+            ]
+          ],
+          "4": [
+            [
+              360,
+              600
+            ]
+          ],
+          "5": [
+            [
+              360,
+              600
+            ]
+          ],
+          "6": [
+            [
+              360,
+              600
+            ]
+          ]
+        },
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "breakfast": {
+          "min": 60000,
+          "max": 100000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "lunch": {
+          "min": 60000,
+          "max": 100000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 60000,
+          "max": 100000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "breakfast": {
+          "min": 25,
+          "recommended": 40,
+          "max": 90
+        },
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "neighborhood_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true,
+        "mealStatus": "third_party_listing_explicit_meals"
+      }
+    },
+    {
+      "id": "ngoai-6-16-42-nguyen-van-thuong",
+      "datasetId": "demo-van-thanh-restaurant-003",
+      "name": "Ngoại 6 - Bún Thịt Khìa Nước Dừa (16/42 Nguyễn Văn Thương)",
+      "category": "Ẩm thực",
+      "area": "Bình Thạnh",
+      "address": "16/42 Nguyễn Văn Thương, Phường Thạnh Mỹ Tây, TP.HCM",
+      "description": "Quán tham khảo quanh Văn Thánh; lịch tuần và ngân sách do ứng dụng đặt để thử xếp lịch. Kiểm tra giờ/giá với quán trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.800350189208984,
+      "lng": 106.71961975097656,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+        "entranceVerified": false
+      },
+      "hours": "10:00-21:00 · T2–CN (lịch thử)",
+      "hoursStatus": "simulated",
+      "price": 100000,
+      "cost": {
+        "min": 60000,
+        "max": 100000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+          "supports": [
+            "identity_address",
+            "location_structured_geo",
+            "menu_price_search_index_snapshot"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions",
+          "mealTypes"
+        ],
+        "originalFields": {
+          "name": "Ngoại 6 - Bún Thịt Khìa Nước Dừa (16/42 Nguyễn Văn Thương)",
+          "address": "16/42 Nguyễn Văn Thương, Phường Thạnh Mỹ Tây, TP.HCM",
+          "location": {
+            "lat": 10.800350189208984,
+            "lng": 106.71961975097656,
+            "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+            "entranceVerified": false,
+            "status": "published_structured_geo_reference"
+          },
+          "openingHours": {
+            "text": null,
+            "sourceUrl": null,
+            "weekly": null
+          },
+          "mealTypes": [],
+          "mealBasis": "Chưa có nguồn xác nhận giờ mở cửa hoặc khung bữa phục vụ cụ thể.",
+          "menuItems": [
+            {
+              "name": "Bún thịt khìa nước dừa",
+              "price": null,
+              "currency": "VND",
+              "unit": "tô",
+              "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+            }
+          ],
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+          },
+          "sources": [
+            {
+              "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+              "supports": [
+                "identity_address",
+                "location_structured_geo",
+                "menu_price_search_index_snapshot"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "conflicts": [],
+          "id": "ngoai-6-16-42-nguyen-van-thuong",
+          "inputClaims": {
+            "name": "Ngoại 6 - Bún Thịt Khìa Nước Dừa (16/42 Nguyễn Văn Thương)",
+            "address": "16/42 Nguyễn Văn Thương, Phường Thạnh Mỹ Tây, TP.HCM",
+            "location": {
+              "lat": null,
+              "lng": null,
+              "sourceUrl": null
+            },
+            "openingHours": {
+              "text": null,
+              "sourceUrl": null
+            },
+            "mealTypes": [],
+            "mealBasis": "Chưa có nguồn xác nhận giờ mở cửa hoặc khung bữa phục vụ cụ thể.",
+            "menuItems": [
+              {
+                "name": "Bún thịt khìa nước dừa",
+                "price": null,
+                "currency": "VND",
+                "unit": "tô",
+                "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+              }
+            ],
+            "access": {
+              "insideAttraction": false,
+              "requiresAdmission": false,
+              "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207"
+            },
+            "sources": [
+              {
+                "url": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+                "checkedAt": "2026-12-14"
+              }
+            ],
+            "conflicts": []
+          },
+          "verification": {
+            "planningReady": false,
+            "reviewedAt": "2026-12-14",
+            "coordinateStatus": "published_reference",
+            "mealStatus": "not_confirmed"
+          },
+          "menuObservations": [
+            {
+              "name": "Bún thịt khìa V.I.P",
+              "price": 63000,
+              "currency": "VND",
+              "unit": null,
+              "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+              "status": "delivery_price_search_index_snapshot_not_dine_in_quote"
+            }
+          ],
+          "distanceToAnchorKm": 0.533,
+          "distanceBasis": "great_circle",
+          "missingFields": [
+            "openingHours.weekly",
+            "mealService",
+            "budgetByMeal",
+            "visitDuration",
+            "current_operator_confirmation"
+          ]
+        }
+      },
+      "mapLabel": "Ngoại 6 - Bún Thịt Khìa Nước Dừa (16/42 Nguyễn Văn Thương) · vị trí tham khảo",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 80000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 60000,
+            "max": 100000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 60000,
+            "max": 100000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": false,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi quán."
+        },
+        "menuObservations": [
+          {
+            "name": "Bún thịt khìa V.I.P",
+            "price": 63000,
+            "currency": "VND",
+            "unit": null,
+            "sourceUrl": "https://food.be.com.vn/ho-chi-minh/ngoai-6-bun-thit-khia-nuoc-dua-nguyen-van-thuong-141207",
+            "status": "delivery_price_search_index_snapshot_not_dine_in_quote"
+          }
+        ],
+        "mealEvidence": "Chưa có nguồn xác nhận giờ mở cửa hoặc khung bữa phục vụ cụ thể."
+      },
+      "weekly": {
+        "0": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            600,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            600,
+            1260
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 60000,
+          "max": 100000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 60000,
+          "max": 100000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "neighborhood_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true,
+        "mealStatus": "not_confirmed"
+      }
+    }
+  ]
+}

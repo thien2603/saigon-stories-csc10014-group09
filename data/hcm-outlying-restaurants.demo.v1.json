@@ -1,0 +1,2509 @@
+{
+  "version": "outlying-meals-demo-1.0.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "notice": "5 hồ sơ ngoại thành có ghim tham khảo đúng nguồn; 2 quán Cần Giờ ngoài phạm vi 3km quanh Vàm Sát, Ngọc Đoan chỉ xem thông tin khi chưa có dữ liệu bữa/giá.",
+  "places": [
+    {
+      "id": "lau-de-duc-cuong-2-1988-tinh-lo-15",
+      "datasetId": "demo-outlying-restaurant-001",
+      "name": "Lẩu Dê Đức Cường 2",
+      "category": "Ẩm thực",
+      "area": "Củ Chi",
+      "address": "1988 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh",
+      "description": "Quán tham khảo tại Củ Chi. Cách ghim tham quan 0.448 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 11.1450056,
+      "lng": 106.4669071,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+        "entranceVerified": false
+      },
+      "hours": "24 giờ (Thứ Hai - Chủ Nhật)",
+      "hoursStatus": "user_weekly_claim_reference",
+      "price": 180000,
+      "cost": {
+        "min": 120000,
+        "max": 180000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/lau-de-duc-cuong-2",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "notes": "Cách ghim tham quan 0.448 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "mealService",
+          "visitDuration",
+          "entryConditions",
+          "dietaryOptions",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems"
+        ],
+        "originalFields": {
+          "id": "lau-de-duc-cuong-2-1988-tinh-lo-15",
+          "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+          "name": "Lẩu Dê Đức Cường 2",
+          "address": "1988 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh",
+          "phone": null,
+          "officialUrl": null,
+          "googlePlaceId": "ChIJK2l5MpszCzERGGnmAMUqQW0",
+          "mapsShortUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+          "location": {
+            "lat": 11.1450056,
+            "lng": 106.4669071,
+            "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+            "entranceVerified": false,
+            "status": "published_map_pin_reference"
+          },
+          "distanceToAnchorKm": 0.448,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "breakfast",
+            "lunch",
+            "dinner"
+          ],
+          "openingHours": {
+            "text": "24 giờ (Thứ Hai - Chủ Nhật)",
+            "weekly": {
+              "mon": [
+                "00:00-24:00"
+              ],
+              "tue": [
+                "00:00-24:00"
+              ],
+              "wed": [
+                "00:00-24:00"
+              ],
+              "thu": [
+                "00:00-24:00"
+              ],
+              "fri": [
+                "00:00-24:00"
+              ],
+              "sat": [
+                "00:00-24:00"
+              ],
+              "sun": [
+                "00:00-24:00"
+              ]
+            },
+            "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8"
+          },
+          "sources": [
+            {
+              "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+              "supports": [
+                "location_from_explicit_pin_not_viewport"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_public_redirect_lookup"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/lau-de-duc-cuong-2",
+              "supports": [
+                "identity_address",
+                "meal_types_listing"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_listing_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "operator_confirmation",
+            "mealService",
+            "visitDuration"
+          ],
+          "conflicts": [],
+          "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+          "anchorAssessment": {
+            "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+            "radiusKm": 3,
+            "withinResearchRadius": true,
+            "basis": "great_circle_not_road_distance"
+          },
+          "verification": {
+            "planningReady": false,
+            "coordinateStatus": "reference_not_verified_entrance",
+            "mealStatus": "third_party_listing_explicit",
+            "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+          }
+        }
+      },
+      "mapLabel": "Lẩu Dê Đức Cường 2 · vị trí tham khảo",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "cu-chi",
+          "name": "Củ Chi"
+        },
+        "duration": {
+          "minMinutes": 25,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 140000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "breakfast",
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "breakfast": [
+                "06:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "breakfast": {
+            "min": 120000,
+            "max": 180000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "lunch": {
+            "min": 120000,
+            "max": 180000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 120000,
+            "max": 180000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "breakfast": {
+              "min": 25,
+              "recommended": 40,
+              "max": 90
+            },
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8"
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "mealEvidence": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "1": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "2": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "3": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "4": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "5": [
+          [
+            0,
+            1440
+          ]
+        ],
+        "6": [
+          [
+            0,
+            1440
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "breakfast": {
+          "0": [
+            [
+              360,
+              600
+            ]
+          ],
+          "1": [
+            [
+              360,
+              600
+            ]
+          ],
+          "2": [
+            [
+              360,
+              600
+            ]
+          ],
+          "3": [
+            [
+              360,
+              600
+            ]
+          ],
+          "4": [
+            [
+              360,
+              600
+            ]
+          ],
+          "5": [
+            [
+              360,
+              600
+            ]
+          ],
+          "6": [
+            [
+              360,
+              600
+            ]
+          ]
+        },
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "breakfast": {
+          "min": 120000,
+          "max": 180000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "lunch": {
+          "min": 120000,
+          "max": 180000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 120000,
+          "max": 180000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "breakfast": {
+          "min": 25,
+          "recommended": 40,
+          "max": 90
+        },
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "outlying_restaurant",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "distanceToAnchorKm": 0.448,
+      "distanceBasis": "great_circle",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    },
+    {
+      "id": "nha-hang-phu-my-2054-tinh-lo-15",
+      "datasetId": "demo-outlying-restaurant-002",
+      "name": "Nhà Hàng Phú Mỹ",
+      "category": "Ẩm thực",
+      "area": "Củ Chi",
+      "address": "2054 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh 71621",
+      "description": "Quán tham khảo tại Củ Chi. Cách ghim tham quan 0.648 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 11.1488974,
+      "lng": 106.4617363,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+        "entranceVerified": false
+      },
+      "hours": "07:00-21:00 (Thứ Hai - Chủ Nhật)",
+      "hoursStatus": "user_weekly_claim_reference",
+      "price": 200000,
+      "cost": {
+        "min": 140000,
+        "max": 200000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/nha-hang-phu-my",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "notes": "Cách ghim tham quan 0.648 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "mealService",
+          "visitDuration",
+          "entryConditions",
+          "dietaryOptions",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems"
+        ],
+        "originalFields": {
+          "id": "nha-hang-phu-my-2054-tinh-lo-15",
+          "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+          "name": "Nhà Hàng Phú Mỹ",
+          "address": "2054 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh 71621",
+          "phone": null,
+          "officialUrl": null,
+          "googlePlaceId": "ChIJq7MQr_UzCzERbHy0KzaqugE",
+          "mapsShortUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+          "location": {
+            "lat": 11.1488974,
+            "lng": 106.4617363,
+            "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+            "entranceVerified": false,
+            "status": "published_map_pin_reference"
+          },
+          "distanceToAnchorKm": 0.648,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "lunch",
+            "dinner"
+          ],
+          "openingHours": {
+            "text": "07:00-21:00 (Thứ Hai - Chủ Nhật)",
+            "weekly": {
+              "mon": [
+                "07:00-21:00"
+              ],
+              "tue": [
+                "07:00-21:00"
+              ],
+              "wed": [
+                "07:00-21:00"
+              ],
+              "thu": [
+                "07:00-21:00"
+              ],
+              "fri": [
+                "07:00-21:00"
+              ],
+              "sat": [
+                "07:00-21:00"
+              ],
+              "sun": [
+                "07:00-21:00"
+              ]
+            },
+            "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8"
+          },
+          "sources": [
+            {
+              "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+              "supports": [
+                "location_from_explicit_pin_not_viewport"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_public_redirect_lookup"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/nha-hang-phu-my",
+              "supports": [
+                "identity_address",
+                "meal_types_listing"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_listing_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "operator_confirmation",
+            "mealService",
+            "visitDuration"
+          ],
+          "conflicts": [],
+          "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+          "anchorAssessment": {
+            "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+            "radiusKm": 3,
+            "withinResearchRadius": true,
+            "basis": "great_circle_not_road_distance"
+          },
+          "verification": {
+            "planningReady": false,
+            "coordinateStatus": "reference_not_verified_entrance",
+            "mealStatus": "third_party_listing_explicit",
+            "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+          }
+        }
+      },
+      "mapLabel": "Nhà Hàng Phú Mỹ · vị trí tham khảo",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "cu-chi",
+          "name": "Củ Chi"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 160000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 140000,
+            "max": 200000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 140000,
+            "max": 200000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8"
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "mealEvidence": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            420,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            420,
+            1260
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 140000,
+          "max": 200000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 140000,
+          "max": 200000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "outlying_restaurant",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "distanceToAnchorKm": 0.648,
+      "distanceBasis": "great_circle",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    },
+    {
+      "id": "nha-hang-truong-lac-ap-phu-hoa",
+      "datasetId": "demo-outlying-restaurant-003",
+      "name": "Nhà hàng Trường Lạc",
+      "category": "Ẩm thực",
+      "area": "Củ Chi",
+      "address": "Tổ 1 Trung Lập, Ấp Phú Hòa, An Nhơn Tây, Hồ Chí Minh",
+      "description": "Quán tham khảo tại Củ Chi. Cách ghim tham quan 2.379 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 11.1273933,
+      "lng": 106.4485701,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+        "entranceVerified": false
+      },
+      "hours": "09:00-21:00 (Thứ Hai - Chủ Nhật)",
+      "hoursStatus": "user_weekly_claim_reference",
+      "price": 200000,
+      "cost": {
+        "min": 140000,
+        "max": 200000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/nha-hang-truong-lac",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "notes": "Cách ghim tham quan 2.379 km đường chim bay; chưa phải đường đi thực tế. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "mealService",
+          "visitDuration",
+          "entryConditions",
+          "dietaryOptions",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems"
+        ],
+        "originalFields": {
+          "id": "nha-hang-truong-lac-ap-phu-hoa",
+          "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+          "name": "Nhà hàng Trường Lạc",
+          "address": "Tổ 1 Trung Lập, Ấp Phú Hòa, An Nhơn Tây, Hồ Chí Minh",
+          "phone": "0975 563 473",
+          "officialUrl": null,
+          "googlePlaceId": "ChIJfXBTYAAzCzERwsRkw1bXy_g",
+          "mapsShortUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+          "location": {
+            "lat": 11.1273933,
+            "lng": 106.4485701,
+            "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+            "entranceVerified": false,
+            "status": "published_map_pin_reference"
+          },
+          "distanceToAnchorKm": 2.379,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "lunch",
+            "dinner"
+          ],
+          "openingHours": {
+            "text": "09:00-21:00 (Thứ Hai - Chủ Nhật)",
+            "weekly": {
+              "mon": [
+                "09:00-21:00"
+              ],
+              "tue": [
+                "09:00-21:00"
+              ],
+              "wed": [
+                "09:00-21:00"
+              ],
+              "thu": [
+                "09:00-21:00"
+              ],
+              "fri": [
+                "09:00-21:00"
+              ],
+              "sat": [
+                "09:00-21:00"
+              ],
+              "sun": [
+                "09:00-21:00"
+              ]
+            },
+            "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6"
+          },
+          "sources": [
+            {
+              "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+              "supports": [
+                "location_from_explicit_pin_not_viewport"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_public_redirect_lookup"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/nha-hang-truong-lac",
+              "supports": [
+                "identity_address",
+                "meal_types_listing"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_listing_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "operator_confirmation",
+            "mealService",
+            "visitDuration"
+          ],
+          "conflicts": [],
+          "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+          "anchorAssessment": {
+            "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+            "radiusKm": 3,
+            "withinResearchRadius": true,
+            "basis": "great_circle_not_road_distance"
+          },
+          "verification": {
+            "planningReady": false,
+            "coordinateStatus": "reference_not_verified_entrance",
+            "mealStatus": "third_party_listing_explicit",
+            "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+          }
+        }
+      },
+      "mapLabel": "Nhà hàng Trường Lạc · vị trí tham khảo",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "cu-chi",
+          "name": "Củ Chi"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 160000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 140000,
+            "max": 200000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 140000,
+            "max": 200000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6"
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "mealEvidence": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            540,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            540,
+            1260
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 140000,
+          "max": 200000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 140000,
+          "max": 200000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "outlying_restaurant",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "distanceToAnchorKm": 2.379,
+      "distanceBasis": "great_circle",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    },
+    {
+      "id": "com-tam-ngoc-doan-duong-van-hanh",
+      "datasetId": "demo-outlying-restaurant-004",
+      "name": "Cơm Tấm Ngọc Đoan",
+      "category": "Ẩm thực",
+      "area": "Cần Giờ",
+      "address": "Đường Dương Văn Hạnh, An Thới Đông, Hồ Chí Minh 73312",
+      "description": "Quán tham khảo tại An Thới Đông. Cách ghim tham quan 5.790 km đường chim bay; chưa phải đường đi thực tế. Ngoài phạm vi nghiên cứu 3km quanh Vàm Sát; không dịch ghim để ghép vào cụm. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "tags": [
+        "Món Việt",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.5331673,
+      "lng": 106.7670634,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+        "entranceVerified": false
+      },
+      "hours": "05:00-11:00 (Thứ Hai - Chủ Nhật)",
+      "hoursStatus": "user_weekly_claim_reference",
+      "price": null,
+      "cost": null,
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/com-tam-ngoc-doan",
+          "supports": [
+            "identity_address"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "notes": "Cách ghim tham quan 5.790 km đường chim bay; chưa phải đường đi thực tế. Ngoài phạm vi nghiên cứu 3km quanh Vàm Sát; không dịch ghim để ghép vào cụm. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "mealService",
+          "visitDuration",
+          "entryConditions",
+          "dietaryOptions"
+        ],
+        "originalFields": {
+          "id": "com-tam-ngoc-doan-duong-van-hanh",
+          "anchor": "Khu du lịch sinh thái Vàm Sát, Cần Giờ (10.489441, 106.7958226)",
+          "name": "Cơm Tấm Ngọc Đoan",
+          "address": "Đường Dương Văn Hạnh, An Thới Đông, Hồ Chí Minh 73312",
+          "phone": "0338 816 263",
+          "officialUrl": null,
+          "googlePlaceId": "ChIJWUQu6ps5dTERX6mgonQEYUc",
+          "mapsShortUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+          "location": {
+            "lat": 10.5331673,
+            "lng": 106.7670634,
+            "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+            "entranceVerified": false,
+            "status": "published_map_pin_reference"
+          },
+          "distanceToAnchorKm": 5.79,
+          "distanceBasis": "great_circle",
+          "mealTypes": [],
+          "openingHours": {
+            "text": "05:00-11:00 (Thứ Hai - Chủ Nhật)",
+            "weekly": {
+              "mon": [
+                "05:00-11:00"
+              ],
+              "tue": [
+                "05:00-11:00"
+              ],
+              "wed": [
+                "05:00-11:00"
+              ],
+              "thu": [
+                "05:00-11:00"
+              ],
+              "fri": [
+                "05:00-11:00"
+              ],
+              "sat": [
+                "05:00-11:00"
+              ],
+              "sun": [
+                "05:00-11:00"
+              ]
+            },
+            "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8"
+          },
+          "sources": [
+            {
+              "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+              "supports": [
+                "location_from_explicit_pin_not_viewport"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_public_redirect_lookup"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/com-tam-ngoc-doan",
+              "supports": [
+                "identity_address"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_listing_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "operator_confirmation",
+            "mealService",
+            "visitDuration",
+            "mealTypes"
+          ],
+          "conflicts": [],
+          "mealBasis": "Chưa thấy nguồn nêu bữa phục vụ; không suy ra ăn sáng từ giờ 05:00-11:00 hoặc món cơm tấm.",
+          "anchorAssessment": {
+            "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+            "radiusKm": 3,
+            "withinResearchRadius": false,
+            "basis": "great_circle_not_road_distance"
+          },
+          "verification": {
+            "planningReady": false,
+            "coordinateStatus": "reference_not_verified_entrance",
+            "mealStatus": "unknown",
+            "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+          }
+        }
+      },
+      "mapLabel": "Cơm Tấm Ngọc Đoan · ngoài phạm vi 3km quanh Vàm Sát",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "can-gio",
+          "name": "Cần Giờ"
+        },
+        "duration": {
+          "minMinutes": 25,
+          "suggestedMinutes": 60,
+          "maxMinutes": 60,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [],
+        "mealTypes": [],
+        "mealService": {
+          "weekly": {
+            "mon": {},
+            "tue": {},
+            "wed": {},
+            "thu": {},
+            "fri": {},
+            "sat": {},
+            "sun": {}
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {},
+        "visitDuration": {
+          "byMeal": {},
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8"
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": false,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "mealEvidence": "Chưa thấy nguồn nêu bữa phục vụ; không suy ra ăn sáng từ giờ 05:00-11:00 hoặc món cơm tấm.",
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            300,
+            660
+          ]
+        ],
+        "1": [
+          [
+            300,
+            660
+          ]
+        ],
+        "2": [
+          [
+            300,
+            660
+          ]
+        ],
+        "3": [
+          [
+            300,
+            660
+          ]
+        ],
+        "4": [
+          [
+            300,
+            660
+          ]
+        ],
+        "5": [
+          [
+            300,
+            660
+          ]
+        ],
+        "6": [
+          [
+            300,
+            660
+          ]
+        ]
+      },
+      "mealWeekly": {},
+      "mealTypes": [],
+      "mealBudgets": {},
+      "mealDurations": {},
+      "demoKind": "outlying_restaurant",
+      "anchorAssessment": {
+        "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+        "radiusKm": 3,
+        "withinResearchRadius": false,
+        "basis": "great_circle_not_road_distance"
+      },
+      "distanceToAnchorKm": 5.79,
+      "distanceBasis": "great_circle",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": false
+      },
+      "planningPending": "Chưa có dữ liệu bữa phục vụ và dự toán bữa; chỉ xem thông tin, chưa tự thêm vào lịch."
+    },
+    {
+      "id": "my-hien-quan-ly-hoa-hiep",
+      "datasetId": "demo-outlying-restaurant-005",
+      "name": "Mỹ Hiền Quán",
+      "category": "Ẩm thực",
+      "area": "Cần Giờ",
+      "address": "Ấp Lý Hòa Hiệp, An Thới Đông, Hồ Chí Minh",
+      "description": "Quán tham khảo tại An Thới Đông. Cách ghim tham quan 7.056 km đường chim bay; chưa phải đường đi thực tế. Ngoài phạm vi nghiên cứu 3km quanh Vàm Sát; không dịch ghim để ghép vào cụm. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.5385609,
+      "lng": 106.7549642,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "Published listing",
+        "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+        "entranceVerified": false
+      },
+      "hours": "Thứ Hai: 07:00-17:00; Thứ Ba: 09:00-17:00; Thứ Tư - Chủ Nhật: 07:00-16:30",
+      "hoursStatus": "user_weekly_claim_reference",
+      "price": 250000,
+      "cost": {
+        "min": 190000,
+        "max": 250000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/my-hien-quan",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "notes": "Cách ghim tham quan 7.056 km đường chim bay; chưa phải đường đi thực tế. Ngoài phạm vi nghiên cứu 3km quanh Vàm Sát; không dịch ghim để ghép vào cụm. Giờ là snapshot cần hỏi lại cơ sở; khung bữa và chi phí được đặt để thử lịch khi đủ bằng chứng loại bữa. Không phải báo giá hoặc đặt bàn.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "mealService",
+          "visitDuration",
+          "entryConditions",
+          "dietaryOptions",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems"
+        ],
+        "originalFields": {
+          "id": "my-hien-quan-ly-hoa-hiep",
+          "anchor": "Khu du lịch sinh thái Vàm Sát, Cần Giờ (10.489441, 106.7958226)",
+          "name": "Mỹ Hiền Quán",
+          "address": "Ấp Lý Hòa Hiệp, An Thới Đông, Hồ Chí Minh",
+          "phone": "0866 065 116",
+          "officialUrl": "https://www.facebook.com/M%E1%BB%B9-Hi%E1%BB%81n-Qu%C3%A1n-104014724423307/",
+          "googlePlaceId": "ChIJaXCv31s5dTERsu8aYq1QyqU",
+          "mapsShortUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+          "location": {
+            "lat": 10.5385609,
+            "lng": 106.7549642,
+            "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+            "entranceVerified": false,
+            "status": "published_map_pin_reference"
+          },
+          "distanceToAnchorKm": 7.056,
+          "distanceBasis": "great_circle",
+          "mealTypes": [
+            "breakfast",
+            "lunch"
+          ],
+          "openingHours": {
+            "text": "Thứ Hai: 07:00-17:00; Thứ Ba: 09:00-17:00; Thứ Tư - Chủ Nhật: 07:00-16:30",
+            "weekly": {
+              "mon": [
+                "07:00-17:00"
+              ],
+              "tue": [
+                "09:00-17:00"
+              ],
+              "wed": [
+                "07:00-16:30"
+              ],
+              "thu": [
+                "07:00-16:30"
+              ],
+              "fri": [
+                "07:00-16:30"
+              ],
+              "sat": [
+                "07:00-16:30"
+              ],
+              "sun": [
+                "07:00-16:30"
+              ]
+            },
+            "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7"
+          },
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": false,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7"
+          },
+          "sources": [
+            {
+              "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+              "supports": [
+                "identity",
+                "address",
+                "openingHours",
+                "officialUrl"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+              "supports": [
+                "location_from_explicit_pin_not_viewport"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_public_redirect_lookup"
+            },
+            {
+              "url": "https://queolua.vn/dia-diem/my-hien-quan",
+              "supports": [
+                "identity_address",
+                "meal_types_listing"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_listing_lookup"
+            }
+          ],
+          "missingFields": [
+            "menuItems",
+            "priceRangePerPerson",
+            "operator_confirmation",
+            "mealService",
+            "visitDuration"
+          ],
+          "conflicts": [],
+          "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+          "anchorAssessment": {
+            "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+            "radiusKm": 3,
+            "withinResearchRadius": false,
+            "basis": "great_circle_not_road_distance"
+          },
+          "verification": {
+            "planningReady": false,
+            "coordinateStatus": "reference_not_verified_entrance",
+            "mealStatus": "third_party_listing_explicit",
+            "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+          }
+        }
+      },
+      "mapLabel": "Mỹ Hiền Quán · ngoài phạm vi 3km quanh Vàm Sát",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "can-gio",
+          "name": "Cần Giờ"
+        },
+        "duration": {
+          "minMinutes": 25,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 210000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "breakfast",
+          "lunch"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "tue": {
+              "breakfast": [
+                "09:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "wed": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "thu": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "fri": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sat": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sun": {
+              "breakfast": [
+                "07:00-10:00"
+              ],
+              "lunch": [
+                "11:00-14:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "breakfast": {
+            "min": 190000,
+            "max": 250000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "lunch": {
+            "min": 190000,
+            "max": 250000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "breakfast": {
+              "min": 25,
+              "recommended": 40,
+              "max": 90
+            },
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": false,
+          "requiresAdmission": false,
+          "reentryAllowed": null,
+          "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7"
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 0,
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "mealEvidence": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "1": [
+          [
+            540,
+            1020
+          ]
+        ],
+        "2": [
+          [
+            420,
+            990
+          ]
+        ],
+        "3": [
+          [
+            420,
+            990
+          ]
+        ],
+        "4": [
+          [
+            420,
+            990
+          ]
+        ],
+        "5": [
+          [
+            420,
+            990
+          ]
+        ],
+        "6": [
+          [
+            420,
+            990
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "breakfast": {
+          "0": [
+            [
+              420,
+              600
+            ]
+          ],
+          "1": [
+            [
+              540,
+              600
+            ]
+          ],
+          "2": [
+            [
+              420,
+              600
+            ]
+          ],
+          "3": [
+            [
+              420,
+              600
+            ]
+          ],
+          "4": [
+            [
+              420,
+              600
+            ]
+          ],
+          "5": [
+            [
+              420,
+              600
+            ]
+          ],
+          "6": [
+            [
+              420,
+              600
+            ]
+          ]
+        },
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "mealBudgets": {
+        "breakfast": {
+          "min": 190000,
+          "max": 250000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "lunch": {
+          "min": 190000,
+          "max": 250000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "breakfast": {
+          "min": 25,
+          "recommended": 40,
+          "max": 90
+        },
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "outlying_restaurant",
+      "anchorAssessment": {
+        "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+        "radiusKm": 3,
+        "withinResearchRadius": false,
+        "basis": "great_circle_not_road_distance"
+      },
+      "distanceToAnchorKm": 7.056,
+      "distanceBasis": "great_circle",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1305 @@
+{
+  "version": "resort-restaurants-demo-1.0.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "notice": "3 nhà hàng trong khu có ghim/giá/giờ đặt để thử lịch; chưa có bữa sáng. Chi phí vào khu là dự trù, không phải báo giá.",
+  "places": [
+    {
+      "id": "nha-hang-ben-duoc-dia-dao-cu-chi",
+      "datasetId": "demo-resort-restaurant-001",
+      "name": "Nhà hàng Bến Dược",
+      "category": "Ẩm thực",
+      "area": "Củ Chi",
+      "address": "Khu Di tích Lịch sử Địa đạo Củ Chi, Xã Phú Mỹ Hưng, Huyện Củ Chi, TP.HCM",
+      "description": "Bữa ăn dự kiến tại khu du lịch; giờ, giá và ghim do ứng dụng đặt cho bản trải nghiệm. Cần liên hệ cơ sở trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 11.1433728,
+      "lng": 106.4633307,
+      "locationStatus": "simulated",
+      "isSimulatedLocation": true,
+      "coordinateSource": {
+        "provider": "Demo fixture",
+        "url": null,
+        "entranceVerified": false
+      },
+      "hours": "07:00-17:00 · T2–CN (dùng thử)",
+      "hoursStatus": "simulated",
+      "price": 110000,
+      "cost": {
+        "min": 60000,
+        "max": 110000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://government.s3-hn-2.cloud.cmctelecom.vn/tenantdautieng/attachments/calendar/01JG710NYJMPZEXVHWPJ86322W.pdf",
+          "supports": [
+            "identity_historical_reference",
+            "site_context"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "location",
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions"
+        ],
+        "originalFields": {
+          "id": "nha-hang-ben-duoc-dia-dao-cu-chi",
+          "name": "Nhà hàng Bến Dược",
+          "address": "Khu Di tích Lịch sử Địa đạo Củ Chi, Xã Phú Mỹ Hưng, Huyện Củ Chi, TP.HCM",
+          "officialUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch"
+          ],
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "sourceUrl": null
+          },
+          "mealService": null,
+          "menuItems": [
+            {
+              "name": "Canh chua lá giang",
+              "price": null,
+              "currency": "VND",
+              "unit": "phần",
+              "sourceUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": null,
+            "requiresAdmission": null,
+            "reentryAllowed": null,
+            "sourceUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html"
+          },
+          "sources": [
+            {
+              "url": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html",
+              "supports": [
+                "identity",
+                "officialUrl",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://government.s3-hn-2.cloud.cmctelecom.vn/tenantdautieng/attachments/calendar/01JG710NYJMPZEXVHWPJ86322W.pdf",
+              "supports": [
+                "identity_historical_reference",
+                "site_context"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "address",
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.text",
+            "openingHours.weekly",
+            "menuItems[0].price",
+            "priceRangePerPerson",
+            "access.insideAttraction",
+            "access.requiresAdmission",
+            "access.reentryAllowed"
+          ],
+          "conflicts": [],
+          "verification": {
+            "reviewedAt": "2026-12-14",
+            "planningReady": false,
+            "disposition": "new_candidate",
+            "coordinateStatus": "pending_no_matching_restaurant_pin",
+            "notice": "Kết quả Photon không khớp nhà hàng đã bị loại. Hồ sơ nghiên cứu giữ tọa độ null; fixture riêng có thể đặt ghim gần khu theo yêu cầu dùng thử, không gán nguồn thật cho tọa độ đó."
+          }
+        }
+      },
+      "mapLabel": "Nhà hàng Bến Dược · tọa độ dự kiến cho bản trải nghiệm",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "cu-chi",
+          "name": "Củ Chi"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 80000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 60000,
+            "max": 110000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": true,
+          "requiresAdmission": true,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Giả định dự trù chi phí vào khu; không xác nhận chính sách thực tế."
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 100000,
+          "admissionReservePerPerson": 100000,
+          "parentPlaceId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+          "currency": "VND",
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Dự trù vào khu khi không có điểm tham quan cha cùng ngày; không phải giá vé được xác nhận."
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "menuObservations": [
+          {
+            "name": "Canh chua lá giang",
+            "price": null,
+            "currency": "VND",
+            "unit": "phần",
+            "sourceUrl": "http://diadaocuchi.com.vn/nha-hang-ben-duoc-33.html"
+          }
+        ]
+      },
+      "weekly": {
+        "0": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "1": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "2": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "3": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "4": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "5": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "6": [
+          [
+            420,
+            1020
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 60000,
+          "max": 110000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "resort_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    },
+    {
+      "id": "nha-hang-vam-sat-ecopark",
+      "datasetId": "demo-resort-restaurant-002",
+      "name": "Nhà hàng Vàm Sát Ecopark",
+      "category": "Ẩm thực",
+      "area": "Cần Giờ",
+      "address": "Tiểu khu 15A, Xã Lý Nhơn, Huyện Cần Giờ, TP.HCM",
+      "description": "Bữa ăn dự kiến tại khu du lịch; giờ, giá và ghim do ứng dụng đặt cho bản trải nghiệm. Cần liên hệ cơ sở trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.489561,
+      "lng": 106.7959426,
+      "locationStatus": "simulated",
+      "isSimulatedLocation": true,
+      "coordinateSource": {
+        "provider": "Demo fixture",
+        "url": null,
+        "entranceVerified": false
+      },
+      "hours": "07:30-17:00 · T2–CN (dùng thử)",
+      "hoursStatus": "simulated",
+      "price": 180000,
+      "cost": {
+        "min": 130000,
+        "max": 180000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://vamsat.vn/category/dac-san/",
+          "supports": [
+            "identity",
+            "inside_attraction",
+            "menu_names"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "location",
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions"
+        ],
+        "originalFields": {
+          "id": "nha-hang-vam-sat-ecopark",
+          "name": "Nhà hàng Vàm Sát Ecopark",
+          "address": "Tiểu khu 15A, Xã Lý Nhơn, Huyện Cần Giờ, TP.HCM",
+          "officialUrl": "https://vamsat.vn/category/dac-san/",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch"
+          ],
+          "openingHours": {
+            "text": "07:30-17:00 (ghi nhận Thứ Hai trên trang đặc sản)",
+            "weekly": null,
+            "sourceUrl": "https://vamsat.vn/category/dac-san/"
+          },
+          "mealService": null,
+          "menuItems": [
+            {
+              "name": "Nia hải sản tự nhiên",
+              "price": null,
+              "currency": "VND",
+              "unit": "nia",
+              "sourceUrl": "https://vamsat.vn/category/dac-san/"
+            }
+          ],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": true,
+            "requiresAdmission": null,
+            "reentryAllowed": null,
+            "sourceUrl": "https://vamsat.vn/category/dac-san/"
+          },
+          "sources": [
+            {
+              "url": "https://vamsat.vn/category/dac-san/",
+              "supports": [
+                "identity",
+                "officialUrl",
+                "openingHours",
+                "menuItems"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://vamsat.vn/category/dac-san/",
+              "supports": [
+                "identity",
+                "inside_attraction",
+                "menu_names"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.weekly",
+            "menuItems[0].price",
+            "priceRangePerPerson",
+            "access.requiresAdmission",
+            "access.reentryAllowed"
+          ],
+          "conflicts": [],
+          "verification": {
+            "reviewedAt": "2026-12-14",
+            "planningReady": false,
+            "disposition": "new_candidate",
+            "coordinateStatus": "pending_no_matching_restaurant_pin",
+            "notice": "Kết quả Photon không khớp nhà hàng đã bị loại. Hồ sơ nghiên cứu giữ tọa độ null; fixture riêng có thể đặt ghim gần khu theo yêu cầu dùng thử, không gán nguồn thật cho tọa độ đó."
+          }
+        }
+      },
+      "mapLabel": "Nhà hàng Vàm Sát Ecopark · tọa độ dự kiến cho bản trải nghiệm",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "can-gio",
+          "name": "Cần Giờ"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 150000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 130000,
+            "max": 180000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": true,
+          "requiresAdmission": true,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Giả định dự trù chi phí vào khu; không xác nhận chính sách thực tế."
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 60000,
+          "admissionReservePerPerson": 60000,
+          "parentPlaceId": "khu-du-lich-sinh-thai-vam-sat",
+          "currency": "VND",
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Dự trù vào khu khi không có điểm tham quan cha cùng ngày; không phải giá vé được xác nhận."
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "menuObservations": [
+          {
+            "name": "Nia hải sản tự nhiên",
+            "price": null,
+            "currency": "VND",
+            "unit": "nia",
+            "sourceUrl": "https://vamsat.vn/category/dac-san/"
+          }
+        ]
+      },
+      "weekly": {
+        "0": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "1": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "2": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "3": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "4": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "5": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "6": [
+          [
+            450,
+            1020
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 130000,
+          "max": 180000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "resort_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    },
+    {
+      "id": "he-thong-nha-hang-kdl-van-thanh",
+      "datasetId": "demo-resort-restaurant-003",
+      "name": "Hệ thống nhà hàng KDL Văn Thánh",
+      "category": "Ẩm thực",
+      "area": "Bình Thạnh",
+      "address": "48/10 Điện Biên Phủ, Phường Thạnh Mỹ Tây, TP.HCM",
+      "description": "Bữa ăn dự kiến tại khu du lịch; giờ, giá và ghim do ứng dụng đặt cho bản trải nghiệm. Cần liên hệ cơ sở trước khi đi.",
+      "tags": [
+        "Món Việt",
+        "Suất ăn gợi ý (bản trải nghiệm)",
+        "Quán ăn demo"
+      ],
+      "aliases": [],
+      "photoSpot": false,
+      "isStay": false,
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "lat": 10.7977283,
+      "lng": 106.7157351,
+      "locationStatus": "simulated",
+      "isSimulatedLocation": true,
+      "coordinateSource": {
+        "provider": "Demo fixture",
+        "url": null,
+        "entranceVerified": false
+      },
+      "hours": "10:00-22:00 · T2–CN (dùng thử)",
+      "hoursStatus": "simulated",
+      "price": 160000,
+      "cost": {
+        "min": 110000,
+        "max": 160000,
+        "currency": "VND",
+        "unit": "person_per_meal",
+        "isSimulated": true,
+        "sourceUrl": null,
+        "label": "Ngân sách giả lập/người/bữa",
+        "status": "simulated"
+      },
+      "minutes": 60,
+      "durationStatus": "simulated",
+      "checkedAt": "2026-12-13",
+      "sources": [
+        {
+          "url": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+          "supports": [
+            "identity",
+            "restaurant_system_not_single_hall"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "notes": "Dữ liệu dùng thử; không phải báo giá, menu hoặc dịch vụ được xác nhận của quán.",
+      "isDemo": true,
+      "demo": {
+        "enabled": true,
+        "badge": "Thông tin tham khảo · chưa xác minh",
+        "simulatedFields": [
+          "location",
+          "openingHours",
+          "mealService",
+          "visitDuration",
+          "budgetByMeal",
+          "priceRangePerPerson",
+          "menuItems",
+          "access",
+          "entryConditions",
+          "dietaryOptions"
+        ],
+        "originalFields": {
+          "id": "he-thong-nha-hang-kdl-van-thanh",
+          "name": "Hệ thống nhà hàng KDL Văn Thánh",
+          "address": "48/10 Điện Biên Phủ, Phường Thạnh Mỹ Tây, TP.HCM",
+          "officialUrl": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+          "location": {
+            "lat": null,
+            "lng": null,
+            "sourceUrl": null,
+            "entranceVerified": false
+          },
+          "distanceToAnchorKm": null,
+          "distanceBasis": null,
+          "mealTypes": [
+            "lunch",
+            "dinner"
+          ],
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "sourceUrl": null
+          },
+          "mealService": null,
+          "menuItems": [],
+          "priceRangePerPerson": null,
+          "access": {
+            "insideAttraction": true,
+            "requiresAdmission": false,
+            "reentryAllowed": null,
+            "sourceUrl": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/"
+          },
+          "sources": [
+            {
+              "url": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+              "supports": [
+                "identity",
+                "address",
+                "officialUrl"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "user_supplied_claim_unverified"
+            },
+            {
+              "url": "https://binhquoi.vn/restaurent/he-thong-nha-hang-kdl-van-thanh/",
+              "supports": [
+                "identity",
+                "restaurant_system_not_single_hall"
+              ],
+              "checkedAt": "2026-12-14",
+              "provenance": "independent_lookup"
+            }
+          ],
+          "missingFields": [
+            "location.lat",
+            "location.lng",
+            "distanceToAnchorKm",
+            "openingHours.text",
+            "openingHours.weekly",
+            "menuItems",
+            "priceRangePerPerson",
+            "access.reentryAllowed"
+          ],
+          "conflicts": [],
+          "verification": {
+            "reviewedAt": "2026-12-14",
+            "planningReady": false,
+            "disposition": "new_candidate",
+            "coordinateStatus": "pending_no_matching_restaurant_pin",
+            "notice": "Kết quả Photon không khớp nhà hàng đã bị loại. Hồ sơ nghiên cứu giữ tọa độ null; fixture riêng có thể đặt ghim gần khu theo yêu cầu dùng thử, không gán nguồn thật cho tọa độ đó."
+          }
+        }
+      },
+      "mapLabel": "Hệ thống nhà hàng KDL Văn Thánh · tọa độ dự kiến cho bản trải nghiệm",
+      "activity": {
+        "kind": "meal",
+        "experienceTypes": [
+          "Ăn uống"
+        ],
+        "primaryExperience": "Ăn uống",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "duration": {
+          "minMinutes": 45,
+          "suggestedMinutes": 60,
+          "maxMinutes": 90,
+          "classification": "short",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 0,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Thời lượng ăn giả lập, không xác nhận dịch vụ thực tế."
+      },
+      "restaurant": {
+        "menuItems": [
+          {
+            "name": "Suất ăn gợi ý (bản trải nghiệm)",
+            "price": 130000,
+            "currency": "VND",
+            "unit": "suất",
+            "isSimulated": true,
+            "priceIsSimulated": true,
+            "sourceUrl": null
+          }
+        ],
+        "mealTypes": [
+          "lunch",
+          "dinner"
+        ],
+        "mealService": {
+          "weekly": {
+            "mon": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "tue": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "wed": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "thu": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "fri": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sat": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            },
+            "sun": {
+              "lunch": [
+                "11:00-14:00"
+              ],
+              "dinner": [
+                "17:00-21:00"
+              ]
+            }
+          },
+          "isSimulated": true
+        },
+        "budgetByMeal": {
+          "lunch": {
+            "min": 110000,
+            "max": 160000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          },
+          "dinner": {
+            "min": 110000,
+            "max": 160000,
+            "currency": "VND",
+            "unit": "person_per_meal",
+            "isSimulated": true
+          }
+        },
+        "visitDuration": {
+          "byMeal": {
+            "lunch": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            },
+            "dinner": {
+              "min": 45,
+              "recommended": 60,
+              "max": 90
+            }
+          },
+          "isSimulated": true
+        },
+        "access": {
+          "insideAttraction": true,
+          "requiresAdmission": true,
+          "reentryAllowed": null,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Giả định dự trù chi phí vào khu; không xác nhận chính sách thực tế."
+        },
+        "entryConditions": {
+          "entranceFeePerPerson": 50000,
+          "admissionReservePerPerson": 50000,
+          "parentPlaceId": "khu-du-lich-van-thanh",
+          "currency": "VND",
+          "reservationRequired": false,
+          "reservationRecommended": true,
+          "isSimulated": true,
+          "sourceUrl": null,
+          "notice": "Dự trù vào khu khi không có điểm tham quan cha cùng ngày; không phải giá vé được xác nhận."
+        },
+        "dietaryOptions": {
+          "vegetarianAvailable": false,
+          "isSimulated": true
+        },
+        "allergenInfo": {
+          "status": "unknown",
+          "notice": "Cần hỏi cơ sở."
+        },
+        "menuObservations": []
+      },
+      "weekly": {
+        "0": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "1": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "2": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "3": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "4": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "5": [
+          [
+            600,
+            1320
+          ]
+        ],
+        "6": [
+          [
+            600,
+            1320
+          ]
+        ]
+      },
+      "mealWeekly": {
+        "lunch": {
+          "0": [
+            [
+              660,
+              840
+            ]
+          ],
+          "1": [
+            [
+              660,
+              840
+            ]
+          ],
+          "2": [
+            [
+              660,
+              840
+            ]
+          ],
+          "3": [
+            [
+              660,
+              840
+            ]
+          ],
+          "4": [
+            [
+              660,
+              840
+            ]
+          ],
+          "5": [
+            [
+              660,
+              840
+            ]
+          ],
+          "6": [
+            [
+              660,
+              840
+            ]
+          ]
+        },
+        "dinner": {
+          "0": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "1": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "2": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "3": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "4": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "5": [
+            [
+              1020,
+              1260
+            ]
+          ],
+          "6": [
+            [
+              1020,
+              1260
+            ]
+          ]
+        }
+      },
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "mealBudgets": {
+        "lunch": {
+          "min": 110000,
+          "max": 160000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        },
+        "dinner": {
+          "min": 110000,
+          "max": 160000,
+          "currency": "VND",
+          "unit": "person_per_meal",
+          "isSimulated": true
+        }
+      },
+      "mealDurations": {
+        "lunch": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        },
+        "dinner": {
+          "min": 45,
+          "recommended": 60,
+          "max": 90
+        }
+      },
+      "demoKind": "resort_restaurant",
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      }
+    }
+  ]
+}

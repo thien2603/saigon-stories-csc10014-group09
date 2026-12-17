@@ -1,0 +1,76 @@
+import { openVariation } from './travel-helpers.js';
+import { test, expect } from '@playwright/test';
+
+test.setTimeout(120000);
+test.beforeEach(async ({page}) => {
+  await page.route('https://tile.openstreetmap.org/**',(route)=>route.abort());
+});
+
+test('dish, meal and budget search shows demo labels on cards, map and details',async ({page}, info)=>{
+  const errors=[];page.on('pageerror',(e)=>errors.push(e.message));
+  await page.goto('/#/explore');
+  await page.getByRole('textbox',{name:'Tìm địa điểm'}).fill('bun bo');
+  await page.locator('[name="meal"]').selectOption('breakfast');
+  await page.locator('[name="maxBudget"]').selectOption('100000');
+  await page.getByRole('button',{name:'Tìm kiếm',exact:true}).click();
+  expect(await page.locator('.place-card').count()).toBeGreaterThan(0);
+  await expect(page.locator('.place-card').first()).toContainText('dự kiến');
+  await page.getByRole('button',{name:'Xem bản đồ',exact:true}).click();
+  expect(await page.locator('.travel-marker').count()).toBe(await page.locator('.place-card').count());
+  await page.screenshot({path:info.outputPath('restaurant-search-desktop.png')});
+  await page.setViewportSize({width:390,height:844});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto('/#/places/suoi-tien-food-station-120-xa-lo-ha-noi');
+  await expect(page.locator('main h1')).toContainText('Food Station');
+  await expect(page.locator('.restaurant-demo-info')).toContainText('Ăn sáng');
+  await expect(page.locator('.restaurant-demo-info')).toContainText('dự kiến');
+  await expect(page.locator('.detail-top .demo-data-badge')).toHaveCount(0);
+  expect(await page.locator('[title*="vị trí ước tính"]').count()).toBeGreaterThan(0);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await page.screenshot({path:info.outputPath('restaurant-detail-mobile.png')});
+  expect(errors).toEqual([]);
+});
+
+test('full-day Suoi Tien generates real route requests with labeled demo breakfast and dinner',async ({page},info)=>{
+  await openVariation(page);
+  await page.locator('[name="dayCount"]').selectOption('1');
+  await page.locator('[name="startDate"]').fill('2026-12-14');
+  await page.locator('[name="startTime"]').fill('08:00');
+  await page.locator('[name="endTime"]').fill('21:00');
+  await page.locator('[name="originLat"]').fill('10.8618947');
+  await page.locator('[name="originLng"]').fill('106.8025939');
+  await page.locator('[name="dailyKm"]').fill('8');
+  await page.locator('[name="totalKm"]').fill('8');
+  await page.locator('[name="budget"]').fill('2000000');
+  await page.locator('[name="allowUnknownPrices"]').check();
+  await page.locator('[name="mealStart:breakfast"]').fill('08:00');
+  await page.locator('[name="mealEnd:breakfast"]').fill('09:30');
+  await page.locator('[name="mealVenue:breakfast"]').selectOption('nearby');
+  await page.locator('[name="mealVenue:lunch"]').selectOption('provided');
+  await page.locator('[name="mealEnd:dinner"]').fill('20:00');
+  await page.locator('[name="mealVenue:dinner"]').selectOption('nearby');
+  await page.locator('[name="restEnabled"]').uncheck();
+  const activity=page.locator('details').filter({has:page.locator('[name="activityPlaceIds"]')});
+  await activity.locator('summary').click();
+  await page.locator('[name="activityPlaceIds"][value="suoi-tien"]').check();
+  await page.locator('[name="activityDuration:suoi-tien"]').selectOption('420');
+  const response=page.waitForResponse(r=>r.url().endsWith('/travel/plans')&&r.request().method()==='POST');
+  await page.getByRole('button',{name:'Tạo lịch trình',exact:true}).click();
+  const reply=await response; const data=await reply.json();
+  expect(data.trip,JSON.stringify(data)).toBeTruthy();
+  await expect(page).toHaveURL(/\/itinerary$/);
+  const summary=data.trip.planning.summary,day=summary.days[0];
+  expect(summary.violations).toEqual([]);
+  expect(summary.km).toBeLessThanOrEqual(8);
+  expect(summary.cost).toBeLessThanOrEqual(2000000);
+  expect(day.stops.filter(s=>s.mealType).map(s=>s.mealType).sort()).toEqual(['breakfast','dinner']);
+  expect(day.discovery.mainVisits).toBe(1);
+  expect(day.stops.filter(s=>s.isDemo).length).toBeGreaterThan(0);
+  expect(day.legs.every(l=>l.geometry?.length>=2)).toBe(true);
+  await expect(page.locator('.stop-card .demo-data-badge')).toHaveCount(0);
+  await expect(page.locator('.planning-report')).not.toContainText('giả lập');
+  await expect(page.locator('.travel-cluster-boundary')).toHaveCount(1);
+  await page.screenshot({path:info.outputPath('suoi-tien-demo-itinerary.png')});
+  await page.reload();
+  await expect(page.locator('.stop-card .demo-data-badge')).toHaveCount(0);
+});

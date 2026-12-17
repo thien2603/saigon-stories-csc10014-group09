@@ -1,0 +1,561 @@
+{
+  "scope": "TP.HCM",
+  "researchedAt": "2026-12-14",
+  "inputNote": "Chép từ hai tin nhắn JSON inline; chuẩn hóa https\\://, www\\. và dấu phân cách cuối bản ghi. Đây là bản đầu vào đã chuẩn hóa, không tuyên bố nguyên byte tin nhắn.",
+  "restaurants": [
+    {
+      "id": "lau-de-duc-cuong-2-1988-tinh-lo-15",
+      "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+      "name": "Lẩu Dê Đức Cường 2",
+      "address": "1988 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh",
+      "phone": null,
+      "officialUrl": null,
+      "googlePlaceId": "ChIJK2l5MpszCzERGGnmAMUqQW0",
+      "mapsShortUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+      "location": {
+        "lat": 11.1450056,
+        "lng": 106.4669071,
+        "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+        "entranceVerified": false,
+        "status": "published_map_pin_reference"
+      },
+      "distanceToAnchorKm": 0.448,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "openingHours": {
+        "text": "24 giờ (Thứ Hai - Chủ Nhật)",
+        "weekly": {
+          "mon": [
+            "00:00-24:00"
+          ],
+          "tue": [
+            "00:00-24:00"
+          ],
+          "wed": [
+            "00:00-24:00"
+          ],
+          "thu": [
+            "00:00-24:00"
+          ],
+          "fri": [
+            "00:00-24:00"
+          ],
+          "sat": [
+            "00:00-24:00"
+          ],
+          "sun": [
+            "00:00-24:00"
+          ]
+        },
+        "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false,
+        "reentryAllowed": null,
+        "sourceUrl": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8"
+      },
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://maps.app.goo.gl/dWC25pkBjezYNvKW8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/lau-de-duc-cuong-2",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "operator_confirmation",
+        "mealService",
+        "visitDuration"
+      ],
+      "conflicts": [],
+      "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "verification": {
+        "planningReady": false,
+        "coordinateStatus": "reference_not_verified_entrance",
+        "mealStatus": "third_party_listing_explicit",
+        "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+      }
+    },
+    {
+      "id": "nha-hang-phu-my-2054-tinh-lo-15",
+      "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+      "name": "Nhà Hàng Phú Mỹ",
+      "address": "2054 Đ. Tỉnh Lộ 15, Phú Hiệp, An Nhơn Tây, Hồ Chí Minh 71621",
+      "phone": null,
+      "officialUrl": null,
+      "googlePlaceId": "ChIJq7MQr_UzCzERbHy0KzaqugE",
+      "mapsShortUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+      "location": {
+        "lat": 11.1488974,
+        "lng": 106.4617363,
+        "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+        "entranceVerified": false,
+        "status": "published_map_pin_reference"
+      },
+      "distanceToAnchorKm": 0.648,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "openingHours": {
+        "text": "07:00-21:00 (Thứ Hai - Chủ Nhật)",
+        "weekly": {
+          "mon": [
+            "07:00-21:00"
+          ],
+          "tue": [
+            "07:00-21:00"
+          ],
+          "wed": [
+            "07:00-21:00"
+          ],
+          "thu": [
+            "07:00-21:00"
+          ],
+          "fri": [
+            "07:00-21:00"
+          ],
+          "sat": [
+            "07:00-21:00"
+          ],
+          "sun": [
+            "07:00-21:00"
+          ]
+        },
+        "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false,
+        "reentryAllowed": null,
+        "sourceUrl": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8"
+      },
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://maps.app.goo.gl/5FGb9Zn5KLWwAggu8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/nha-hang-phu-my",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "operator_confirmation",
+        "mealService",
+        "visitDuration"
+      ],
+      "conflicts": [],
+      "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "verification": {
+        "planningReady": false,
+        "coordinateStatus": "reference_not_verified_entrance",
+        "mealStatus": "third_party_listing_explicit",
+        "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+      }
+    },
+    {
+      "id": "nha-hang-truong-lac-ap-phu-hoa",
+      "anchor": "Địa đạo Bến Dược, Củ Chi (11.1432528, 106.4632107)",
+      "name": "Nhà hàng Trường Lạc",
+      "address": "Tổ 1 Trung Lập, Ấp Phú Hòa, An Nhơn Tây, Hồ Chí Minh",
+      "phone": "0975 563 473",
+      "officialUrl": null,
+      "googlePlaceId": "ChIJfXBTYAAzCzERwsRkw1bXy_g",
+      "mapsShortUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+      "location": {
+        "lat": 11.1273933,
+        "lng": 106.4485701,
+        "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+        "entranceVerified": false,
+        "status": "published_map_pin_reference"
+      },
+      "distanceToAnchorKm": 2.379,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "openingHours": {
+        "text": "09:00-21:00 (Thứ Hai - Chủ Nhật)",
+        "weekly": {
+          "mon": [
+            "09:00-21:00"
+          ],
+          "tue": [
+            "09:00-21:00"
+          ],
+          "wed": [
+            "09:00-21:00"
+          ],
+          "thu": [
+            "09:00-21:00"
+          ],
+          "fri": [
+            "09:00-21:00"
+          ],
+          "sat": [
+            "09:00-21:00"
+          ],
+          "sun": [
+            "09:00-21:00"
+          ]
+        },
+        "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false,
+        "reentryAllowed": null,
+        "sourceUrl": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6"
+      },
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://maps.app.goo.gl/37LcSdpNm5Jv6K1Z6",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/nha-hang-truong-lac",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "operator_confirmation",
+        "mealService",
+        "visitDuration"
+      ],
+      "conflicts": [],
+      "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+      "anchorAssessment": {
+        "anchorId": "khu-di-tich-lich-su-dia-dao-cu-chi",
+        "radiusKm": 3,
+        "withinResearchRadius": true,
+        "basis": "great_circle_not_road_distance"
+      },
+      "verification": {
+        "planningReady": false,
+        "coordinateStatus": "reference_not_verified_entrance",
+        "mealStatus": "third_party_listing_explicit",
+        "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+      }
+    },
+    {
+      "id": "com-tam-ngoc-doan-duong-van-hanh",
+      "anchor": "Khu du lịch sinh thái Vàm Sát, Cần Giờ (10.489441, 106.7958226)",
+      "name": "Cơm Tấm Ngọc Đoan",
+      "address": "Đường Dương Văn Hạnh, An Thới Đông, Hồ Chí Minh 73312",
+      "phone": "0338 816 263",
+      "officialUrl": null,
+      "googlePlaceId": "ChIJWUQu6ps5dTERX6mgonQEYUc",
+      "mapsShortUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+      "location": {
+        "lat": 10.5331673,
+        "lng": 106.7670634,
+        "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+        "entranceVerified": false,
+        "status": "published_map_pin_reference"
+      },
+      "distanceToAnchorKm": 5.79,
+      "distanceBasis": "great_circle",
+      "mealTypes": [],
+      "openingHours": {
+        "text": "05:00-11:00 (Thứ Hai - Chủ Nhật)",
+        "weekly": {
+          "mon": [
+            "05:00-11:00"
+          ],
+          "tue": [
+            "05:00-11:00"
+          ],
+          "wed": [
+            "05:00-11:00"
+          ],
+          "thu": [
+            "05:00-11:00"
+          ],
+          "fri": [
+            "05:00-11:00"
+          ],
+          "sat": [
+            "05:00-11:00"
+          ],
+          "sun": [
+            "05:00-11:00"
+          ]
+        },
+        "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false,
+        "reentryAllowed": null,
+        "sourceUrl": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8"
+      },
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://maps.app.goo.gl/3rqDCrD5VVyzN5mF8",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/com-tam-ngoc-doan",
+          "supports": [
+            "identity_address"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "operator_confirmation",
+        "mealService",
+        "visitDuration",
+        "mealTypes"
+      ],
+      "conflicts": [],
+      "mealBasis": "Chưa thấy nguồn nêu bữa phục vụ; không suy ra ăn sáng từ giờ 05:00-11:00 hoặc món cơm tấm.",
+      "anchorAssessment": {
+        "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+        "radiusKm": 3,
+        "withinResearchRadius": false,
+        "basis": "great_circle_not_road_distance"
+      },
+      "verification": {
+        "planningReady": false,
+        "coordinateStatus": "reference_not_verified_entrance",
+        "mealStatus": "unknown",
+        "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+      }
+    },
+    {
+      "id": "my-hien-quan-ly-hoa-hiep",
+      "anchor": "Khu du lịch sinh thái Vàm Sát, Cần Giờ (10.489441, 106.7958226)",
+      "name": "Mỹ Hiền Quán",
+      "address": "Ấp Lý Hòa Hiệp, An Thới Đông, Hồ Chí Minh",
+      "phone": "0866 065 116",
+      "officialUrl": "https://www.facebook.com/M%E1%BB%B9-Hi%E1%BB%81n-Qu%C3%A1n-104014724423307/",
+      "googlePlaceId": "ChIJaXCv31s5dTERsu8aYq1QyqU",
+      "mapsShortUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+      "location": {
+        "lat": 10.5385609,
+        "lng": 106.7549642,
+        "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+        "entranceVerified": false,
+        "status": "published_map_pin_reference"
+      },
+      "distanceToAnchorKm": 7.056,
+      "distanceBasis": "great_circle",
+      "mealTypes": [
+        "breakfast",
+        "lunch"
+      ],
+      "openingHours": {
+        "text": "Thứ Hai: 07:00-17:00; Thứ Ba: 09:00-17:00; Thứ Tư - Chủ Nhật: 07:00-16:30",
+        "weekly": {
+          "mon": [
+            "07:00-17:00"
+          ],
+          "tue": [
+            "09:00-17:00"
+          ],
+          "wed": [
+            "07:00-16:30"
+          ],
+          "thu": [
+            "07:00-16:30"
+          ],
+          "fri": [
+            "07:00-16:30"
+          ],
+          "sat": [
+            "07:00-16:30"
+          ],
+          "sun": [
+            "07:00-16:30"
+          ]
+        },
+        "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7"
+      },
+      "menuItems": [],
+      "priceRangePerPerson": null,
+      "access": {
+        "insideAttraction": false,
+        "requiresAdmission": false,
+        "reentryAllowed": null,
+        "sourceUrl": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7"
+      },
+      "sources": [
+        {
+          "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours",
+            "officialUrl"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "user_supplied_claim_unverified"
+        },
+        {
+          "url": "https://maps.app.goo.gl/PnfbCFYMgda5qxte7",
+          "supports": [
+            "location_from_explicit_pin_not_viewport"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_public_redirect_lookup"
+        },
+        {
+          "url": "https://queolua.vn/dia-diem/my-hien-quan",
+          "supports": [
+            "identity_address",
+            "meal_types_listing"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_listing_lookup"
+        }
+      ],
+      "missingFields": [
+        "menuItems",
+        "priceRangePerPerson",
+        "operator_confirmation",
+        "mealService",
+        "visitDuration"
+      ],
+      "conflicts": [],
+      "mealBasis": "Listing Quẹo Lựa nêu rõ các bữa; tham khảo bên thứ ba, chưa xác nhận thực đơn/khung từng bữa từ quán.",
+      "anchorAssessment": {
+        "anchorId": "khu-du-lich-sinh-thai-vam-sat",
+        "radiusKm": 3,
+        "withinResearchRadius": false,
+        "basis": "great_circle_not_road_distance"
+      },
+      "verification": {
+        "planningReady": false,
+        "coordinateStatus": "reference_not_verified_entrance",
+        "mealStatus": "third_party_listing_explicit",
+        "notice": "Giờ từ bản gửi được giữ dưới dạng snapshot chưa xác minh với quán; giá/menu thiếu không được tự gán nguồn thật."
+      }
+    }
+  ],
+  "reviewSummary": {
+    "inputSha256": "2965469ca7c53012d3f5d15b187442b5020edcf90788227c7d994dd6faafe042",
+    "received": 5,
+    "sourceCoordinateReferences": 5,
+    "withinThreeKmOfRequestedAnchor": 3,
+    "outsideThreeKmOfRequestedAnchor": 2,
+    "browseOnlyPendingMeals": [
+      "com-tam-ngoc-doan-duong-van-hanh"
+    ],
+    "remainingNearAnchorTarget": {
+      "cu-chi": 0,
+      "can-gio": 3
+    },
+    "notice": "Đủ thêm ba ứng viên gần Bến Dược theo đường chim bay; hai quán Cần Giờ ngoài phạm vi 3km nên chưa lấp ba vị trí quán gần Vàm Sát. Menu/giá vẫn thiếu; không nhập rating/ảnh."
+  }
+}

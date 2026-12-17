@@ -1,0 +1,1008 @@
+{
+  "version": "tourism-demo-1.1.0",
+  "sourceCatalogVersion": "1.1.0",
+  "sourceActivityVersion": "1.1.0",
+  "generatedAt": "2026-12-14",
+  "sourceFiles": [
+    "hcm-tourism-additions.2026-12-14.reviewed.json",
+    "hcm-discovery-additions.2026-12-14.reviewed.json"
+  ],
+  "notice": "5 điểm tham quan bổ sung có giờ/chi phí dự kiến khi thiếu nguồn; triển lãm chỉ xếp trong 23/11–22/12/2026. Xem thông tin tham khảo tại từng điểm.",
+  "excluded": [
+    {
+      "id": "bao-tang-my-thuat-tphcm",
+      "reason": "duplicate_existing"
+    },
+    {
+      "id": "thao-dien-village-the-factory-contemporary-arts-centre",
+      "reason": "pending_operating_status"
+    }
+  ],
+  "places": [
+    {
+      "id": "khu-di-tich-lich-su-dia-dao-cu-chi",
+      "datasetId": "demo-tourism-001",
+      "name": "Khu Di tích Lịch sử Địa đạo Củ Chi",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Củ Chi",
+      "address": "Tỉnh lộ 15, Ấp Phú Hiệp, Xã Phú Mỹ Hưng, Huyện Củ Chi, TP.HCM",
+      "description": "Khu di tích lịch sử quốc gia đặc biệt với hệ thống đường hầm dưới lòng đất, khu tái hiện vùng giải phóng và các hoạt động trải nghiệm ngoài trời.",
+      "tags": [
+        "văn hóa",
+        "lịch sử",
+        "ngoài trời"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 240,
+      "durationStatus": "editorial_suggestion",
+      "lat": 11.1432528,
+      "lng": 106.4632107,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/4171787601",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "07:00-17:00 · T2–CN",
+      "hoursStatus": "simulated",
+      "weekly": {
+        "0": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "1": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "2": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "3": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "4": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "5": [
+          [
+            420,
+            1020
+          ]
+        ],
+        "6": [
+          [
+            420,
+            1020
+          ]
+        ]
+      },
+      "price": 100000,
+      "cost": {
+        "min": 100000,
+        "max": 100000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "isSimulated": true,
+        "status": "simulated",
+        "label": "Dự toán để thử lịch, chưa gồm dịch vụ riêng",
+        "sourceUrl": null
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/node/4171787601",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://ttbc-hcm.gov.vn/di-tich-lich-su-dia-dao-cu-chi-ky-quan-nghe-thuat-quan-su-doc-dao-1012640.html",
+          "supports": [
+            "identity",
+            "historical_site_context"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi.",
+      "color": "#7b9d8a",
+      "isDemo": true,
+      "demoKind": "tourism",
+      "demo": {
+        "enabled": true,
+        "simulatedFields": [
+          "duration",
+          "internalBreaks",
+          "openingHours.weekly",
+          "admission"
+        ],
+        "originalFields": {
+          "duration": {
+            "minMinutes": 180,
+            "suggestedMinutes": 240,
+            "maxMinutes": 360,
+            "classification": "half_day",
+            "basis": "editorial_suggestion"
+          },
+          "openingHours": {
+            "text": "07:00-17:00",
+            "weekly": null,
+            "lastAdmission": null,
+            "sourceUrl": "https://diadaocuchi.com.vn/"
+          },
+          "admission": {
+            "adultPriceMin": null,
+            "adultPriceMax": null,
+            "currency": "VND",
+            "unit": "person",
+            "includes": [
+              "Tham quan khu vực địa đạo theo tuyến quy định"
+            ],
+            "excludes": [
+              "Bắn súng thể thao quốc phòng",
+              "Dịch vụ ăn uống và xe điện nội khu"
+            ],
+            "sourceUrl": "https://diadaocuchi.com.vn/"
+          }
+        }
+      },
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      },
+      "mapLabel": "Khu Di tích Lịch sử Địa đạo Củ Chi · thông tin tham khảo",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "cu-chi",
+          "name": "Củ Chi"
+        },
+        "experienceTypes": [
+          "văn hóa",
+          "lịch sử",
+          "ngoài trời"
+        ],
+        "primaryExperience": "Lịch sử",
+        "duration": {
+          "minMinutes": 180,
+          "suggestedMinutes": 240,
+          "maxMinutes": 360,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 20,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi."
+      }
+    },
+    {
+      "id": "khu-du-lich-sinh-thai-vam-sat",
+      "datasetId": "demo-tourism-002",
+      "name": "Khu Du lịch Sinh thái Vàm Sát",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Cần Giờ",
+      "address": "Tiểu khu 15A, Xã Lý Nhơn, Huyện Cần Giờ, TP.HCM",
+      "description": "Khu du lịch sinh thái thuộc Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ với tháp Tang Bồng, đầm Dơi, tràm Chim và câu cá sấu.",
+      "tags": [
+        "thiên nhiên",
+        "sinh thái",
+        "ngoài trời"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 360,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.489441,
+      "lng": 106.7958226,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/4187221190",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "07:30-17:00 · T2–CN",
+      "hoursStatus": "operator_website_reference",
+      "weekly": {
+        "0": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "1": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "2": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "3": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "4": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "5": [
+          [
+            450,
+            1020
+          ]
+        ],
+        "6": [
+          [
+            450,
+            1020
+          ]
+        ]
+      },
+      "price": 60000,
+      "cost": {
+        "min": 60000,
+        "max": 60000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "isSimulated": false,
+        "status": "operator_undated_reference_with_conflict",
+        "label": "Vé đường bộ tham khảo; cần xác nhận giá/gói",
+        "sourceUrl": "https://vamsat.vn/bang-gia-dich-vu/"
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/node/4187221190",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/",
+          "supports": [
+            "identity",
+            "address",
+            "openingHours_reference",
+            "dining"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/bang-gia-dich-vu/",
+          "supports": [
+            "admission_observations",
+            "price_conflict"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://vamsat.vn/duong-di-vam-sat/",
+          "supports": [
+            "road_access_reference",
+            "ferry_route_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi. Giá đường bộ 60.000đ theo trang không ghi ngày hiệu lực; trang có Combo 1 giá 55.000đ khác phạm vi, cần xác nhận. Chưa gồm dịch vụ riêng và đi lại/phà.",
+      "color": "#7b9d8a",
+      "isDemo": true,
+      "demoKind": "tourism",
+      "demo": {
+        "enabled": true,
+        "simulatedFields": [
+          "duration",
+          "internalBreaks"
+        ],
+        "originalFields": {
+          "duration": {
+            "minMinutes": 240,
+            "suggestedMinutes": 360,
+            "maxMinutes": 480,
+            "classification": "full_day",
+            "basis": "editorial_suggestion"
+          }
+        }
+      },
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      },
+      "mapLabel": "Khu Du lịch Sinh thái Vàm Sát · thông tin tham khảo",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "can-gio",
+          "name": "Cần Giờ"
+        },
+        "experienceTypes": [
+          "thiên nhiên",
+          "sinh thái",
+          "ngoài trời"
+        ],
+        "primaryExperience": "Thiên nhiên",
+        "duration": {
+          "minMinutes": 240,
+          "suggestedMinutes": 360,
+          "maxMinutes": 480,
+          "classification": "full_day",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 60,
+          "restMinutes": 20,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi. Giá đường bộ 60.000đ theo trang không ghi ngày hiệu lực; trang có Combo 1 giá 55.000đ khác phạm vi, cần xác nhận. Chưa gồm dịch vụ riêng và đi lại/phà."
+      }
+    },
+    {
+      "id": "khu-du-lich-van-thanh",
+      "datasetId": "demo-tourism-003",
+      "name": "Khu Du lịch Văn Thánh",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Bình Thạnh",
+      "address": "48/10 Điện Biên Phủ, Phường 22, Quận Bình Thạnh, TP.HCM",
+      "description": "Khu du lịch xanh ven sông với hồ bơi, sân vườn, chòi lá và các hoạt động dã ngoại, ẩm thực ngoài trời gần trung tâm.",
+      "tags": [
+        "ngoài trời",
+        "vui chơi",
+        "ẩm thực"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 180,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7976083,
+      "lng": 106.7156151,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/32735045",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "08:00-21:00 · T2–CN",
+      "hoursStatus": "simulated",
+      "weekly": {
+        "0": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "1": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "2": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "3": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "4": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "5": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "6": [
+          [
+            480,
+            1260
+          ]
+        ]
+      },
+      "price": 50000,
+      "cost": {
+        "min": 50000,
+        "max": 50000,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "isSimulated": true,
+        "status": "simulated",
+        "label": "Dự toán để thử lịch, chưa gồm dịch vụ riêng",
+        "sourceUrl": null
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/way/32735045",
+          "supports": [
+            "identity",
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://binhquoi.vn/overview/khu-du-lich-van-thanh/",
+          "supports": [
+            "identity",
+            "address",
+            "officialUrl",
+            "dining",
+            "recreation_services"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi.",
+      "color": "#7b9d8a",
+      "isDemo": true,
+      "demoKind": "tourism",
+      "demo": {
+        "enabled": true,
+        "simulatedFields": [
+          "duration",
+          "internalBreaks",
+          "openingHours.weekly",
+          "admission"
+        ],
+        "originalFields": {
+          "duration": {
+            "minMinutes": 120,
+            "suggestedMinutes": 180,
+            "maxMinutes": 300,
+            "classification": "half_day",
+            "basis": "editorial_suggestion"
+          },
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "lastAdmission": null,
+            "sourceUrl": null
+          },
+          "admission": {
+            "adultPriceMin": null,
+            "adultPriceMax": null,
+            "currency": "VND",
+            "unit": "person",
+            "includes": [],
+            "excludes": [
+              "Vé hồ bơi",
+              "Dịch vụ ăn uống và thuê chòi"
+            ],
+            "sourceUrl": "https://binhquoiresort.com.vn/"
+          }
+        }
+      },
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      },
+      "mapLabel": "Khu Du lịch Văn Thánh · thông tin tham khảo",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "binh-thanh",
+          "name": "Bình Thạnh"
+        },
+        "experienceTypes": [
+          "ngoài trời",
+          "vui chơi",
+          "ẩm thực"
+        ],
+        "primaryExperience": "Thiên nhiên",
+        "duration": {
+          "minMinutes": 120,
+          "suggestedMinutes": 180,
+          "maxMinutes": 300,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 20,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi."
+      }
+    },
+    {
+      "id": "trung-tam-trien-lam-quy-hoach-tphcm",
+      "datasetId": "demo-tourism-004",
+      "name": "Trung tâm Triển lãm Quy hoạch Thành phố Hồ Chí Minh",
+      "aliases": [],
+      "category": "Văn hóa",
+      "area": "Ven sông",
+      "address": "Lô đất 1-19, Khu chức năng số 1, Khu đô thị mới Thủ Thiêm, Phường An Khánh, TP.HCM",
+      "description": "Công trình triển lãm quy hoạch và không gian trưng bày đô thị tại khu đô thị mới Thủ Thiêm.",
+      "tags": [
+        "văn hóa",
+        "triển lãm",
+        "quy hoạch đô thị"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 180,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7758974,
+      "lng": 106.7118652,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/732223036",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "08:00-12:00, 15:00-20:00 (Thứ Hai - Thứ Bảy); 08:00-12:00 (Chủ Nhật) theo thông báo triển lãm từ 23/11/2026 đến 22/12/2026",
+      "hoursStatus": "simulated",
+      "weekly": {
+        "0": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "1": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "2": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "3": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "4": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "5": [
+          [
+            480,
+            720
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "6": [
+          [
+            480,
+            720
+          ]
+        ]
+      },
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "isSimulated": true,
+        "status": "simulated",
+        "label": "Dự toán để thử lịch, chưa gồm dịch vụ riêng",
+        "sourceUrl": null
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/way/732223036",
+          "supports": [
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_photon_osm_lookup"
+        },
+        {
+          "url": "https://hdnd.hochiminhcity.gov.vn/tin-tuc/nang-dong-tam-nhin-sieu-do-thi/cuoi-tuan-den-trung-tam-trien-lam-quy-hoach-kham-pha-tp-hcm-100-nam-sau",
+          "supports": [
+            "identity",
+            "opening_from_2026_11_23_for_one_month"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        },
+        {
+          "url": "https://timmuanha.com.vn/tin-tuc-bat-dong-san/trien-lam-quy-hoach-tong-the-tphcm-tam-nhin-100-nam-mo-den-22-12-c442916.html",
+          "supports": [
+            "event_end_date_secondary_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_lookup"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi. Chỉ dùng lịch triển lãm trong khoảng 23/11/2026–22/12/2026; chưa xác nhận chương trình/giờ mở cửa sau ngày này.",
+      "color": "#7b9d8a",
+      "isDemo": true,
+      "demoKind": "tourism",
+      "demo": {
+        "enabled": true,
+        "simulatedFields": [
+          "duration",
+          "internalBreaks",
+          "openingHours.weekly",
+          "admission"
+        ],
+        "originalFields": {
+          "duration": {
+            "minMinutes": 120,
+            "suggestedMinutes": 180,
+            "maxMinutes": 240,
+            "basis": "editorial_suggestion"
+          },
+          "openingHours": {
+            "text": "08:00-12:00, 15:00-20:00 (Thứ Hai - Thứ Bảy); 08:00-12:00 (Chủ Nhật) theo thông báo triển lãm từ 23/11/2026 đến 22/12/2026",
+            "weekly": {
+              "mon": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "tue": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "wed": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "thu": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "fri": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "sat": [
+                "08:00-12:00",
+                "15:00-20:00"
+              ],
+              "sun": [
+                "08:00-12:00"
+              ]
+            },
+            "lastAdmission": null,
+            "sourceUrl": "https://qhkt.hochiminhcity.gov.vn/thong-cao-bao-chi/thong-bao-ve-thoi-gian-tham-quan-trien-lam-quy-hoach-tong-the-thanh-pho-ho-chi-minh-thoi-ky-2025-2050-tam-nhin-100-nam-3785.html"
+          },
+          "admission": {
+            "adultPriceMin": 0,
+            "adultPriceMax": 0,
+            "currency": "VND",
+            "unit": "person",
+            "includes": [
+              "Tham quan khu triển lãm quy hoạch"
+            ],
+            "excludes": [],
+            "validFrom": "2026-11-23",
+            "sourceUrl": "https://qhkt.hochiminhcity.gov.vn/thong-cao-bao-chi/thong-bao-ve-thoi-gian-tham-quan-trien-lam-quy-hoach-tong-the-thanh-pho-ho-chi-minh-thoi-ky-2025-2050-tam-nhin-100-nam-3785.html"
+          }
+        }
+      },
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      },
+      "mapLabel": "Trung tâm Triển lãm Quy hoạch Thành phố Hồ Chí Minh · thông tin tham khảo",
+      "availability": {
+        "validFrom": "2026-11-23",
+        "validUntil": "2026-12-22",
+        "status": "conservative_event_window",
+        "sourceUrl": "https://timmuanha.com.vn/tin-tuc-bat-dong-san/trien-lam-quy-hoach-tong-the-tphcm-tam-nhin-100-nam-mo-den-22-12-c442916.html"
+      },
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "văn hóa",
+          "triển lãm",
+          "quy hoạch đô thị"
+        ],
+        "primaryExperience": "Văn hóa",
+        "duration": {
+          "minMinutes": 120,
+          "suggestedMinutes": 180,
+          "maxMinutes": 240,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 20,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi. Chỉ dùng lịch triển lãm trong khoảng 23/11/2026–22/12/2026; chưa xác nhận chương trình/giờ mở cửa sau ngày này."
+      }
+    },
+    {
+      "id": "cong-vien-sang-tao-creative-park",
+      "datasetId": "demo-tourism-005",
+      "name": "Công viên Sáng tạo (Creative Park)",
+      "aliases": [],
+      "category": "Ngoài trời",
+      "area": "Ven sông",
+      "address": "Đường Nguyễn Thiện Thành, Khu đô thị mới Thủ Thiêm, Phường An Khánh, TP.HCM",
+      "description": "Không gian công viên và trải nghiệm sáng tạo ngoài trời dọc khu vực Thủ Thiêm gần sông Sài Gòn.",
+      "tags": [
+        "công viên",
+        "ngoài trời",
+        "vui chơi"
+      ],
+      "photoSpot": true,
+      "isStay": false,
+      "minutes": 180,
+      "durationStatus": "editorial_suggestion",
+      "lat": 10.7800421,
+      "lng": 106.7125189,
+      "locationStatus": "reference",
+      "isSimulatedLocation": false,
+      "coordinateSource": {
+        "provider": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1046197467",
+        "checkedAt": "2026-12-14",
+        "entranceVerified": false
+      },
+      "hours": "06:00-22:00 · T2–CN",
+      "hoursStatus": "simulated",
+      "weekly": {
+        "0": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "1": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "2": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "3": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "4": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "5": [
+          [
+            360,
+            1320
+          ]
+        ],
+        "6": [
+          [
+            360,
+            1320
+          ]
+        ]
+      },
+      "price": 0,
+      "cost": {
+        "min": 0,
+        "max": 0,
+        "currency": "VND",
+        "unit": "adult_ticket",
+        "isSimulated": true,
+        "status": "simulated",
+        "label": "Dự toán để thử lịch, chưa gồm dịch vụ riêng",
+        "sourceUrl": null
+      },
+      "image": null,
+      "images": [],
+      "rating": null,
+      "reviewCount": 0,
+      "reviewSources": [],
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/way/1046197467",
+          "supports": [
+            "location_reference"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_photon_osm_lookup"
+        },
+        {
+          "url": "https://creativepark.vn/",
+          "supports": [
+            "identity",
+            "location_between_bridges"
+          ],
+          "checkedAt": "2026-12-14",
+          "provenance": "independent_search_index_only"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "notes": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi.",
+      "color": "#7b9d8a",
+      "isDemo": true,
+      "demoKind": "tourism",
+      "demo": {
+        "enabled": true,
+        "simulatedFields": [
+          "duration",
+          "internalBreaks",
+          "openingHours.weekly",
+          "admission"
+        ],
+        "originalFields": {
+          "duration": {
+            "minMinutes": 120,
+            "suggestedMinutes": 180,
+            "maxMinutes": 240,
+            "basis": "editorial_suggestion"
+          },
+          "openingHours": {
+            "text": null,
+            "weekly": null,
+            "lastAdmission": null,
+            "sourceUrl": null
+          },
+          "admission": {
+            "adultPriceMin": null,
+            "adultPriceMax": null,
+            "currency": "VND",
+            "unit": "person",
+            "includes": [],
+            "excludes": [],
+            "validFrom": null,
+            "sourceUrl": null
+          }
+        }
+      },
+      "verification": {
+        "planningReady": false,
+        "demoPlanningReady": true
+      },
+      "mapLabel": "Công viên Sáng tạo (Creative Park) · thông tin tham khảo",
+      "activity": {
+        "kind": "visit",
+        "region": {
+          "id": "river",
+          "name": "Ven sông"
+        },
+        "experienceTypes": [
+          "công viên",
+          "ngoài trời",
+          "vui chơi"
+        ],
+        "primaryExperience": "Thiên nhiên",
+        "duration": {
+          "minMinutes": 120,
+          "suggestedMinutes": 180,
+          "maxMinutes": 240,
+          "classification": "half_day",
+          "status": "editorial_suggestion"
+        },
+        "breakPolicy": {
+          "mealMinutes": 0,
+          "restMinutes": 20,
+          "status": "editorial_suggestion",
+          "priceIncluded": false
+        },
+        "note": "Giờ hoặc chi phí còn thiếu được ứng dụng đặt để thử xếp lịch; không phải báo giá/lịch phục vụ được cơ sở xác nhận. Thời lượng và khoảng nghỉ là gợi ý biên tập. Kiểm tra với cơ sở trước khi đi."
+      }
+    }
+  ]
+}
