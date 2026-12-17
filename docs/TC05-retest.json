@@ -1,0 +1,64 @@
+{
+  "case": "TC05",
+  "testDate": "2026-12-17",
+  "tripDate": "2026-12-14",
+  "provider": "FIT HCMUS",
+  "model": "Qwen-27B",
+  "routing": "OSRM",
+  "endpoint": "POST /api/v1/travel/ai/assistant",
+  "httpStatus": 200,
+  "prompt": "Đổi chặng đến một điểm chưa đi ở ngày 1 sang taxi để đi bộ ít hơn. Giữ các địa điểm và khu của từng ngày.",
+  "before": {
+    "km": 5.8638,
+    "areas": [
+      "Trung tâm",
+      "Ven sông"
+    ],
+    "violations": [],
+    "returnModes": [
+      "walking",
+      "walking"
+    ]
+  },
+  "proposal": {
+    "km": 6.1226,
+    "areas": [
+      "Trung tâm",
+      "Ven sông"
+    ],
+    "violations": [],
+    "returnModes": [
+      "walking",
+      "walking"
+    ]
+  },
+  "stops": [
+    {
+      "day": 1,
+      "placeId": "city-museum",
+      "before": "walking",
+      "after": "driving"
+    },
+    {
+      "day": 1,
+      "placeId": "ben-thanh",
+      "before": "walking",
+      "after": "walking"
+    },
+    {
+      "day": 2,
+      "placeId": "trung-tam-trien-lam-quy-hoach-tphcm",
+      "before": "walking",
+      "after": "walking"
+    },
+    {
+      "day": 2,
+      "placeId": "city-theatre",
+      "before": "walking",
+      "after": "walking"
+    }
+  ],
+  "modifiedLegs": 1,
+  "reply": "Đổi phương tiện tại: Bảo tàng TP.HCM. Bạn hãy kiểm tra phương án trước khi áp dụng.",
+  "passed": true
+}

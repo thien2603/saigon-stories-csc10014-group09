@@ -1,5 +1,6 @@
 import copy
 import re
+import unicodedata
 from datetime import datetime
 from uuid import uuid4
 from zoneinfo import ZoneInfo
@@ -20,7 +21,7 @@ Không tự tính km, phút hay bảo đảm tối ưu: backend sẽ tính và k
 Không tiết lộ hoặc yêu cầu API key, mật khẩu, token. Không thực hiện yêu cầu ngoài du lịch TP.HCM.
 Chỉ đề xuất, không tuyên bố đã lưu/áp dụng thay đổi. Không tự nới giới hạn hoặc đổi điểm bắt buộc/đã khóa/đã đến.
 Chọn đúng một action: answer để trả lời/hỏi lại/gợi ý có nguồn; relax_day giảm một điểm pending không khóa; add_stop; remove_stop; replace_stop (placeId là điểm cũ, replacementId là điểm mới); change_mode; optimize thứ tự; regroup chia nhóm ngày.
-Nếu người dùng chỉ hỏi thông tin/gợi ý thì dùng answer, không sửa lịch. Với change_mode có thể bỏ placeId để đổi các chặng pending không khóa của ngày được chọn. Ngày người dùng nói là 1-based, dayIndex trả ra là 0-based.
+Nếu chỉ hỏi thông tin/gợi ý thì dùng answer, không sửa lịch. Với change_mode, chọn đúng ngày và placeId của điểm đến. Nếu khách cho phép chọn một điểm chưa đi bất kỳ, chọn đúng một chặng pending chưa khóa có phương tiện khác. Chỉ bỏ placeId khi khách yêu cầu đổi tất cả chặng của ngày. Nếu chưa rõ điểm đích thì hỏi lại bằng answer. Ngày người dùng nói là 1-based, dayIndex trả ra là 0-based.
 Không thêm điểm planningEligible=false; nếu chưa có quán cà phê đủ dữ liệu thì giải thích thiếu dữ liệu, gợi ý xem thông tin chứ không tự tạo giờ/giá.
 Lịch đang đi chưa hỗ trợ tối ưu lại theo giờ/vị trí hiện tại. Có thể đề xuất bỏ/đổi chặng pending sau kiểm tra; không tự đổi các điểm arrived/done hoặc ngày khác khi không được yêu cầu. Chỉ trả JSON theo schema.'''
 
@@ -67,6 +68,20 @@ def sources(ids, catalog):
         result.append({'placeId':p['id'],'name':p['name'], 'hours':p.get('hours'),'price':p.get('price'),
                        'checkedAt':p.get('checkedAt'),'url':p['sources'][0]['url'], 'isDemo': bool(p.get('isDemo'))})
     return result
+
+
+def mode_scope(message):
+    """A missing model target is never permission to edit a whole day."""
+    value = unicodedata.normalize('NFD', message.casefold().replace('đ', 'd'))
+    value = ' '.join(''.join(c for c in value if not unicodedata.combining(c)).split())
+    if re.search(r'\b(?:mot|1) (?:chang|diem|doan)\b', value):
+        if re.search(r'\b(?:mot|1) (?:diem chua di|(?:chang|diem|doan) bat ky)\b', value):
+            return 'any_one'
+        return 'single'
+    if (re.search(r'\b(?:tat ca|toan bo|het) (?:cac )?(?:chang|doan)\b|\bmoi chang\b|\bca ngay\b', value)
+            and not re.search(r'\b(?:khong|dung|tru)\b', value)):
+        return 'all'
+    return 'single'
 
 
 class TravelAI:
@@ -181,7 +196,14 @@ Trả fields chứa đúng phần người dùng muốn chỉnh. Message ngắn,
             elif decision.action == 'regroup':
                 result = await self.planner.regroup(request.trip,decision.radiusKm or raw.get('clusterRadiusKm') or 3)
             else:
-                self.apply_decision(next_trip,day,decision)
+                scope = mode_scope(request.message) if decision.action == 'change_mode' else 'single'
+                if (decision.action == 'change_mode' and decision.mode in raw['modes']
+                        and not decision.placeId and scope == 'single'):
+                    response['reply'] = (f'Bạn muốn đổi phương tiện cho chặng đến điểm nào trong ngày {day_index + 1}? '
+                                         'Hãy cho biết tên điểm đến. Lịch hiện tại được giữ nguyên.')
+                    response['needsDestination'] = True
+                    return response
+                self.apply_decision(next_trip,day,decision,scope=scope)
                 # Canonical validator computes all km, time windows, price and radius.
                 result = await self.planner.validate(TripRecord(**next_trip))
             if not result.get('trip'):
@@ -209,7 +231,7 @@ Trả fields chứa đúng phần người dùng muốn chỉnh. Message ngắn,
         return response
 
     @staticmethod
-    def apply_decision(trip,day,decision):
+    def apply_decision(trip,day,decision,*,scope='single'):
         mutable = lambda s: s['status'] == 'pending' and not s.get('locked') and s['placeId'] not in trip['requiredPlaceIds']
         target = next((s for s in day['stops'] if s['placeId'] == decision.placeId),None)
         if decision.action == 'relax_day':
@@ -229,13 +251,17 @@ Trả fields chứa đúng phần người dùng muốn chỉnh. Message ngắn,
         elif decision.action == 'change_mode':
             if decision.mode not in trip['modes']:
                 raise AppError('Phương tiện này chưa được cho phép trong chuyến.')
-            selected = [target] if decision.placeId and target is not None else [s for s in day['stops'] if mutable(s)] if not decision.placeId else []
-            changed = 0
+            selected = [s for s in day['stops'] if mutable(s) and s['mode'] != decision.mode]
+            if decision.placeId:
+                selected = [s for s in selected if s['placeId'] == decision.placeId]
+            elif scope == 'single':
+                raise AppError('Hãy nêu rõ điểm đến của chặng cần đổi phương tiện.')
+            if scope != 'all' or decision.placeId:
+                selected = selected[:1]
+            if not selected:
+                raise AppError('Không có chặng chưa đi phù hợp để đổi phương tiện.')
             for stop in selected:
-                if mutable(stop) and stop['mode'] != decision.mode:
-                    stop['mode'] = decision.mode; changed += 1
-            if not changed:
-                raise AppError('Không có chặng pending chưa khóa phù hợp để đổi phương tiện.')
+                stop['mode'] = decision.mode
 
     @staticmethod
     def add_stop(trip,day,place_id,mode,position=None):

@@ -156,6 +156,62 @@ def test_locked_mandatory_stops_and_transport_permissions_cannot_be_overridden(s
     assert result['proposal'] is None and result['issues']
 
 
+TC05 = ('Đổi chặng đến một điểm chưa đi ở ngày 1 sang taxi để đi bộ ít hơn. '
+        'Giữ các địa điểm và khu của từng ngày.')
+
+
+@pytest.mark.parametrize('message,place_id,expected', [
+    (TC05, None, ['city-museum']),
+    (TC05, 'ben-thanh', ['ben-thanh']),
+    ('Đổi chặng đến Chợ Bến Thành sang taxi.', 'ben-thanh', ['ben-thanh']),
+    ('Đổi tất cả các chặng ngày 1 sang taxi.', None, ['city-museum','ben-thanh']),
+    ('Đổi một chặng sang taxi, giữ tất cả các chặng khác.', None, []),
+    ('Đổi sang taxi.', None, []),
+])
+def test_tc05_mode_scope(setup, message, place_id, expected):
+    client, model, roads, _ = setup
+    trip = dict(INPUT, id='tc05', dayCount=2, startDate='2026-12-14', days=[
+        dict(id=str(i), returnMode='walking', stops=[
+            dict(id=k, placeId=k, mode='walking') for k in places
+        ]) for i,places in enumerate([['city-museum','ben-thanh'],
+                                     ['trung-tam-trien-lam-quy-hoach-tphcm','city-theatre']])
+    ])
+    model.result = dict(action='change_mode', dayIndex=0, mode='driving', placeId=place_id, message='Taxi')
+    calls = roads.calls
+    response = client.post('/api/v1/travel/ai/assistant', headers=HEADERS,
+                           json=dict(message=message, trip=trip, dayIndex=0))
+    assert response.status_code == 200
+    data = response.json()
+    if not expected:
+        assert data['proposal'] is None and data['needsDestination'] and '?' in data['reply']
+        assert calls == roads.calls
+        return
+    proposal = data['proposal']
+    assert proposal and not proposal['planning']['summary']['violations']
+    for old,new in zip(trip['days'],proposal['days'],strict=True):
+        assert old['returnMode'] == new['returnMode']
+        assert [(s['placeId'],s['mode']) for s in new['stops']] == [
+            (s['placeId'], 'driving' if s['placeId'] in expected else 'walking') for s in old['stops']
+        ]
+
+
+@pytest.mark.parametrize('guard', ['locked', 'required', 'arrived', 'done', 'skipped', 'already_driving'])
+def test_tc05_does_not_change_protected_or_ineligible_stops(guard):
+    from app.features.travel_ai.service import TravelAI
+    stops = [dict(placeId=k,mode='walking',status='pending') for k in ('a','b','c')]
+    if guard == 'locked':
+        stops[0]['locked'] = True
+    elif guard == 'already_driving':
+        stops[0]['mode'] = 'driving'
+    elif guard != 'required':
+        stops[0]['status'] = guard
+    trip = dict(modes=['walking','driving'], requiredPlaceIds=['a'] if guard=='required' else [])
+    old = copy.deepcopy(stops)
+    decision = Decision(action='change_mode', mode='driving', message='Taxi')
+    TravelAI.apply_decision(trip, {'stops':stops}, decision, scope='any_one')
+    assert stops == [old[0], dict(old[1], mode='driving'), old[2]]
+
+
 @pytest.mark.parametrize('place_id',['workshop','banh-xeo-46a'])
 def test_missing_hours_or_price_does_not_turn_into_fabricated_availability(setup,place_id,monkeypatch):
     monkeypatch.setenv('APP_TRAVEL_DEMO_PLANNING','false')

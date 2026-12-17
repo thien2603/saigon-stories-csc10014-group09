@@ -59,6 +59,14 @@ Bộ Playwright dùng Chrome hoặc Chromium cài cho Playwright, các dịch v�
 | 07:30 | Điểm giảm từ 58 còn 38 rồi 34 và trở lại 58 khi khôi phục |
 | 08:50 | Ngân sách 500.000 đồng đạt, 499.999 đồng bị từ chối |
 
+## Kiểm thử lại TC05 ngày 17/12/2026
+
+Video ở 03:50 ghi nhận bản trước khi sửa. Trong lần kiểm tra lại cùng bốn điểm bằng Qwen-27B và OSRM, chỉ chặng đến Bảo tàng TP.HCM đổi sang taxi. Chặng đến Chợ Bến Thành và cả ngày 2 giữ nguyên. Đối chiếu trường phương tiện của từng điểm vì tổng km làm tròn có thể trùng giữa hai lần chạy.
+
+- [Kết quả trước và sau khi đề xuất](docs/TC05-retest.json)
+- [Các trường hợp kiểm thử tự động](backend/tests/test_travel_ai.py)
+- Chạy từ thư mục gốc trên Windows với lệnh `backend\.venv\Scripts\python.exe -m pytest backend/tests/test_travel_ai.py -k tc05`. Các ca này dùng mô hình và tuyến thử để kiểm soát dữ liệu đầu vào.
+
 ## Phạm vi và dữ liệu
 
 - Giao diện nằm trong `frontend/src/travel`. Các mô-đun FastAPI nằm trong `backend/app/features`. Thư mục `data` chứa danh mục, hồ sơ lập lịch và dữ liệu phục vụ kiểm thử.
